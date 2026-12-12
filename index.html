@@ -108,8 +108,6 @@ input,textarea,select{font-family:inherit;font-size:inherit;color:inherit}
 .btn-ghost:hover{border-color:var(--forest);color:var(--forest)}
 .dark .btn-ghost{color:#fff;border-color:rgba(255,255,255,.22)}
 .dark .btn-ghost:hover{border-color:var(--emerald-bright);color:var(--emerald-bright)}
-.btn-arrow{transition:transform .2s}
-.btn:hover .btn-arrow{transform:translateX(3px)}
 
 nav.site-nav{
   position:fixed;top:0;left:0;right:0;z-index:100;
@@ -368,13 +366,6 @@ nav.site-nav.scrolled{background:#0A1628}
 }
 .service-header > div:first-child{max-width:520px}
 .service-header > div:last-child{align-self:end;text-align:right}
-.service-cta{
-  font-family:var(--f-mono);font-size:.72rem;
-  color:var(--muted);letter-spacing:.1em;text-transform:uppercase;
-  padding-bottom:.75rem;border-bottom:1px solid var(--line);
-  display:inline-block;
-}
-.service-section.dark .service-cta{color:rgba(255,255,255,.45);border-bottom-color:var(--line-dark)}
 
 .service-items{
   display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
@@ -1895,7 +1886,6 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <div class="hero-actions">
 <a class="btn btn-primary" data-i18n="hero.cta.services" href="#services">
             See our services
-            <svg class="btn-arrow" height="14" width="14"><use href="#arrow"></use></svg>
 </a>
 <a class="btn btn-ghost" data-i18n="hero.cta.intro" href="#contact" style="color:#fff;border-color:rgba(255,255,255,.22)">Book a 30-min intro</a>
 </div>
@@ -1992,7 +1982,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
         </p>
 </div>
 <div class="reveal-right">
-<a class="service-cta" data-i18n="gxp.cta" href="#contact">Discuss a validation project →</a>
+<a class="btn btn-ghost" data-i18n="gxp.cta" href="#contact">Discuss a validation project</a>
 </div>
 </div>
 <div class="service-items stagger">
@@ -2057,7 +2047,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </a>
 </div>
 <div class="reveal-right">
-<a class="service-cta" data-i18n="ai.cta" href="#contact">Start an AI conversation →</a>
+<a class="btn btn-ghost" data-i18n="ai.cta" href="#contact">Start an AI conversation</a>
 </div>
 </div>
 <div class="service-items stagger">
@@ -2262,7 +2252,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </a>
 </div>
 <div class="reveal-right">
-<a class="service-cta" data-i18n="strat.cta" href="#contact">Book an intro call →</a>
+<a class="btn btn-ghost" data-i18n="strat.cta" href="#contact">Book an intro call</a>
 </div>
 </div>
 <div class="service-items stagger">
@@ -2376,7 +2366,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h2 class="section-title"><span data-i18n="prod.h1.1">Software we build for</span> <em data-i18n="prod.h1.2">regulated teams.</em></h2>
 <p class="section-lede" data-i18n="home.prod.line">MSET Sign is live. Electronic signatures with qualified signatures, eleven eIDs and 21 CFR Part 11.</p>
 </div>
-<div><a class="service-cta" data-i18n="home.prod.cta" href="/products#sign">See MSET Sign →</a></div>
+<div><a class="btn btn-ghost" data-i18n="home.prod.cta" href="/products#sign">See MSET Sign</a></div>
 </div>
 </div>
 </section>
