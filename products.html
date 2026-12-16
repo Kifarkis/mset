@@ -1891,8 +1891,8 @@ body>#products{flex:1 0 auto}
 <p class="service-item-body" data-i18n="prod.sign.body">Electronic signatures for regulated work, from a simple signature to a qualified one. Signers sign by email link, PIN or their own eID, and every completed document is sealed, timestamped and carries its audit trail.</p>
 <ul class="service-item-list"><li data-i18n="prod.sign.l1">SES, AdES and QES: qualified signatures, the highest level in the EU</li><li data-i18n="prod.sign.l4">Eleven eIDs, passports and ID cards included – no identity licence per provider</li><li data-i18n="prod.sign.l2">21 CFR Part 11 signatures</li><li data-i18n="prod.sign.l3">Sealed, tamper-evident PDFs</li><li data-i18n="prod.sign.l5">Works in Microsoft 365: Outlook, Teams and SharePoint</li></ul>
 <div class="prod-actions">
-<a class="btn btn-forest" data-i18n="prod.sign.try" data-goatcounter-click="try-sign" data-goatcounter-title="Try MSET Sign" href="https://sign.mset.app/" target="_blank" rel="noopener">Try MSET Sign</a>
-<a class="btn btn-ghost" data-i18n="prod.sign.more" data-goatcounter-click="to-sign-app" data-goatcounter-title="To MSET Sign" href="https://sign.mset.app/#eidas" target="_blank" rel="noopener">What SES, AdES and QES mean</a>
+<a class="btn btn-forest" data-i18n="prod.sign.try" data-goatcounter-click="try-sign" data-goatcounter-title="Try MSET Sign" data-sign-href="" href="https://sign.mset.app/" target="_blank" rel="noopener">Try MSET Sign</a>
+<a class="btn btn-ghost" data-i18n="prod.sign.more" data-goatcounter-click="to-sign-app" data-goatcounter-title="To MSET Sign" data-sign-href="#eidas" href="https://sign.mset.app/#eidas" target="_blank" rel="noopener">What SES, AdES and QES mean</a>
 </div>
 </div>
 <div class="service-item" id="trust">
@@ -2232,6 +2232,9 @@ body>#products{flex:1 0 auto}
     });
     document.querySelectorAll('.current-code').forEach(function(el){
       el.textContent = lang.toUpperCase();
+    });
+    document.querySelectorAll('a[data-sign-href]').forEach(function(a){
+      a.setAttribute('href', 'https://sign.mset.app/' + (lang === 'sv' || lang === 'da' ? lang : '') + a.getAttribute('data-sign-href'));
     });
     if (typeof window.__msetApplyI18n === 'function') window.__msetApplyI18n();
   }
