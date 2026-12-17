@@ -1470,6 +1470,17 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 .prod-legal{margin:2.2rem 0 0;font-size:.9rem;color:var(--muted,#526477)}
 .prod-legal a{color:#3B7D44;font-weight:600}
 .prod-legal+.prod-legal{margin-top:.6rem}
+.prod-film{margin:2.6rem auto 0;max-width:860px}
+.prod-film-title{font:500 1.45rem/1.25 'Fraunces',Georgia,serif;color:#0A1628;margin:0 0 .9rem;text-align:center}
+.prod-film-frame{border-radius:14px;overflow:hidden;border:1px solid rgba(10,22,40,.14);background:#0A1628;aspect-ratio:1280/876}
+.prod-film-video{display:block;width:100%;height:100%}
+.prod-film-note{margin:.7rem 0 0;font-size:.9rem;color:var(--muted,#526477)}
+.prod-film-more{margin:1.4rem 0 0;text-align:center}
+.prod-film-more-h{margin:0 0 .6rem;font-size:.9rem;font-weight:600;color:#0A1628}
+.prod-film-more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.prod-film-more a{display:inline-block;font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid rgba(10,22,40,.14);color:#0A1628;text-decoration:none}
+.prod-film-more a:hover{border-color:#3B7D44}
+.prod-film-more a:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
 body{min-height:100vh;display:flex;flex-direction:column}
 body>#products{flex:1 0 auto}
 
@@ -1909,6 +1920,20 @@ body>#products{flex:1 0 auto}
 <p class="service-item-body" data-i18n="prod.transcribe.body">Meeting transcription for teams that cannot send recordings just anywhere - Teams meetings, and meetings in person or on the phone recorded with Plaud. Summaries and actions, shared with the people you choose.</p>
 <ul class="service-item-list"><li data-i18n="prod.transcribe.l1">Transcripts, summaries and actions</li><li data-i18n="prod.transcribe.l2">Your meetings stay in your own Microsoft 365</li><li data-i18n="prod.transcribe.l3">Not used for training</li></ul>
 </div>
+</div>
+<div class="prod-film" id="sign-film">
+<h2 class="prod-film-title" data-i18n="prod.film.h">See how it is done in MSET Sign</h2>
+<div class="prod-film-frame"><video class="prod-film-video" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="/media/sign-send.mp4" aria-label="A short film: sending a document in MSET Sign" data-i18n-aria="aria.sign-film"></video></div>
+<p class="prod-film-note" data-i18n="prod.film.note">Sending a document, 43 seconds. Recorded in MSET Sign with demonstration data. Narration and captions in English.</p>
+<nav class="prod-film-more" aria-label="More films of MSET Sign" data-i18n-aria="aria.sign-films">
+<p class="prod-film-more-h" data-i18n="prod.film.more">More films</p>
+<ul>
+<li><a href="https://sign.mset.app/films/what-your-signer-sees" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-sign" data-goatcounter-title="Film: Sign it" data-i18n="prod.film.sign">Sign it</a></li>
+<li><a href="https://sign.mset.app/films/make-it-a-template" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-template" data-goatcounter-title="Film: Make it a template" data-i18n="prod.film.template">Make it a template</a></li>
+<li><a href="https://sign.mset.app/films/follow-a-document-to-completion" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-follow" data-goatcounter-title="Film: Follow it to completion" data-i18n="prod.film.follow">Follow it to completion</a></li>
+<li><a href="https://sign.mset.app/films/a-part-11-signature" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-part11" data-goatcounter-title="Film: A Part 11 signature" data-i18n="prod.film.part11">A Part 11 signature</a></li>
+</ul>
+</nav>
 </div>
 <p class="prod-legal"><span data-i18n="prod.legal">One data processing agreement covers every product -</span> <a href="/dpa" data-i18n="prod.legal.link">read it here</a>.</p>
 <p class="prod-legal"><span data-i18n="prod.isms">MSET runs its information security management system according to ISO/IEC 27001:2022. Certification by an accredited body is planned. Our Statement of Applicability is available on request.</span></p>
