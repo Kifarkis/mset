@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com; connect-src 'self' https://formspree.io https://mset.goatcounter.com; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com https://sign.mset.app; media-src 'self' https://sign.mset.app; connect-src 'self' https://formspree.io https://mset.goatcounter.com; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="favicon.svg?v=2" rel="icon" type="image/svg+xml"/>
@@ -1472,15 +1472,16 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 .prod-legal+.prod-legal{margin-top:.6rem}
 .prod-film{margin:2.6rem auto 0;max-width:860px}
 .prod-film-title{font:500 1.45rem/1.25 'Fraunces',Georgia,serif;color:#0A1628;margin:0 0 .9rem;text-align:center}
+.prod-film-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 14px}
+.prod-film-tabs[hidden]{display:none}
+.prod-film-tab{font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;cursor:pointer;background:transparent;color:#0A1628;border:1px solid rgba(10,22,40,.14)}
+.prod-film-tab:hover{border-color:#3B7D44}
+.prod-film-tab.on{background:#3B7D44;border-color:#3B7D44;color:#fff}
+.prod-film-tab:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
 .prod-film-frame{border-radius:14px;overflow:hidden;border:1px solid rgba(10,22,40,.14);background:#0A1628;aspect-ratio:1280/876}
 .prod-film-video{display:block;width:100%;height:100%}
 .prod-film-note{margin:.7rem 0 0;font-size:.9rem;color:var(--muted,#526477)}
-.prod-film-more{margin:1.4rem 0 0;text-align:center}
-.prod-film-more-h{margin:0 0 .6rem;font-size:.9rem;font-weight:600;color:#0A1628}
-.prod-film-more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.prod-film-more a{display:inline-block;font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid rgba(10,22,40,.14);color:#0A1628;text-decoration:none}
-.prod-film-more a:hover{border-color:#3B7D44}
-.prod-film-more a:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
+.prod-film-note a{color:#2E6E38;font-weight:600;white-space:nowrap}
 body{min-height:100vh;display:flex;flex-direction:column}
 body>#products{flex:1 0 auto}
 
@@ -1923,17 +1924,15 @@ body>#products{flex:1 0 auto}
 </div>
 <div class="prod-film" id="sign-film">
 <h2 class="prod-film-title" data-i18n="prod.film.h">See how it is done in MSET Sign</h2>
-<div class="prod-film-frame"><video class="prod-film-video" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="/media/sign-send.mp4" aria-label="A short film: sending a document in MSET Sign" data-i18n-aria="aria.sign-film"></video></div>
-<p class="prod-film-note" data-i18n="prod.film.note">Sending a document, 43 seconds. Recorded in MSET Sign with demonstration data. Narration and captions in English.</p>
-<nav class="prod-film-more" aria-label="More films of MSET Sign" data-i18n-aria="aria.sign-films">
-<p class="prod-film-more-h" data-i18n="prod.film.more">More films</p>
-<ul>
-<li><a href="https://sign.mset.app/films/what-your-signer-sees" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-sign" data-goatcounter-title="Film: Sign it" data-i18n="prod.film.sign">Sign it</a></li>
-<li><a href="https://sign.mset.app/films/make-it-a-template" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-template" data-goatcounter-title="Film: Make it a template" data-i18n="prod.film.template">Make it a template</a></li>
-<li><a href="https://sign.mset.app/films/follow-a-document-to-completion" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-follow" data-goatcounter-title="Film: Follow it to completion" data-i18n="prod.film.follow">Follow it to completion</a></li>
-<li><a href="https://sign.mset.app/films/a-part-11-signature" target="_blank" rel="noopener" data-goatcounter-click="to-sign-film-part11" data-goatcounter-title="Film: A Part 11 signature" data-i18n="prod.film.part11">A Part 11 signature</a></li>
-</ul>
-</nav>
+<div class="prod-film-tabs" role="group" aria-label="Choose a film" data-i18n-aria="aria.sign-films" hidden>
+<button type="button" class="prod-film-tab on" aria-pressed="true" data-film="send" data-src="https://sign.mset.app/static/media/sign-send.mp4" data-poster="/media/sign-send.jpg" data-page="https://sign.mset.app/films/send-a-document" data-goatcounter-click="film-send" data-goatcounter-title="Film: Send a document" data-i18n="prod.film.send">Send a document</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="sign" data-src="https://sign.mset.app/static/media/sign-sign.mp4" data-poster="https://sign.mset.app/static/media/sign-sign.jpg" data-page="https://sign.mset.app/films/what-your-signer-sees" data-goatcounter-click="film-sign" data-goatcounter-title="Film: Sign it" data-i18n="prod.film.sign">Sign it</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="template" data-src="https://sign.mset.app/static/media/sign-template.mp4" data-poster="https://sign.mset.app/static/media/sign-template.jpg" data-page="https://sign.mset.app/films/make-it-a-template" data-goatcounter-click="film-template" data-goatcounter-title="Film: Make it a template" data-i18n="prod.film.template">Make it a template</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="follow" data-src="https://sign.mset.app/static/media/sign-follow.mp4" data-poster="https://sign.mset.app/static/media/sign-follow.jpg" data-page="https://sign.mset.app/films/follow-a-document-to-completion" data-goatcounter-click="film-follow" data-goatcounter-title="Film: Follow it to completion" data-i18n="prod.film.follow">Follow it to completion</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="part11" data-src="https://sign.mset.app/static/media/sign-part11.mp4" data-poster="https://sign.mset.app/static/media/sign-part11.jpg" data-page="https://sign.mset.app/films/a-part-11-signature" data-goatcounter-click="film-part11" data-goatcounter-title="Film: A Part 11 signature" data-i18n="prod.film.part11">A Part 11 signature</button>
+</div>
+<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="A short film of MSET Sign" data-i18n-aria="aria.sign-film"></video></div>
+<p class="prod-film-note"><span class="prod-film-about" data-film="send" data-i18n="prod.film.about.send">Sending a document, 43 seconds.</span><span class="prod-film-about" data-film="sign" data-i18n="prod.film.about.sign" hidden>What the signer sees, 38 seconds.</span><span class="prod-film-about" data-film="template" data-i18n="prod.film.about.template" hidden>Making a template, 52 seconds.</span><span class="prod-film-about" data-film="follow" data-i18n="prod.film.about.follow" hidden>Following a document to completion, 57 seconds.</span><span class="prod-film-about" data-film="part11" data-i18n="prod.film.about.part11" hidden>A 21 CFR Part 11 signature, 56 seconds.</span> <span data-i18n="prod.film.note">Recorded in MSET Sign with demonstration data. Narration and captions in English.</span> <a id="signFilmPage" href="https://sign.mset.app/films/send-a-document" target="_blank" rel="noopener" data-i18n="prod.film.read">Read what this film says</a></p>
 </div>
 <p class="prod-legal"><span data-i18n="prod.legal">One data processing agreement covers every product -</span> <a href="/dpa" data-i18n="prod.legal.link">read it here</a>.</p>
 <p class="prod-legal"><span data-i18n="prod.isms">MSET runs its information security management system according to ISO/IEC 27001:2022. Certification by an accredited body is planned. Our Statement of Applicability is available on request.</span></p>
@@ -2142,6 +2141,28 @@ body>#products{flex:1 0 auto}
       try { localStorage.setItem(DISMISS_KEY, '1'); } catch(e){}
     });
   }
+})();
+</script>
+
+<script>
+(function(){
+  var film = document.getElementById('signFilm'), tabs = document.querySelector('.prod-film-tabs');
+  if (!film || !tabs) return;
+  var buttons = Array.prototype.slice.call(tabs.querySelectorAll('.prod-film-tab'));
+  var abouts = Array.prototype.slice.call(document.querySelectorAll('.prod-film-about'));
+  var page = document.getElementById('signFilmPage');
+  tabs.hidden = false;
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){
+      if (b.classList.contains('on')) return;
+      buttons.forEach(function(x){ var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      film.pause();
+      film.setAttribute('poster', b.getAttribute('data-poster'));
+      film.setAttribute('src', b.getAttribute('data-src'));
+      abouts.forEach(function(a){ a.hidden = a.getAttribute('data-film') !== b.getAttribute('data-film'); });
+      if (page) page.setAttribute('href', b.getAttribute('data-page'));
+    });
+  });
 })();
 </script>
 
