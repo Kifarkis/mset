@@ -620,8 +620,8 @@ window.MSET_TRANSLATIONS = {
   "form.notice":         { sv: "Vi svarar inom en arbetsdag. Era uppgifter används endast för att besvara er förfrågan.",
                            da: "Vi svarer inden for en hverdag. Jeres oplysninger bruges kun til at besvare jeres henvendelse." },
   "form.success.title":  { sv: "Meddelande mottaget.",    da: "Besked modtaget." },
-  "form.success.body":   { sv: "Tack — vi svarar inom en arbetsdag. Är det brådskande, mejla",
-                           da: "Tak — vi svarer inden for en hverdag. Hvis det haster, send en e-mail til" },
+  "form.success.body":   { sv: "Tack, vi svarar inom en arbetsdag. Är det brådskande, mejla",
+                           da: "Tak, vi svarer inden for en hverdag. Hvis det haster, send en e-mail til" },
 
   "footer.brand.body":   { sv: "Life science-IT och AI-konsulting. Oberoende, hemmastadda i reglerad industri, baserade i Skåne.",
                            da: "Life science-IT og AI-rådgivning. Uafhængige, hjemme i den regulerede industri, baseret i Skåne." },
@@ -1418,8 +1418,8 @@ window.MSET_TRANSLATIONS = {
   "footer.col.products": { sv: "Produkter", da: "Produkter" },
   "footer.allproducts": { sv: "Alla produkter", da: "Alle produkter" },
   "footer.a11y": { sv: "Tillgänglighet", da: "Tilgængelighed" },
-  "form.notice2": { sv: "Skickas till MSET via Formspree, som kontrollerar att det inte är skräppost. Vi svarar inom en arbetsdag och använder era uppgifter bara för att svara – se",
-                    da: "Sendes til MSET via Formspree, som kontrollerer, at det ikke er spam. Vi svarer inden for en hverdag og bruger kun jeres oplysninger til at svare – se" },
+  "form.notice2": { sv: "Skickas till MSET via Formspree, som kontrollerar att det inte är skräppost. Vi svarar inom en arbetsdag och använder era uppgifter bara för att svara. Se",
+                    da: "Sendes til MSET via Formspree, som kontrollerer, at det ikke er spam. Vi svarer inden for en hverdag og bruger kun jeres oplysninger til at svare. Se" },
   "form.notice.link": { sv: "integritetspolicyn", da: "privatlivspolitikken" },
 
   "title.a11y": { sv: "Tillgänglighetsredogörelse · MSET", da: "Tilgængelighedserklæring · MSET" },
