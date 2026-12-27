@@ -1042,7 +1042,7 @@ window.MSET_TRANSLATIONS = {
   "privacy.contact.p.suffix": { sv: "med ”Integritetsfråga” i ämnesraden så svarar vi inom en arbetsdag.", da: "med ”Spørgsmål om privatliv” i emnefeltet, så svarer vi inden for en arbejdsdag." },
 
   "about.chip.10": { sv: "Redo för NIS2 och ISO 27001", da: "Klar til NIS2 og ISO 27001" },
-  "title.index": { sv: "MSET — Säkerhet som en tjänst · IT- och AI-konsulting för life science", da: "MSET — Säkerhet som en tjänst · IT- og AI-rådgivning til life science" },
+  "title.index": { sv: "MSET — Säkerhet som en tjänst · IT- och AI-konsulting för life science", da: "MSET · IT- og AI-rådgivning til life science" },
   "title.ai": { sv: "AI-konsulting — MSET", da: "AI-rådgivning — MSET" },
   "title.sat": { sv: "Utbildning i säkerhetsmedvetenhet — MSET", da: "Træning i sikkerhedsbevidsthed — MSET" },
   "title.strategy": { sv: "IT-strategi och ledarskap — MSET", da: "IT-strategi og ledelse — MSET" },
@@ -1382,11 +1382,17 @@ window.MSET_TRANSLATIONS = {
   "prod.film.sign": { sv: "Signera", da: "Underskriv" },
   "prod.film.template": { sv: "Gör det till en mall", da: "Gør det til en skabelon" },
   "prod.film.follow": { sv: "Följ dokumentet till det är klart", da: "Følg dokumentet, til det er færdigt" },
+  "prod.film.check": { sv: "Kontrollera ett signerat dokument", da: "Kontrollér et underskrevet dokument" },
+  "prod.film.order": { sv: "Ordning, påminnelser, frist", da: "Rækkefølge, påmindelser, frist" },
+  "prod.film.team": { sv: "Sätt upp ditt team", da: "Sæt dit team op" },
   "prod.film.part11": { sv: "En Part 11-signatur", da: "En Part 11-underskrift" },
   "prod.film.about.send": { sv: "Skicka ett dokument, 43 sekunder.", da: "Send et dokument, 43 sekunder." },
   "prod.film.about.sign": { sv: "Det undertecknaren ser, 38 sekunder.", da: "Det underskriveren ser, 38 sekunder." },
   "prod.film.about.template": { sv: "Gör en mall, 52 sekunder.", da: "Lav en skabelon, 52 sekunder." },
   "prod.film.about.follow": { sv: "Följ ett dokument till det är klart, 57 sekunder.", da: "Følg et dokument, til det er færdigt, 57 sekunder." },
+  "prod.film.about.check": { sv: "Kontrollera ett signerat dokument själv, 36 sekunder.", da: "Kontrollér selv et underskrevet dokument, 36 sekunder." },
+  "prod.film.about.order": { sv: "Signeringsordning, påminnelser och en frist, 51 sekunder.", da: "Underskriftsrækkefølge, påmindelser og en frist, 51 sekunder." },
+  "prod.film.about.team": { sv: "Sätt upp ditt team, 33 sekunder.", da: "Sæt dit team op, 33 sekunder." },
   "prod.film.about.part11": { sv: "En signatur enligt 21 CFR Part 11, 56 sekunder.", da: "En underskrift efter 21 CFR Part 11, 56 sekunder." },
   "prod.film.note": { sv: "Inspelat i MSET Sign med demonstrationsdata. Berättarröst och texter i bild på engelska.", da: "Optaget i MSET Sign med demonstrationsdata. Fortællerstemme og tekster i billedet på engelsk." },
   "prod.film.read": { sv: "Läs vad filmen säger", da: "Læs hvad filmen siger" },
@@ -1449,3 +1455,11 @@ window.MSET_TRANSLATIONS = {
   "a11y.review": { sv: "Vi ser över redogörelsen när de här sidorna ändras. Den sågs senast över den 17 december 2026.",
                    da: "Vi gennemgår erklæringen, når disse sider ændres. Den blev senest gennemgået den 17. december 2026." },
 };
+
+(function(){
+  var made = '2026', now = String(new Date().getFullYear()), say = function(s){ return s.replace(made, now); };
+  if (now <= made) return;
+  var words = window.MSET_TRANSLATIONS['footer.copyright'];
+  words.sv = say(words.sv); words.da = say(words.da);
+  document.querySelectorAll('[data-i18n="footer.copyright"]').forEach(function(el){ el.textContent = say(el.textContent); });
+})();
