@@ -3,7 +3,7 @@
 <html lang="da" data-lang-en="/products" data-lang-sv="/sv/products" data-lang-da="/da/products">
 <head>
 <meta charset="utf-8"/>
-<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com https://sign.mset.app; media-src 'self' https://sign.mset.app; connect-src 'self' https://formspree.io https://mset.goatcounter.com; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com https://sign.mset.app https://transcribe.mset.app; media-src 'self' https://sign.mset.app https://transcribe.mset.app; connect-src 'self' https://formspree.io https://mset.goatcounter.com; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <script>(function(h){try{var q=new URLSearchParams(location.search),r=/^(en|sv|da)$/,t=location.hash,a=q.get('lang')||'',b=t.slice(1),m=h.lang,l=r.test(a)?a:r.test(b)?b:'';if(r.test(b))t='';if(l)localStorage.setItem('mset_lang',l);else if(m==='en')l=localStorage.getItem('mset_lang')||(navigator.language||'').slice(0,2);if(r.test(l)&&l!==m){q.delete('lang');var s=q.toString();location.replace(h.getAttribute('data-lang-'+l)+(s?'?'+s:'')+t);}}catch(e){}})(document.documentElement);</script>
@@ -59,6 +59,17 @@
    "applicationCategory": "BusinessApplication",
    "operatingSystem": "Web",
    "description": "Electronic signatures for regulated work, from a simple signature to a qualified one.",
+   "provider": {
+    "@id": "https://mset.se/#organization"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "MSET Transcribe",
+   "url": "https://transcribe.mset.app/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "description": "Meeting transcripts, summaries and actions that stay in your own Microsoft 365.",
    "provider": {
     "@id": "https://mset.se/#organization"
    }
@@ -1526,6 +1537,15 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .prod-legal+.prod-legal{margin-top:.6rem}
 .prod-film{margin:2.6rem auto 0;max-width:860px}
 .prod-film-title{font:500 1.45rem/1.25 'Fraunces',Georgia,serif;color:#0A1628;margin:0 0 .9rem;text-align:center}
+.prod-film{scroll-margin-top:96px}
+.prod-film-pick{display:flex;width:max-content;max-width:100%;margin:0 auto 16px;padding:4px;gap:4px;border-radius:999px;background:#E3EEE4}
+.prod-film-pick[hidden]{display:none}
+.prod-film-pick button{font:600 .95rem/1.2 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 20px;min-height:44px;border:0;border-radius:999px;background:transparent;color:#1B4A22;cursor:pointer}
+.prod-film-pick button[aria-pressed="true"]{background:#1B4A22;color:#F5F3ED}
+.prod-film-pick button:focus-visible,.prod-film-link:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
+.prod-film-pick button{white-space:nowrap}
+@media (max-width:360px){.prod-film-pick button{padding:10px 13px;font-size:.88rem}}
+.prod-film-link{align-self:center;padding:10px 0;color:#2E6E38;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .prod-film-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 14px}
 .prod-film-tabs[hidden]{display:none}
 .prod-film-tab{font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;cursor:pointer;background:transparent;color:#0A1628;border:1px solid rgba(10,22,40,.14)}
@@ -1896,7 +1916,7 @@ body>#products{flex:1 0 auto}
 <div class="deep-row-desc" data-i18n="nav.products.trust-desc">Et trust center: jeres compliance-status på nettet, nem adgang for auditorer.</div>
 </a>
 <a class="deep-row" data-goatcounter-click="to-products-transcribe" data-goatcounter-title="To the transcribe product" href="/da/products#transcribe" role="menuitem">
-<div class="deep-row-label"><span>MSET Transcribe</span> <span class="soon" data-i18n="nav.soon">Kommer snart</span></div>
+<div class="deep-row-label"><span>MSET Transcribe</span></div>
 <div class="deep-row-desc" data-i18n="nav.products.transcribe-desc">Transskribering af møder, med resuméer og handlingspunkter at dele.</div>
 </a>
 <a class="deep-row primary" href="/da/products" role="menuitem">
@@ -1964,7 +1984,7 @@ body>#products{flex:1 0 auto}
 <div>
 <span class="eyebrow num" data-i18n="prod.eyebrow">Produkter</span>
 <h1 class="section-title"><span data-i18n="prod.h1.1">Software vi bygger til</span> <em data-i18n="prod.h1.2">regulerede teams.</em></h1>
-<p class="section-lede" data-i18n="prod.lede">De samme krav, som vi stiller for vores kunder – valideret, dokumenteret og klart om, hvor jeres data er. MSET Sign findes nu; Trust og Transcribe er på vej, skriv til os, hvis I vil være blandt de første.</p>
+<p class="section-lede" data-i18n="prod.lede">De samme krav, som vi stiller for vores kunder – valideret, dokumenteret og klart om, hvor jeres data er. MSET Sign og MSET Transcribe findes nu; MSET Trust er på vej, skriv til os, hvis I vil være blandt de første.</p>
 </div>
 <div><a class="btn btn-ghost" data-i18n="prod.cta" href="/da/#contact">Spørg om tidlig adgang</a></div>
 </div>
@@ -1988,17 +2008,23 @@ body>#products{flex:1 0 auto}
 <ul class="service-item-list"><li data-i18n="prod.trust.l1">Jeres compliance-status på nettet</li><li data-i18n="prod.trust.l2">Nem adgang for auditorer</li><li data-i18n="prod.trust.l3">Hvem så hvad, og hvornår</li></ul>
 </div>
 <div class="service-item" id="transcribe">
-<span class="prod-badge" data-i18n="nav.soon">Kommer snart</span>
+<span class="prod-badge live" data-i18n="prod.badge.live">Tilgængelig nu</span>
 <div class="prod-scene ps-trans"><canvas id="prodCanvas2" aria-hidden="true"></canvas><svg viewBox="0 0 300 150" aria-hidden="true"><g class="wave"><rect x="82.0" y="68.0" width="4.400" height="14" rx="2.200" style="--i:0"/><rect x="90.2" y="62.0" width="4.400" height="26" rx="2.200" style="--i:1"/><rect x="98.4" y="55.0" width="4.400" height="40" rx="2.200" style="--i:2"/><rect x="106.6" y="64.0" width="4.400" height="22" rx="2.200" style="--i:3"/><rect x="114.8" y="48.0" width="4.400" height="54" rx="2.200" style="--i:4"/><rect x="123.0" y="58.0" width="4.400" height="34" rx="2.200" style="--i:5"/><rect x="131.2" y="44.0" width="4.400" height="62" rx="2.200" style="--i:6"/><rect x="139.4" y="53.0" width="4.400" height="44" rx="2.200" style="--i:7"/><rect x="147.6" y="61.0" width="4.400" height="28" rx="2.200" style="--i:8"/><rect x="155.8" y="46.0" width="4.400" height="58" rx="2.200" style="--i:9"/><rect x="164.0" y="57.0" width="4.400" height="36" rx="2.200" style="--i:10"/><rect x="172.2" y="50.0" width="4.400" height="50" rx="2.200" style="--i:11"/><rect x="180.4" y="63.0" width="4.400" height="24" rx="2.200" style="--i:12"/><rect x="188.6" y="54.0" width="4.400" height="42" rx="2.200" style="--i:13"/><rect x="196.8" y="66.0" width="4.400" height="18" rx="2.200" style="--i:14"/><rect x="205.0" y="59.0" width="4.400" height="32" rx="2.200" style="--i:15"/><rect x="213.2" y="69.0" width="4.400" height="12" rx="2.200" style="--i:16"/></g><g class="text"><g class="tl t0"><circle class="sp0" cx="80" cy="26" r="6"/><rect x="94" y="20" width="118" height="4.500" rx="2.200"/><rect class="dim" x="94" y="28.5" width="84" height="4.500" rx="2.200"/></g><g class="tl t1"><circle class="sp1" cx="80" cy="50" r="6"/><rect x="94" y="44" width="96" height="4.500" rx="2.200"/><rect class="dim" x="94" y="52.5" width="122" height="4.500" rx="2.200"/></g><g class="tl t2"><circle class="sp0" cx="80" cy="74" r="6"/><rect x="94" y="68" width="126" height="4.500" rx="2.200"/><rect class="dim" x="94" y="76.5" width="60" height="4.500" rx="2.200"/></g></g><g class="todo d0"><rect class="bx" x="74" y="97" width="14" height="14" rx="3.500"/><path class="ck" pathLength="1" d="M77.500 104l2.800 2.800 4.800-5.400"/><rect x="94" y="101.8" width="92" height="4.500" rx="2.200"/></g><g class="todo d1"><rect class="bx" x="74" y="119" width="14" height="14" rx="3.500"/><path class="ck" pathLength="1" d="M77.500 126l2.800 2.800 4.800-5.400"/><rect x="94" y="123.8" width="74" height="4.500" rx="2.200"/></g></svg></div>
 <h2 class="service-item-title">MSET Transcribe</h2>
-<p class="service-item-body" data-i18n="prod.transcribe.body">Transskribering af møder til teams, der ikke kan sende optagelser hvor som helst – Teams-møder og møder ansigt til ansigt eller i telefonen optaget med Plaud. Resuméer og handlingspunkter, delt med dem, du vælger.</p>
-<ul class="service-item-list"><li data-i18n="prod.transcribe.l1">Transskriptioner, resuméer og handlingspunkter</li><li data-i18n="prod.transcribe.l2">Jeres møder bliver i jeres eget Microsoft 365</li><li data-i18n="prod.transcribe.l3">Bruges ikke til træning</li></ul>
+<p class="service-item-body" data-i18n="prod.transcribe.body">Transskribering af møder til teams, der ikke kan sende optagelser hvor som helst. Optag i browseren, upload en fil, eller importér fra Teams eller Plaud.</p>
+<ul class="service-item-list"><li data-i18n="prod.transcribe.l1">Transskriptioner, resuméer og handlingspunkter</li><li data-i18n="prod.transcribe.l4">Hvert møde tilhører den, der optog det, og læses ikke af andre, medmindre vedkommende deler det</li><li data-i18n="prod.transcribe.l2">Jeres møder bliver i jeres eget Microsoft 365</li><li data-i18n="prod.transcribe.l3">Bruges ikke til at træne AI</li><li data-i18n="prod.transcribe.l5">Møder på dansk, svensk og engelsk; appen findes på engelsk og svensk</li></ul>
+<div class="prod-actions">
+<a class="btn btn-forest" data-i18n="prod.transcribe.try" data-goatcounter-click="try-transcribe" data-goatcounter-title="Try MSET Transcribe" data-transcribe-href="" href="https://transcribe.mset.app/" target="_blank" rel="noopener">Prøv MSET Transcribe</a>
+<a class="btn btn-ghost" data-i18n="prod.transcribe.who" data-goatcounter-click="to-transcribe-privacy" data-goatcounter-title="Who can read a meeting" data-transcribe-href="#privacy" href="https://transcribe.mset.app/#privacy" target="_blank" rel="noopener">Hvem kan læse et møde</a>
+<a class="prod-film-link" data-i18n="prod.transcribe.film" data-goatcounter-click="show-film-transcribe" data-goatcounter-title="See it in 40 seconds" data-show-film="tr-minutes" href="https://transcribe.mset.app/films/from-recording-to-minutes">Se det på 40 sekunder</a>
+</div>
 </div>
 </div>
 <button type="button" class="film-button" aria-label="Sæt animationen på pause" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
-<div class="prod-film" id="sign-film">
-<h2 class="prod-film-title" data-i18n="prod.film.h">Se hvordan det foregår i MSET Sign</h2>
-<div class="prod-film-tabs" role="group" aria-label="Vælg film" data-i18n-aria="aria.sign-films" hidden>
+<div class="prod-film" id="films">
+<h2 class="prod-film-title" id="sign-film" data-i18n="prod.film.h">Se hvordan det foregår</h2>
+<div class="prod-film-pick" role="group" aria-label="Vælg produkt" data-i18n-aria="aria.film-product" hidden><button type="button" aria-pressed="true" data-product="sign">MSET Sign</button><button type="button" aria-pressed="false" data-product="transcribe" data-goatcounter-click="films-transcribe" data-goatcounter-title="Films: MSET Transcribe">MSET Transcribe</button></div>
+<div class="prod-film-tabs" data-product="sign" role="group" aria-label="Vælg film" data-i18n-aria="aria.sign-films" hidden>
 <button type="button" class="prod-film-tab on" aria-pressed="true" data-film="send" data-src="https://sign.mset.app/static/media/sign-send.mp4" data-poster="/media/sign-send.jpg" data-page="https://sign.mset.app/films/send-a-document" data-goatcounter-click="film-send" data-goatcounter-title="Film: Send a document" data-i18n="prod.film.send">Send et dokument</button>
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="sign" data-src="https://sign.mset.app/static/media/sign-sign.mp4" data-poster="https://sign.mset.app/static/media/sign-sign.jpg" data-page="https://sign.mset.app/films/what-your-signer-sees" data-goatcounter-click="film-sign" data-goatcounter-title="Film: Sign it" data-i18n="prod.film.sign">Underskriv</button>
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="template" data-src="https://sign.mset.app/static/media/sign-template.mp4" data-poster="https://sign.mset.app/static/media/sign-template.jpg" data-page="https://sign.mset.app/films/make-it-a-template" data-goatcounter-click="film-template" data-goatcounter-title="Film: Make it a template" data-i18n="prod.film.template">Gør det til en skabelon</button>
@@ -2008,8 +2034,18 @@ body>#products{flex:1 0 auto}
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="team" data-src="https://sign.mset.app/static/media/sign-team.mp4" data-poster="https://sign.mset.app/static/media/sign-team.jpg" data-page="https://sign.mset.app/films/set-up-your-team" data-goatcounter-click="film-team" data-goatcounter-title="Film: Set up your team" data-i18n="prod.film.team">Sæt dit team op</button>
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="part11" data-src="https://sign.mset.app/static/media/sign-part11.mp4" data-poster="https://sign.mset.app/static/media/sign-part11.jpg" data-page="https://sign.mset.app/films/a-part-11-signature" data-goatcounter-click="film-part11" data-goatcounter-title="Film: A Part 11 signature" data-i18n="prod.film.part11">En Part 11-underskrift</button>
 </div>
-<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="En kort film om MSET Sign" data-i18n-aria="aria.sign-film"></video></div>
-<p class="prod-film-note"><span class="prod-film-about" data-film="send" data-i18n="prod.film.about.send">Send et dokument, 43 sekunder.</span><span class="prod-film-about" data-film="sign" data-i18n="prod.film.about.sign" hidden>Det underskriveren ser, 38 sekunder.</span><span class="prod-film-about" data-film="template" data-i18n="prod.film.about.template" hidden>Lav en skabelon, 52 sekunder.</span><span class="prod-film-about" data-film="follow" data-i18n="prod.film.about.follow" hidden>Følg et dokument, til det er færdigt, 57 sekunder.</span><span class="prod-film-about" data-film="check" data-i18n="prod.film.about.check" hidden>Kontrollér selv et underskrevet dokument, 36 sekunder.</span><span class="prod-film-about" data-film="order" data-i18n="prod.film.about.order" hidden>Underskriftsrækkefølge, påmindelser og en frist, 51 sekunder.</span><span class="prod-film-about" data-film="team" data-i18n="prod.film.about.team" hidden>Sæt dit team op, 33 sekunder.</span><span class="prod-film-about" data-film="part11" data-i18n="prod.film.about.part11" hidden>En underskrift efter 21 CFR Part 11, 56 sekunder.</span> <span data-i18n="prod.film.note">Optaget i MSET Sign med demonstrationsdata. Fortællerstemme og tekster i billedet på engelsk.</span> <a id="signFilmPage" href="https://sign.mset.app/films/send-a-document" target="_blank" rel="noopener" data-i18n="prod.film.read">Læs hvad filmen siger</a></p>
+<div class="prod-film-tabs" data-product="transcribe" role="group" aria-label="Vælg film" data-i18n-aria="aria.sign-films" hidden>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-minutes" data-src="https://transcribe.mset.app/media/transcribe-minutes-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-minutes.jpg" data-page="https://transcribe.mset.app/films/from-recording-to-minutes" data-goatcounter-click="film-tr-minutes" data-goatcounter-title="Film: From recording to minutes" data-i18n="prod.film.tr.minutes">Fra optagelse til referat</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-followup" data-src="https://transcribe.mset.app/media/transcribe-followup-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-followup.jpg" data-page="https://transcribe.mset.app/films/after-the-meeting" data-goatcounter-click="film-tr-followup" data-goatcounter-title="Film: After the meeting" data-i18n="prod.film.tr.followup">Efter mødet</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-share" data-src="https://transcribe.mset.app/media/transcribe-share-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-share.jpg" data-page="https://transcribe.mset.app/films/share-and-review" data-goatcounter-click="film-tr-share" data-goatcounter-title="Film: Share and review" data-i18n="prod.film.tr.share">Del og gennemgå</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-sign" data-src="https://transcribe.mset.app/media/transcribe-sign-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-sign.jpg" data-page="https://transcribe.mset.app/films/from-final-minutes-to-signature" data-goatcounter-click="film-tr-sign" data-goatcounter-title="Film: Final minutes, signed" data-i18n="prod.film.tr.sign">Endeligt referat, underskrevet</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-prep" data-src="https://transcribe.mset.app/media/transcribe-prep-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-prep.jpg" data-page="https://transcribe.mset.app/films/before-the-meeting" data-goatcounter-click="film-tr-prep" data-goatcounter-title="Film: Before the meeting" data-i18n="prod.film.tr.prep">Før mødet</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-ask" data-src="https://transcribe.mset.app/media/transcribe-ask-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-ask.jpg" data-page="https://transcribe.mset.app/films/ask-your-meetings" data-goatcounter-click="film-tr-ask" data-goatcounter-title="Film: Ask your meetings" data-i18n="prod.film.tr.ask">Spørg dine møder</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-offrecord" data-src="https://transcribe.mset.app/media/transcribe-offrecord-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-offrecord.jpg" data-page="https://transcribe.mset.app/films/off-the-record" data-goatcounter-click="film-tr-offrecord" data-goatcounter-title="Film: Off the record" data-i18n="prod.film.tr.offrecord">Slet fra referatet</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-verify" data-src="https://transcribe.mset.app/media/transcribe-verify-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-verify.jpg" data-page="https://transcribe.mset.app/films/check-an-ai-written-file" data-goatcounter-click="film-tr-verify" data-goatcounter-title="Film: Check an AI-written file" data-i18n="prod.film.tr.verify">Kontrollér en AI-skrevet fil</button>
+</div>
+<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="En kort film om produktet" data-i18n-aria="aria.sign-film"></video></div>
+<p class="prod-film-note"><span class="prod-film-about" data-film="send" data-i18n="prod.film.about.send">Send et dokument, 43 sekunder.</span><span class="prod-film-about" data-film="sign" data-i18n="prod.film.about.sign" hidden>Det underskriveren ser, 38 sekunder.</span><span class="prod-film-about" data-film="template" data-i18n="prod.film.about.template" hidden>Lav en skabelon, 52 sekunder.</span><span class="prod-film-about" data-film="follow" data-i18n="prod.film.about.follow" hidden>Følg et dokument, til det er færdigt, 57 sekunder.</span><span class="prod-film-about" data-film="check" data-i18n="prod.film.about.check" hidden>Kontrollér selv et underskrevet dokument, 36 sekunder.</span><span class="prod-film-about" data-film="order" data-i18n="prod.film.about.order" hidden>Underskriftsrækkefølge, påmindelser og en frist, 51 sekunder.</span><span class="prod-film-about" data-film="team" data-i18n="prod.film.about.team" hidden>Sæt dit team op, 33 sekunder.</span><span class="prod-film-about" data-film="part11" data-i18n="prod.film.about.part11" hidden>En underskrift efter 21 CFR Part 11, 56 sekunder.</span><span class="prod-film-about" data-film="tr-minutes" data-i18n="prod.film.about.tr.minutes" hidden>Fra optagelse til færdigt referat, 41 sekunder.</span><span class="prod-film-about" data-film="tr-followup" data-i18n="prod.film.about.tr.followup" hidden>Det du gør efter mødet, 31 sekunder.</span><span class="prod-film-about" data-film="tr-share" data-i18n="prod.film.about.tr.share" hidden>Del et møde og få det gennemgået, 51 sekunder.</span><span class="prod-film-about" data-film="tr-sign" data-i18n="prod.film.about.tr.sign" hidden>Få det endelige referat underskrevet, 25 sekunder.</span><span class="prod-film-about" data-film="tr-prep" data-i18n="prod.film.about.tr.prep" hidden>Forbered det næste møde, 30 sekunder.</span><span class="prod-film-about" data-film="tr-ask" data-i18n="prod.film.about.tr.ask" hidden>Stil et spørgsmål på tværs af dine møder, 21 sekunder.</span><span class="prod-film-about" data-film="tr-offrecord" data-i18n="prod.film.about.tr.offrecord" hidden>Slet noget fra referatet, 39 sekunder.</span><span class="prod-film-about" data-film="tr-verify" data-i18n="prod.film.about.tr.verify" hidden>Kontrollér en fil, som AI har skrevet, 25 sekunder.</span> <span class="prod-film-of" data-product="sign" data-i18n="prod.film.note">Optaget i MSET Sign med demonstrationsdata. Fortællerstemme og tekster i billedet på engelsk.</span><span class="prod-film-of" data-product="transcribe" data-i18n="prod.film.note.tr" hidden>Optaget i MSET Transcribe med demonstrationsdata. Fortællerstemme og tekster i billedet på engelsk.</span> <a id="signFilmPage" href="https://sign.mset.app/films/send-a-document" target="_blank" rel="noopener" data-i18n="prod.film.read">Læs hvad filmen siger</a></p>
 </div>
 <p class="prod-legal"><span data-i18n="prod.legal">Én databehandleraftale gælder for alle produkter –</span> <a href="/dpa" data-i18n="prod.legal.link">læs den her</a>.</p>
 <p class="prod-legal"><span data-i18n="prod.isms">MSET driver sit ledelsessystem for informationssikkerhed i henhold til ISO/IEC 27001:2022. Certificering hos et akkrediteret certificeringsorgan er planlagt. Vores Statement of Applicability (anvendelseserklæring) kan fås på anmodning.</span></p>
@@ -2222,23 +2258,42 @@ body>#products{flex:1 0 auto}
 
 <script>
 (function(){
-  var film = document.getElementById('signFilm'), tabs = document.querySelector('.prod-film-tabs');
-  if (!film || !tabs) return;
-  var buttons = Array.prototype.slice.call(tabs.querySelectorAll('.prod-film-tab'));
-  var abouts = Array.prototype.slice.call(document.querySelectorAll('.prod-film-about'));
-  var page = document.getElementById('signFilmPage');
-  tabs.hidden = false;
-  buttons.forEach(function(b){
-    b.addEventListener('click', function(){
-      if (b.classList.contains('on')) return;
+  var film = document.getElementById('signFilm'), box = document.getElementById('films');
+  if (!film || !box) return;
+  function all(q){ return Array.prototype.slice.call(document.querySelectorAll(q)); }
+  var buttons = all('.prod-film-tab'), abouts = all('.prod-film-about'), groups = all('.prod-film-tabs'), notes = all('.prod-film-of');
+  var picks = all('.prod-film-pick button'), page = document.getElementById('signFilmPage');
+  var now = 'sign', last = {};
+  function show(b){
+    var key = b.getAttribute('data-film');
+    if (!b.classList.contains('on')){
       buttons.forEach(function(x){ var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
       film.pause();
       film.setAttribute('poster', b.getAttribute('data-poster'));
       film.setAttribute('src', b.getAttribute('data-src'));
-      abouts.forEach(function(a){ a.hidden = a.getAttribute('data-film') !== b.getAttribute('data-film'); });
+      abouts.forEach(function(a){ a.hidden = a.getAttribute('data-film') !== key; });
       if (page) page.setAttribute('href', b.getAttribute('data-page'));
+    }
+    now = b.parentNode.getAttribute('data-product'); last[now] = b;
+    groups.forEach(function(g){ g.hidden = g.getAttribute('data-product') !== now; });
+    notes.forEach(function(n){ n.hidden = n.getAttribute('data-product') !== now; });
+    picks.forEach(function(p){ p.setAttribute('aria-pressed', p.getAttribute('data-product') === now ? 'true' : 'false'); });
+  }
+  function first(product){ return last[product] || box.querySelector('.prod-film-tabs[data-product="' + product + '"] .prod-film-tab'); }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ show(b); }); });
+  picks.forEach(function(p){ p.addEventListener('click', function(){ if (p.getAttribute('data-product') !== now) show(first(p.getAttribute('data-product'))); }); });
+  all('a[data-show-film]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      show(box.querySelector('[data-film="' + a.getAttribute('data-show-film') + '"]'));
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      box.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+      film.focus({ preventScroll: true });
     });
   });
+  box.querySelector('.prod-film-pick').hidden = false;
+  show(buttons[0]);
 })();
 </script>
 
@@ -2361,6 +2416,9 @@ body>#products{flex:1 0 auto}
     });
     document.querySelectorAll('a[data-sign-href]').forEach(function(a){
       a.setAttribute('href', 'https://sign.mset.app/' + (lang === 'sv' || lang === 'da' ? lang : '') + a.getAttribute('data-sign-href'));
+    });
+    document.querySelectorAll('a[data-transcribe-href]').forEach(function(a){
+      a.setAttribute('href', 'https://transcribe.mset.app/' + (lang === 'sv' ? lang : '') + a.getAttribute('data-transcribe-href'));
     });
     if (typeof window.__msetApplyI18n === 'function') window.__msetApplyI18n();
   }
