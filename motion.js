@@ -20,7 +20,7 @@
     document.addEventListener('visibilitychange', function(){ me.wake(); });
     this.wake();
   }
-  Film.prototype.running = function(){ return this.seen && !this.paused && !document.hidden; };
+  Film.prototype.running = function(){ return this.seen && !this.paused && !this.holding && !document.hidden; };
   Film.prototype.wake = function(){
     var on = this.running();
     this.el.classList.toggle('film-held', !on);
@@ -77,7 +77,21 @@
     document.documentElement.classList.remove('world-wait');
   }
 
+  function mapButton(b){
+    var box = b.parentNode, held = false;
+    function film(){ return M.films.filter(function(f){ return f.el === box; })[0]; }
+    function show(v){
+      var f = film();
+      if (v === box.classList.contains('show-map')) return;
+      if (f && !still){ if (v){ held = f.paused; f.setPaused(true); } else if (!held) f.setPaused(false); }
+      box.classList.toggle('show-map', v); b.setAttribute('aria-pressed', v ? 'true' : 'false');
+    }
+    b.addEventListener('click', function(){ show(!box.classList.contains('show-map')); });
+    [].forEach.call(box.querySelectorAll('.world-steps button'), function(e){ e.addEventListener('click', function(){ held = false; show(false); }); });
+  }
+
   function start(){
+    [].forEach.call(document.querySelectorAll('[data-map-button]'), mapButton);
     settle();
     [].forEach.call(document.querySelectorAll('[data-film-loop]'), function(el){
       if (el.hasAttribute('data-film-own') || el.classList.contains('world-on')) return;

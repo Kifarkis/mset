@@ -2206,10 +2206,13 @@ nav.site-nav .nav-actions{margin:0 0 0 auto;display:flex;align-items:center;gap:
 nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important;text-decoration:none}
 @media (min-width:1180px){nav.site-nav .nav-links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0!important}}
 @media (max-width:980px){nav.site-nav .nav-actions{display:none}}
+nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space:nowrap}
+@media (min-width:981px) and (max-width:1179px){nav.site-nav .nav-inner{gap:12px}nav.site-nav .nav-links{gap:17px}nav.site-nav .nav-actions{gap:9px}nav.site-nav .nav-links a,nav.site-nav .nav-actions a.nav-cta{font-size:.88rem}}
 .deep-card.deep-wide{width:380px}
 .soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
 </style>
 <link href="/shell.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("world-wait")</script>
 <link href="/motion.css" rel="stylesheet"/>
 </head>
 <body data-lang="da">
@@ -2500,9 +2503,9 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </div>
 </div>
 <div class="hero-visual">
-<div class="hero-map-wrap" id="journeyFilm" data-film-loop="31" data-film-own role="group" aria-label="Animation: et team forlader en by i uorden, slår lejr, planlægger ruten fra en højderyg, krydser en flod på en ny bro og når havnen. Landskabet får sin farve, når de passerer." data-i18n-aria="aria.world">
+<div class="hero-map-wrap" id="journeyFilm" data-film-loop="42" data-film-own role="group" aria-label="Animation: et team forlader en by i uorden, slår lejr, planlægger ruten fra en højderyg, krydser en flod på en ny bro og når havnen. Landskabet får sin farve, når de passerer." data-i18n-aria="aria.world">
 <canvas id="worldScene" aria-hidden="true"></canvas>
-<div class="world-stops" aria-hidden="true"><span class="world-stop" data-stop="base"><small data-i18n="map.s1">TRIN 01 · VURDERING</small><b data-i18n="map.base">Nulægets basislejr</b></span><span class="world-stop" data-stop="ridge"><small data-i18n="map.s2">TRIN 02 · STRATEGI</small><b data-i18n="map.ridge">Roadmap-ryggen</b></span><span class="world-stop" data-stop="swamp"><b data-i18n="map.swamp">Integrationssumpen</b></span><span class="world-stop" data-stop="valley"><small data-i18n="map.s3">TRIN 03 · INTERIM</small><b data-i18n="map.valley">Leverancedalen</b></span><span class="world-stop" data-stop="sea"><b data-i18n="map.sea">Lettelsens hav</b></span></div>
+<div class="world-stops" aria-hidden="true"><span class="world-stop sign" data-stop="base"><span class="sg"><small><i>1</i><span data-i18n="world.s1">Vurdering</span></small><strong data-i18n="world.d1">Vi finder ud af, hvad du har, og hvor hullerne er.</strong><em data-i18n="map.base">Nulægets basislejr</em></span></span><span class="world-stop sign" data-stop="ridge"><span class="sg"><small><i>2</i><span data-i18n="world.s2">Strategi</span></small><strong data-i18n="world.d2">Du får en plan: hvad der skal gøres, og i hvilken rækkefølge.</strong><em data-i18n="map.ridge">Roadmap-ryggen</em></span></span><span class="world-stop sign" data-stop="swamp"><span class="sg"><small><i>3</i><span data-i18n="world.s3">Interim</span></small><strong data-i18n="world.d3">Vi træder ind som din IT-chef og får det gjort.</strong><em data-i18n="map.swamp">Integrationssumpen</em></span></span><span class="world-stop sign" data-stop="sea"><span class="sg"><small><i>4</i><span data-i18n="world.s4">På plads</span></small><strong data-i18n="world.d4">Din IT virker, og dit eget team driver den.</strong><em data-i18n="map.sea">Lettelsens hav</em></span></span></div>
 <svg class="hm-journey-map" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img"
        aria-label="Rejsekort, hvor MSET-diamanten rejser gennem symbolske destinationer" data-i18n-aria="aria.journey-map">
 
@@ -2868,6 +2871,8 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 
   </svg>
 <button type="button" class="film-button" aria-label="Sæt animationen på pause" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+<button type="button" class="map-button" data-map-button aria-pressed="false"><span class="to-map" data-i18n="world.map">Kort</span><span class="from-map" data-i18n="world.back">Tilbage</span></button>
+<ol class="world-say"><li data-say="base" data-i18n="world.d1">Vi finder ud af, hvad du har, og hvor hullerne er.</li><li data-say="ridge" data-i18n="world.d2">Du får en plan: hvad der skal gøres, og i hvilken rækkefølge.</li><li data-say="swamp" data-i18n="world.d3">Vi træder ind som din IT-chef og får det gjort.</li><li data-say="sea" data-i18n="world.d4">Din IT virker, og dit eget team driver den.</li></ol>
 <div class="world-steps"><button type="button"><i>1</i><span data-i18n="world.s1">Vurdering</span></button><button type="button"><i>2</i><span data-i18n="world.s2">Strategi</span></button><button type="button"><i>3</i><span data-i18n="world.s3">Interim</span></button><button type="button"><i>4</i><span data-i18n="world.s4">På plads</span></button></div>
 </div>
 </div>

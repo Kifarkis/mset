@@ -1494,6 +1494,8 @@ nav.site-nav .nav-actions{margin:0 0 0 auto;display:flex;align-items:center;gap:
 nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important;text-decoration:none}
 @media (min-width:1180px){nav.site-nav .nav-links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0!important}}
 @media (max-width:960px){nav.site-nav .nav-actions{display:none}}
+nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space:nowrap}
+@media (min-width:981px) and (max-width:1179px){nav.site-nav .nav-inner{gap:12px}nav.site-nav .nav-links{gap:17px}nav.site-nav .nav-actions{gap:9px}nav.site-nav .nav-links a,nav.site-nav .nav-actions a.nav-cta{font-size:.88rem}}
 .deep-card.deep-wide{width:380px}
 .soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
 </style>
@@ -1539,6 +1541,7 @@ body>#products{flex:1 0 auto}
 
 </style>
 <link href="/shell.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("world-wait")</script>
 <link href="/motion.css" rel="stylesheet"/>
 </head>
 <body data-lang="en">
