@@ -1,0 +1,3009 @@
+<!DOCTYPE html>
+
+<html lang="da" data-lang-en="/ai" data-lang-sv="/sv/ai" data-lang-da="/da/ai">
+<head>
+<meta charset="utf-8"/>
+<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com; connect-src 'self' https://mset.goatcounter.com; form-action 'self'; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>(function(h){try{var q=new URLSearchParams(location.search),r=/^(en|sv|da)$/,t=location.hash,a=q.get('lang')||'',b=t.slice(1),m=h.lang,l=r.test(a)?a:r.test(b)?b:'';if(r.test(b))t='';if(l)localStorage.setItem('mset_lang',l);else if(m==='en')l=localStorage.getItem('mset_lang')||(navigator.language||'').slice(0,2);if(r.test(l)&&l!==m){q.delete('lang');var s=q.toString();location.replace(h.getAttribute('data-lang-'+l)+(s?'?'+s:'')+t);}}catch(e){}})(document.documentElement);</script>
+<link href="/favicon.svg?v=2" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png?v=2" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon-192.png?v=2" rel="apple-touch-icon" sizes="192x192"/>
+<link href="/favicon.ico?v=2" rel="alternate icon"/>
+<title data-i18n="title.ai">AI-rådgivning til pharma og life science · MSET</title>
+<meta content="AI til reguleret life science: hvilken AI I skal bruge, til hvad og med hvilke regler. Jeres data bliver hos jer, med audit trail og et menneske, der godkender." name="description"/>
+<link href="https://mset.se/da/ai" rel="canonical"/>
+<link href="https://mset.se/ai" hreflang="en" rel="alternate"/>
+<link href="https://mset.se/sv/ai" hreflang="sv" rel="alternate"/>
+<link href="https://mset.se/da/ai" hreflang="da" rel="alternate"/>
+<link href="https://mset.se/ai" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mset.se/da/ai" property="og:url"/>
+<meta content="AI-rådgivning til pharma og life science · MSET" property="og:title"/>
+<meta content="AI til reguleret life science: hvilken AI I skal bruge, til hvad og med hvilke regler. Jeres data bliver hos jer, med audit trail og et menneske, der godkender." property="og:description"/>
+<meta content="https://mset.se/og-image-ai.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AI Consulting by MSET — Your data. Your AI." property="og:image:alt"/>
+<meta content="da_DK" property="og:locale"/>
+<meta content="MSET" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AI-rådgivning til pharma og life science · MSET" name="twitter:title"/>
+<meta content="AI til reguleret life science: hvilken AI I skal bruge, til hvad og med hvilke regler. Jeres data bliver hos jer, med audit trail og et menneske, der godkender." name="twitter:description"/>
+<meta content="https://mset.se/og-image-ai.png" name="twitter:image"/>
+<meta content="AI Consulting by MSET" name="twitter:image:alt"/>
+<link as="font" crossorigin="" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#0A1628; --ink-2:#0F2338; --ink-3:#16304A; --ink-4:#1E3A55; --ink-5:#2A4A6A;
+  --sage-50:#F5F3ED; --sage-100:#ECE8DB; --sage-200:#D9D3BF;
+  --forest:#1B4A22; --forest-2:#0F3414; --forest-light:#2E6E38;
+  --emerald:#5BA364; --emerald-bright:#7EC389; --emerald-glow:#9BD7A4; --emerald-deep:#3B7D44;
+  --muted:#556a82; --muted-2:#6a7f96;
+  --danger:#C04040; --warn:#D97B2B;
+  --border:rgba(10,22,40,.09); --border-2:rgba(10,22,40,.14);
+  --shadow-sm:0 1px 2px rgba(10,22,40,.04), 0 2px 8px rgba(10,22,40,.04);
+  --shadow-md:0 4px 16px rgba(10,22,40,.06), 0 12px 32px rgba(10,22,40,.05);
+  --shadow-lg:0 10px 40px rgba(10,22,40,.10), 0 30px 60px rgba(10,22,40,.08);
+  --font-display:"Fraunces", Georgia, serif;
+  --font-body:"Plus Jakarta Sans", -apple-system, system-ui, sans-serif;
+  --font-mono:"JetBrains Mono", ui-monospace, monospace;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  background:var(--sage-50);
+  color:var(--ink);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none}
+
+.display{font-family:var(--font-display);font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.display em{font-style:italic;color:var(--forest)}
+.mono{font-family:var(--font-mono)}
+.eyebrow{
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--forest);font-weight:500;
+}
+
+.nav-logo{display:flex;align-items:center;gap:.75rem}
+.nav-logo .mark{width:44px;height:38px}
+.nav-logo .wordmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:1.45rem;line-height:.9;letter-spacing:-.01em;color:var(--sage-50);
+}
+.nav-logo .dot{
+  display:inline-block;width:.22em;height:.22em;
+  background:var(--emerald-bright);border-radius:50%;
+  vertical-align:.14em;margin-left:.08em;
+}
+
+.site-nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:#0A1628;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:background .2s;
+}
+.site-nav.scrolled{background:#0A1628}
+.nav-inner{
+  max-width:1280px;margin:0 auto;padding:.85rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;
+}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  font-size:.8rem;font-weight:500;
+  color:rgba(255,255,255,.68);letter-spacing:.005em;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--emerald-bright)}
+.nav-cta{
+  padding:.55rem 1.15rem;background:var(--emerald);
+  color:var(--ink)!important;border-radius:999px;
+  font-weight:600!important;transition:all .2s;
+  font-size:.85rem;
+}
+.nav-cta:hover{background:var(--emerald-bright);transform:translateY(-1px)}
+
+.nav-hamburger{
+  display:none;width:40px;height:40px;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  background:transparent;
+}
+.nav-hamburger span{
+  width:22px;height:2px;background:#fff;border-radius:2px;
+  transition:all .3s ease;
+}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.mobile-menu{
+  display:none;position:fixed;top:62px;left:0;right:0;
+  background:rgba(10,22,40,.98);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  z-index:99;padding:1.25rem 1.5rem;
+  flex-direction:column;
+  max-height:calc(100vh - 62px);
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior:contain;
+  opacity:0;transform:translateY(-8px);
+  transition:opacity .25s ease, transform .25s ease;
+}
+.mobile-menu.open{display:flex;opacity:1;transform:translateY(0)}
+.mobile-menu a{
+  color:rgba(255,255,255,.8);font-size:1rem;font-weight:500;
+  padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.06);
+}
+.mobile-menu a:last-child{border-bottom:none;margin-top:.5rem}
+.mobile-menu .nav-cta{text-align:center;margin-top:.75rem}
+.hero{
+  background:linear-gradient(180deg, var(--sage-50) 0%, var(--sage-100) 100%);
+  padding:8rem 2rem 6rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(91,163,100,.06), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(27,74,34,.05), transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1240px;margin:0 auto;position:relative;
+  display:grid;grid-template-columns:1.3fr 1fr;gap:4rem;align-items:center;
+}
+.hero-eyebrow{display:flex;align-items:center;gap:.6rem;margin-bottom:1.2rem}
+.hero-eyebrow::before{
+  content:"";width:28px;height:1px;background:var(--emerald);
+}
+.hero h1{
+  font-size:clamp(2.4rem, 5vw, 4.2rem);
+  margin:0 0 1.4rem;font-weight:500;
+}
+.hero-lede{
+  font-size:1.15rem;color:var(--ink-4);line-height:1.55;
+  max-width:560px;margin:0 0 2rem;
+}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--ink);color:var(--sage-50);
+  padding:.95rem 1.6rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  transition:transform .2s, box-shadow .2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(10,22,40,.18)}
+.btn-secondary{
+  display:inline-flex;align-items:center;gap:.5rem;
+  color:var(--ink);padding:.95rem 1.6rem;border-radius:10px;
+  font-weight:600;font-size:.95rem;
+  border:1.5px solid var(--border-2);background:rgba(255,255,255,.3);
+  transition:border-color .2s, background .2s;
+}
+.btn-secondary:hover{border-color:var(--ink);background:rgba(255,255,255,.6)}
+
+.hero-visual{
+  position:relative;aspect-ratio:1;max-width:440px;justify-self:end;width:100%;
+}
+.mail-scene{
+  width:100%;height:100%;position:relative;
+  display:flex;flex-direction:column;justify-content:center;gap:1.1rem;
+}
+.mail-window{
+  background:#fff;
+  border:1px solid var(--border-2);
+  border-radius:14px;
+  box-shadow:0 20px 50px rgba(10,22,40,.15), 0 4px 14px rgba(10,22,40,.06);
+  position:relative;
+}
+.mail-bar{
+  background:var(--sage-100);
+  padding:.7rem 1rem;
+  display:flex;align-items:center;gap:.9rem;
+  border-bottom:1px solid var(--border);
+  border-radius:14px 14px 0 0;
+}
+.mail-dots{display:flex;gap:.35rem}
+.md-dot{width:10px;height:10px;border-radius:50%;display:block}
+.mail-title{
+  font-family:var(--font-mono);font-size:.7rem;color:var(--muted);
+  letter-spacing:.04em;
+}
+.mail-body{padding:.15rem 0;border-radius:0 0 14px 14px;overflow:hidden}
+.mail-row{
+  display:grid;grid-template-columns:38px 1fr auto;
+  gap:.85rem;align-items:center;
+  padding:.75rem 1rem;
+  border-bottom:1px solid var(--border);
+  position:relative;
+  border-left:3px solid transparent;
+  padding-left:calc(1rem - 3px);
+}
+.mail-row:last-child{border-bottom:none}
+.mr-avatar{
+  width:38px;height:38px;border-radius:9px;
+  background:var(--sage-100);color:var(--muted);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:.72rem;font-weight:600;
+}
+.mr-from{font-size:.72rem;color:var(--muted);font-weight:500;margin-bottom:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-subject{font-size:.84rem;color:var(--ink);font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-time{font-family:var(--font-mono);font-size:.68rem;color:var(--muted-2)}
+
+section{padding:6rem 2rem;position:relative}
+.section-inner{max-width:1240px;margin:0 auto}
+.section-head{max-width:780px;margin-bottom:3.5rem}
+.section-head h2{
+  font-family:var(--font-display);font-weight:500;font-size:clamp(1.8rem, 3.2vw, 2.8rem);
+  margin:.8rem 0 1rem;letter-spacing:-.02em;line-height:1.15;
+}
+.section-head h2 em{font-style:italic;color:var(--forest)}
+.section-head p{color:var(--muted);font-size:1.05rem;margin:0;max-width:640px}
+
+.problem{background:var(--sage-50)}
+.stat-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-bottom:3rem;
+}
+.stat-tile{
+  background:#fff;border:1px solid var(--border);border-radius:16px;
+  padding:2rem 1.8rem;position:relative;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:transform .3s, box-shadow .3s;
+}
+.stat-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.stat-tile::before{
+  content:"";position:absolute;top:0;left:0;width:40%;height:3px;
+  background:linear-gradient(90deg, var(--emerald), var(--emerald-bright));
+  border-radius:0 2px 0 0;
+}
+.stat-num{
+  font-family:var(--font-display);font-weight:500;letter-spacing:-.03em;
+  font-size:3.2rem;line-height:1;color:var(--ink);margin-bottom:.6rem;
+}
+.stat-num em{font-style:italic;color:var(--forest)}
+.stat-num .unit{font-size:1.6rem;color:var(--muted);margin-left:.15em}
+.stat-label{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--forest);font-weight:500;margin-bottom:.5rem;
+}
+.stat-body{color:var(--muted);font-size:.92rem;line-height:1.55;margin:0}
+
+.problem-copy{
+  background:var(--ink);color:var(--sage-50);border-radius:20px;
+  padding:3rem 3rem;display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.problem-copy::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 90% 50%, rgba(91,163,100,.12), transparent 55%);
+  pointer-events:none;
+}
+.problem-copy .qmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:6rem;line-height:.7;color:var(--emerald-bright);opacity:.5;
+  position:relative;
+}
+.problem-copy p{
+  margin:0;font-family:var(--font-display);font-style:italic;font-weight:400;
+  font-size:1.4rem;line-height:1.4;letter-spacing:-.01em;position:relative;
+}
+.problem-copy p em{color:var(--emerald-bright);font-style:italic;font-weight:500}
+
+.why-fail{background:var(--sage-100)}
+.fail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.fail-card{
+  background:#fff;border:1px solid var(--border);border-radius:14px;
+  padding:1.8rem;padding-top:3.4rem;position:relative;
+  transition:transform .3s, box-shadow .3s;
+}
+.fail-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.fail-card .fail-icon{width:44px;height:44px;margin-bottom:1.1rem}
+.fail-card h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.2rem;
+  margin:0 0 .6rem;letter-spacing:-.01em;
+}
+.fail-card p{color:var(--muted);font-size:.92rem;line-height:1.55;margin:0}
+.fail-card .card-badge{
+  position:absolute;top:1.2rem;right:1.2rem;
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.3rem .65rem;border-radius:20px;
+  font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:600;
+}
+.fail-card .card-badge.included{
+  background:rgba(91,163,100,.12);color:var(--forest-light);
+}
+.fail-card .card-badge.addon{
+  background:rgba(27,74,34,.06);color:var(--forest-light);
+  border:1px dashed rgba(91,163,100,.5);
+}
+.fail-card .card-badge svg{width:10px;height:10px;stroke:currentColor;fill:none;stroke-width:2.5}
+
+.programme{background:var(--sage-50)}
+.comp-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.comp{
+  background:#fff;border:1px solid var(--border);border-radius:16px;
+  padding:2rem;display:grid;grid-template-columns:56px 1fr;gap:1.4rem;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+}
+.comp:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--border-2)}
+.comp.full{grid-column:1 / -1}
+.comp .comp-icon{width:56px;height:56px}
+.comp h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.35rem;
+  margin:0 0 .5rem;letter-spacing:-.01em;
+}
+.comp-body{color:var(--muted);font-size:.95rem;line-height:1.55;margin:0 0 1rem}
+.comp-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .9rem}
+.comp.full .comp-list{grid-template-columns:1fr 1fr 1fr}
+.comp-list li{
+  font-size:.86rem;color:var(--ink-4);padding-left:1.3rem;position:relative;line-height:1.45;
+}
+.comp-list li::before{
+  content:"";position:absolute;left:0;top:.45rem;
+  width:10px;height:6px;border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);transform:rotate(-45deg);
+}
+
+.rollout{background:var(--ink);color:var(--sage-50);position:relative}
+.rollout::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(var(--ink-2) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ink-2) 1px, transparent 1px);
+  background-size:40px 40px;opacity:.3;pointer-events:none;
+}
+.rollout .section-head h2{color:var(--sage-50)}
+.rollout .section-head h2 em{color:var(--emerald-bright)}
+.rollout .section-head p{color:rgba(245,243,237,.6)}
+.rollout .eyebrow{color:var(--emerald-bright)}
+.phase-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  position:relative;
+}
+.phase{
+  background:var(--ink-2);border:1px solid var(--ink-4);border-radius:14px;
+  padding:1.8rem 1.6rem;position:relative;
+  display:flex;flex-direction:column;
+}
+.phase p{
+  font-size:.88rem;color:rgba(245,243,237,.65);line-height:1.55;margin:0 0 1rem;
+  flex-grow:1;
+}
+.phase-num{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.18em;
+  color:var(--emerald-bright);font-weight:500;margin-bottom:.8rem;
+}
+.phase-num-row{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:.6rem;margin-bottom:.8rem;flex-wrap:wrap;
+}
+.phase-num-row .phase-num{margin-bottom:0}
+.phase-custom-pill{
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:500;color:var(--emerald-glow);
+  padding:.28rem .55rem;border-radius:4px;
+  background:rgba(91,163,100,.1);border:1px solid rgba(91,163,100,.3);
+  white-space:nowrap;
+}
+.phase h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.2rem;
+  margin:0 0 .6rem;color:var(--sage-50);
+}
+.phase-dur{
+  font-family:var(--font-mono);font-size:.72rem;color:var(--emerald-glow);
+  padding-top:.9rem;border-top:1px solid var(--ink-4);display:flex;justify-content:space-between;
+}
+.phase-dur .dur-label{color:rgba(245,243,237,.4)}
+
+.phase-bars{
+  margin-top:3rem;background:var(--ink-2);border:1px solid var(--ink-4);
+  border-radius:14px;padding:2rem;
+}
+.phase-bars-title{
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;
+  color:var(--emerald-bright);font-weight:500;margin:0 0 1.5rem;
+}
+.bar-row{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:center;
+  margin-bottom:.8rem;
+}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{
+  font-family:var(--font-mono);font-size:.75rem;color:rgba(245,243,237,.7);
+}
+.bar-outer{
+  height:28px;background:var(--ink);border-radius:6px;position:relative;
+}
+.bar-inner{
+  height:100%;display:flex;align-items:center;padding:0 .9rem;
+  font-size:.78rem;color:#fff;font-weight:500;
+  width:0;transition:width 1s cubic-bezier(.2,.6,.3,1);
+  border-radius:6px;white-space:nowrap;overflow:visible;
+}
+.bar-inner.b1,.bar-inner.b2{
+  color:rgba(245,243,237,.92);
+}
+.bar-inner.b1{background:linear-gradient(90deg, #1D4B7A 0%, #2A5A8A 100%)}
+.bar-inner.b2{background:linear-gradient(90deg, #1B4A22 0%, #2E6E38 100%)}
+.bar-inner.b3{background:linear-gradient(90deg, #3B7D44 0%, #5BA364 100%)}
+.bar-inner.b4{background:linear-gradient(90deg, #5BA364 0%, #7EC389 100%);color:var(--ink)}
+
+.reporting{background:var(--sage-50)}
+.report-card{
+  background:#fff;border:1px solid var(--border);border-radius:18px;
+  box-shadow:var(--shadow-md);overflow:hidden;
+  display:grid;grid-template-columns:1fr 1.3fr;
+}
+.report-meta{padding:2.5rem;background:var(--sage-100);display:flex;flex-direction:column;gap:1.4rem}
+.report-meta h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.4rem;
+  margin:0;letter-spacing:-.01em;
+}
+.report-meta p{color:var(--muted);font-size:.92rem;margin:0;line-height:1.55}
+.report-meta ul{list-style:none;padding:0;margin:0}
+.report-meta li{
+  font-size:.86rem;color:var(--ink-4);padding-left:1.3rem;position:relative;
+  line-height:1.5;margin-bottom:.5rem;
+}
+.report-meta li::before{
+  content:"";position:absolute;left:0;top:.42rem;
+  width:10px;height:6px;border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);transform:rotate(-45deg);
+}
+.report-demo{padding:2rem;background:#fff}
+.report-head{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-bottom:1rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem;
+}
+.report-head h4{
+  font-family:var(--font-display);font-weight:500;font-size:1.15rem;margin:0;
+}
+.report-head .filter-pill{
+  font-family:var(--font-mono);font-size:.7rem;
+  padding:.3rem .7rem;background:var(--sage-100);border-radius:20px;color:var(--muted);
+}
+
+.dept-row{
+  display:grid;grid-template-columns:130px 1fr 60px 50px;
+  gap:1rem;align-items:center;padding:.7rem 0;
+  border-bottom:1px dashed var(--border);font-size:.82rem;
+}
+.dept-row:last-of-type{border-bottom:none}
+.dept-name{font-weight:500}
+.dept-bar{height:8px;background:var(--sage-100);border-radius:4px;overflow:hidden;position:relative}
+.dept-bar-fill{
+  height:100%;border-radius:4px;
+  width:0;transition:width 1.2s cubic-bezier(.2,.6,.3,1);
+}
+.dept-bar-fill.low{background:var(--emerald)}
+.dept-bar-fill.mid{background:var(--warn)}
+.dept-bar-fill.high{background:var(--danger)}
+.dept-pct{font-family:var(--font-mono);color:var(--muted);font-size:.78rem;text-align:right}
+.dept-trend{font-family:var(--font-mono);font-size:.75rem;text-align:right}
+.dept-trend.up{color:var(--emerald-deep)}
+.dept-trend.down{color:var(--danger)}
+
+.report-footer{
+  margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--border);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+}
+.kpi{text-align:center}
+.kpi-num{
+  font-family:var(--font-display);font-weight:500;font-size:1.6rem;
+  color:var(--ink);letter-spacing:-.02em;line-height:1;margin-bottom:.3rem;
+}
+.kpi-num em{font-style:italic;color:var(--forest)}
+.kpi-label{
+  font-family:var(--font-mono);font-size:.62rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+}
+
+.faq{background:var(--sage-100)}
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--border);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item[open]{border-color:var(--border-2);box-shadow:var(--shadow-sm)}
+.faq-item summary{
+  padding:1.2rem 1.5rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;font-size:.98rem;color:var(--ink);
+  list-style:none;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"";width:10px;height:10px;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);flex-shrink:0;margin-top:-4px;
+  transition:transform .2s;
+}
+.faq-item[open] summary::after{transform:rotate(-135deg);margin-top:2px}
+.faq-body{
+  padding:0 1.5rem 1.3rem;color:var(--muted);font-size:.93rem;line-height:1.6;
+}
+.faq-body p{margin:0 0 .7rem}
+.faq-body p:last-child{margin-bottom:0}
+
+.final-cta{
+  background:var(--ink);color:var(--sage-50);padding:5rem 2rem;
+  position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(91,163,100,.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(27,74,34,.12), transparent 45%);
+  pointer-events:none;
+}
+.final-cta-inner{
+  max-width:900px;margin:0 auto;text-align:center;position:relative;
+}
+.final-cta h2{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(2rem, 4vw, 3.2rem);margin:0 0 1.2rem;letter-spacing:-.02em;
+}
+.final-cta h2 em{font-style:italic;color:var(--emerald-bright)}
+.final-cta p{
+  font-size:1.1rem;color:rgba(245,243,237,.75);margin:0 0 2rem;
+  max-width:600px;margin-left:auto;margin-right:auto;
+}
+.final-cta .btn-primary{
+  background:var(--emerald);color:var(--ink);border:1px solid var(--emerald-bright);
+}
+.final-cta .btn-primary:hover{background:var(--emerald-bright)}
+.final-cta .btn-secondary{
+  color:var(--sage-50);border-color:rgba(245,243,237,.3);background:transparent;
+}
+.final-cta .btn-secondary:hover{border-color:var(--sage-50);background:rgba(245,243,237,.08)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.floating-footer{
+  position:fixed;bottom:0;left:0;right:0;z-index:90;
+  background:#0A1628;
+  border-top:1px solid rgba(255,255,255,.08);
+  transform:translateY(100%);
+  transition:transform .35s ease,visibility 0s linear .35s;
+  pointer-events:none;visibility:hidden;
+}
+.floating-footer.visible{transform:translateY(0);pointer-events:auto;visibility:visible;transition:transform .35s ease}
+.floating-footer.hidden{transform:translateY(100%);pointer-events:none}
+.ff-inner{
+  max-width:1280px;margin:0 auto;padding:.55rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+}
+.ff-brand{
+  display:inline-flex;align-items:center;gap:.5rem;
+  color:rgba(255,255,255,.85);transition:color .2s;
+}
+.ff-brand:hover{color:var(--emerald-bright)}
+.ff-brand svg.mark{width:26px;height:22px}
+.ff-brand .wordmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:1.05rem;line-height:1;letter-spacing:-.005em;color:inherit;
+}
+.ff-brand .wordmark .dot{
+  display:inline-block;width:.22em;height:.22em;
+  background:var(--emerald-bright);border-radius:50%;
+  vertical-align:.14em;margin-left:.08em;
+}
+.ff-action{
+  display:inline-flex;align-items:center;gap:.4rem;
+  color:rgba(255,255,255,.7);font-size:.78rem;font-weight:500;
+  padding:.4rem .8rem;border-radius:999px;
+  transition:color .2s, background .2s;
+}
+.ff-action:hover{color:var(--emerald-bright);background:rgba(255,255,255,.04)}
+.ff-action svg{width:12px;height:12px}
+
+.privacy-notice{
+  position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:95;
+  max-width:480px;margin-left:auto;
+  background:#0A1628;color:rgba(255,255,255,.85);
+  border:1px solid rgba(255,255,255,.1);border-radius:12px;
+  padding:1rem 1.15rem;box-shadow:0 10px 40px rgba(0,0,0,.4);
+  font-size:.82rem;line-height:1.55;
+  opacity:0;transform:translateY(20px);pointer-events:none;
+  transition:opacity .35s ease, transform .35s ease;
+}
+.privacy-notice.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.privacy-notice p{margin:0 0 .75rem;color:rgba(255,255,255,.82)}
+.privacy-notice a{color:var(--emerald-bright);text-decoration:underline;text-underline-offset:2px}
+.privacy-notice-actions{display:flex;gap:.5rem;align-items:center;justify-content:flex-end}
+.privacy-notice-dismiss{
+  padding:.4rem .9rem;background:var(--emerald);color:var(--ink);
+  border-radius:999px;font-size:.78rem;font-weight:600;
+  cursor:pointer;transition:background .2s;border:none;
+}
+.privacy-notice-dismiss:hover{background:var(--emerald-bright)}
+@media (max-width:560px){
+  .privacy-notice{left:.75rem;right:.75rem;bottom:.75rem;padding:.85rem 1rem;font-size:.78rem}
+}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s, transform .7s}
+.reveal.in{opacity:1;transform:translateY(0)}
+.stagger > *{opacity:0;transform:translateY(20px);transition:opacity .6s, transform .6s}
+.stagger.in > *{opacity:1;transform:translateY(0)}
+.stagger.in > *:nth-child(1){transition-delay:0s}
+.stagger.in > *:nth-child(2){transition-delay:.08s}
+.stagger.in > *:nth-child(3){transition-delay:.16s}
+.stagger.in > *:nth-child(4){transition-delay:.24s}
+.stagger.in > *:nth-child(5){transition-delay:.32s}
+
+@media (max-width:980px){
+  .hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .hero-visual{max-width:340px;justify-self:start}
+  .stat-grid,.fail-grid,.phase-grid{grid-template-columns:1fr}
+  .comp-grid{grid-template-columns:1fr}
+  .comp.full .comp-list{grid-template-columns:1fr 1fr}
+  .report-card{grid-template-columns:1fr}
+  .report-meta{padding:2rem}
+  .problem-copy{grid-template-columns:1fr;padding:2.2rem;gap:1rem}
+  .problem-copy .qmark{font-size:4rem}
+  .problem-copy p{font-size:1.15rem}
+
+
+
+  section{padding:4.5rem 1.5rem}
+  .hero{padding:7rem 1.5rem 4.5rem}
+  .dept-row{grid-template-columns:110px 1fr 50px;gap:.8rem}
+  .dept-trend{display:none}
+  .report-footer{grid-template-columns:repeat(3,1fr);gap:.8rem}
+  .kpi-num{font-size:1.35rem}
+  .bar-row{grid-template-columns:90px 1fr;gap:.8rem}
+  .nav-hamburger{display:flex}
+  .nav-links{display:none}
+  .nav-inner{padding:.75rem 1.25rem}
+}
+@media (max-width:600px){
+  .hero h1{font-size:2.1rem}
+  .section-head h2{font-size:1.75rem}
+  .comp{grid-template-columns:1fr;gap:1rem}
+  .comp-list{grid-template-columns:1fr !important}
+  .hero{padding:6rem 1.25rem 4rem}
+
+
+
+}
+.hero-visual.has-dashboard{aspect-ratio:auto;max-width:480px}
+
+
+@media (min-width:1200px){
+  .hero{padding:10rem 2rem 8rem}
+  .hero-inner{max-width:1360px;gap:5.5rem;grid-template-columns:1.25fr 1fr}
+  .hero h1{font-size:clamp(3rem, 4.4vw, 5rem)}
+  .hero-lede{max-width:620px;font-size:1.2rem}
+  .hero-visual.has-dashboard{max-width:560px}
+  .ai-bi{padding:1.85rem 1.6rem 1.6rem}
+  .ai-bi .dash-title{font-size:1.08rem}
+  .ai-bi .kpi-value{font-size:1.25rem}
+  .ai-bi .chart{height:97px}
+  .ai-bi .insight{font-size:.8rem;padding:.7rem .8rem;min-height:2.8rem}
+  .ai-bi .perimeter-tag{font-size:.69rem}
+  .ai-bi .perimeter-footnote{font-size:.65rem}
+  .ai-bi .bar-labels{font-size:.58rem}
+  .ai-bi .chart-title{font-size:.69rem}
+  .ai-bi .kpi-label{font-size:.6rem}
+  .ai-bi .ai-status{font-size:.63rem;padding:.28rem .59rem}
+  .ai-bi .ai-cursor{height:108px}
+}
+
+@media (max-width:980px){
+  .hero-visual.has-dashboard{max-width:360px;justify-self:start}
+}
+@media (max-width:600px){
+  .hero-visual.has-dashboard{max-width:100%}
+  .ai-bi{padding:1.2rem 1rem 1rem}
+}
+
+.scare-strip{
+  background:var(--ink);
+  color:var(--sage-50);
+  border-radius:16px;
+  padding:2rem 1.8rem;
+  margin-bottom:3.5rem;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 20px 50px rgba(10,22,40,.12);
+}
+.scare-strip::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:2px;
+  background:linear-gradient(90deg, var(--danger) 0%, var(--danger) 18%, transparent 100%);
+}
+.scare-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1.5rem;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.scare-label{
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#EC8080;
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+}
+.scare-label::before{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--danger);
+  animation:scare-pulse 2s infinite;
+}
+@keyframes scare-pulse{
+  0%,100%{opacity:1}
+  50%{opacity:.3}
+}
+.scare-meta{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:rgba(245,243,237,.5);
+}
+.scare-grid{
+  display:grid;
+  grid-template-columns:repeat(5, 1fr);
+  gap:.8rem;
+}
+.scare-card{
+  background:rgba(192,64,64,.08);
+  border:1px solid rgba(192,64,64,.22);
+  border-radius:10px;
+  padding:1rem .9rem;
+  display:flex;
+  flex-direction:column;
+  gap:.45rem;
+  transition:border-color .3s, background .3s, transform .3s;
+}
+.scare-card:hover{
+  border-color:rgba(192,64,64,.5);
+  background:rgba(192,64,64,.12);
+  transform:translateY(-2px);
+}
+.scare-num{
+  font-family:var(--font-display);
+  font-size:2rem;
+  font-weight:500;
+  line-height:1;
+  letter-spacing:-.02em;
+  color:#E88070;
+}
+.scare-cap{
+  font-size:.82rem;
+  line-height:1.35;
+  color:var(--sage-50);
+}
+.scare-src{
+  font-family:var(--font-mono);
+  font-size:.58rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:rgba(245,243,237,.64);
+  margin-top:auto;
+  padding-top:.4rem;
+  border-top:1px solid rgba(245,243,237,.08);
+}
+
+.threat-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.threat-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:3.4rem 1.8rem 2rem;
+  position:relative;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+}
+.threat-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--border-2);
+}
+.threat-num{
+  position:absolute;
+  top:1.3rem;
+  left:1.8rem;
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  color:var(--danger);
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+}
+.threat-num::after{
+  content:"";
+  width:24px;
+  height:1px;
+  background:var(--danger);
+}
+.threat-card h3{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.25rem;
+  margin:0 0 .8rem;
+  letter-spacing:-.01em;
+  line-height:1.25;
+}
+.threat-card p{
+  color:var(--muted);
+  font-size:.95rem;
+  line-height:1.55;
+  margin:0;
+}
+.threat-card p em{
+  color:var(--forest);
+  font-style:italic;
+  font-weight:500;
+}
+
+@media (max-width:1100px){
+  .scare-grid{grid-template-columns:repeat(3, 1fr)}
+}
+@media (max-width:860px){
+  .scare-grid{grid-template-columns:repeat(2, 1fr)}
+  .threat-grid{grid-template-columns:1fr}
+  .scare-card:nth-child(5){grid-column:1 / -1}
+}
+@media (max-width:600px){
+  .scare-strip{padding:1.5rem 1.2rem}
+  .scare-grid{grid-template-columns:1fr;gap:.6rem}
+  .scare-card:nth-child(5){grid-column:auto}
+  .threat-card{padding:3rem 1.4rem 1.5rem}
+}
+
+.use-cases{background:var(--sage-100)}
+
+.uses-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.use-card{
+  background:#fff;
+  border:1px solid transparent;
+  border-radius:14px;
+  padding:1.6rem 1.5rem 1.4rem;
+  display:flex;
+  flex-direction:column;
+  gap:.75rem;
+  transition:background .25s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+  position:relative;
+}
+.use-card:hover{
+  background:var(--sage-50);
+  transform:translateY(-3px);
+  box-shadow:0 10px 24px rgba(10,22,40,.06), 0 1px 3px rgba(10,22,40,.04);
+  border-color:rgba(27,74,34,.12);
+}
+.use-icon{
+  width:48px;
+  height:48px;
+  background:var(--sage-100);
+  color:var(--ink);
+  border-radius:12px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  margin-bottom:.3rem;
+  transition:transform .25s var(--ease-spring), background .25s;
+}
+.use-icon svg{
+  width:26px;
+  height:26px;
+}
+.use-card:hover .use-icon{
+  transform:scale(1.06) rotate(-3deg);
+}
+.use-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.15rem;
+  letter-spacing:-.01em;
+  line-height:1.3;
+  margin:0;
+}
+.use-body{
+  color:var(--muted);
+  font-size:.9rem;
+  line-height:1.55;
+  margin:0;
+}
+.use-body em{color:var(--forest);font-style:italic;font-weight:500}
+.use-list{
+  list-style:none;
+  padding:0;
+  margin:.4rem 0 0;
+  display:grid;
+  gap:.4rem;
+}
+.use-list li{
+  position:relative;
+  padding-left:1.1rem;
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+  font-weight:500;
+}
+.use-list li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.45rem;
+  width:8px;
+  height:4px;
+  border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);
+  transform:rotate(-45deg);
+}
+
+@media (max-width:980px){
+  .uses-grid{grid-template-columns:repeat(2, 1fr)}
+}
+@media (max-width:600px){
+  .uses-grid{grid-template-columns:1fr;gap:1rem}
+  .use-card{padding:1.4rem 1.2rem 1.2rem}
+}
+
+.architecture{background:var(--sage-50)}
+
+.arch-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.arch-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.8rem 1.6rem;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+  position:relative;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+}
+.arch-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:rgba(27,74,34,.14);
+}
+.arch-label{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--forest);
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+}
+.arch-label::before{
+  content:"";
+  width:20px;
+  height:1px;
+  background:var(--emerald);
+}
+.arch-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.2rem;
+  margin:0;
+  letter-spacing:-.01em;
+}
+
+.arch-rec{
+  position:absolute;
+  top:1.4rem;
+  right:1.4rem;
+  background:var(--forest);
+  color:#fff;
+  padding:.25rem .55rem;
+  border-radius:4px;
+  font-family:var(--font-mono);
+  font-size:.52rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+.arch-diagram{
+  background:var(--sage-50);
+  border-radius:10px;
+  padding:1rem .8rem;
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.arch-zone{
+  border:1.5px dashed var(--emerald);
+  border-radius:8px;
+  padding:.95rem .5rem .5rem;
+  position:relative;
+  background:rgba(155,215,164,.06);
+  flex:1;
+}
+.zone-label{
+  position:absolute;
+  top:-.42rem;
+  left:.5rem;
+  background:var(--sage-50);
+  padding:0 .35rem;
+  font-family:var(--font-mono);
+  font-size:.5rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--forest);
+  white-space:nowrap;
+}
+.arch-flow{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.15rem;
+  flex-wrap:nowrap;
+}
+.arch-flow .node{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:4px;
+  padding:.18rem .32rem;
+  font-family:var(--font-mono);
+  font-size:.54rem;
+  font-weight:600;
+  color:var(--ink);
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.arch-flow .node.hl{
+  background:var(--forest);
+  color:#fff;
+  border-color:var(--forest);
+}
+.arch-flow .arrow{
+  color:var(--muted);
+  font-family:var(--font-mono);
+  font-size:.7rem;
+  padding:0 1px;
+}
+
+.arch-diagram.split{
+  padding:1rem .5rem;
+  gap:.35rem;
+}
+.arch-diagram.split .arch-zone{flex:1 1 auto}
+.arch-bridge{
+  flex:0 0 auto;
+  color:var(--forest);
+  font-size:1rem;
+  font-weight:600;
+  padding:0 .1rem;
+}
+.arch-zone.external{
+  border-color:var(--muted);
+  background:rgba(100,116,139,.04);
+}
+.arch-zone.external .zone-label{color:var(--muted)}
+
+.arch-body{
+  color:var(--muted);
+  font-size:.88rem;
+  line-height:1.55;
+  margin:0;
+}
+.arch-tech{
+  list-style:none;
+  padding:.9rem 0 0;
+  margin:0;
+  display:grid;
+  gap:.35rem;
+  border-top:1px solid var(--border);
+}
+.arch-tech li{
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.arch-tech li .label{
+  font-family:var(--font-mono);
+  font-size:.56rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-right:.45rem;
+}
+.arch-tradeoff{
+  background:rgba(27,74,34,.05);
+  border-left:2.5px solid var(--forest);
+  border-radius:0 6px 6px 0;
+  padding:.6rem .75rem;
+  margin:0;
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.arch-tradeoff strong{
+  font-family:var(--font-mono);
+  font-size:.58rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--forest);
+  display:inline-block;
+  margin-right:.35rem;
+}
+
+@media (max-width:980px){
+  .arch-grid{grid-template-columns:1fr;gap:1.2rem}
+  .arch-card{padding:1.6rem 1.4rem}
+}
+@media (max-width:400px){
+  .arch-card{padding:1.3rem 1rem}
+  .arch-diagram.split{flex-direction:column;gap:1rem}
+}
+
+.governance{background:var(--sage-100)}
+
+.gov-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:.5rem 2rem;
+  box-shadow: var(--shadow-sm);
+}
+.gov-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.gov-row{
+  display:grid;
+  grid-template-columns: 56px 1.1fr 1.7fr;
+  gap: 1.6rem;
+  align-items:center;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: background .2s var(--ease);
+}
+.gov-row:last-child{border-bottom:none}
+.gov-row:hover{background: rgba(91,163,100,.03)}
+.gov-num{
+  font-family:var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing:.04em;
+  color: var(--forest);
+  line-height: 1.1;
+}
+.gov-meta{
+  display:flex;
+  flex-direction:column;
+  gap:.4rem;
+  align-items:flex-start;
+}
+.gov-title{
+  font-family:var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing:-.005em;
+  line-height: 1.3;
+  margin: 0;
+}
+.gov-tag{
+  font-family:var(--font-mono);
+  font-size: .56rem;
+  font-weight: 700;
+  letter-spacing:.12em;
+  text-transform: uppercase;
+  color: var(--forest);
+  padding:.2rem .5rem;
+  background: rgba(91,163,100,.08);
+  border:1px solid rgba(91,163,100,.2);
+  border-radius: 3px;
+}
+.gov-desc{
+  font-size: .9rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width:860px){
+  .gov-card{padding: .3rem 1.5rem}
+  .gov-row{
+    grid-template-columns: 42px 1fr;
+    gap: .8rem 1rem;
+    padding: 1.2rem 0;
+  }
+  .gov-desc{
+    grid-column: 2;
+    margin-top: .1rem;
+  }
+}
+@media (max-width:600px){
+  .gov-card{padding: .3rem 1.2rem}
+  .gov-num{font-size: 1rem}
+  .gov-title{font-size: .98rem}
+}
+
+.engage{background:var(--sage-50)}
+
+.eng-list{
+  display:grid;
+  gap:1.2rem;
+}
+.eng-row{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:1.6rem 1.8rem;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+}
+.eng-row:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:rgba(27,74,34,.14);
+}
+.eng-header{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  margin-bottom:.9rem;
+  flex-wrap:wrap;
+}
+.eng-num{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--forest);
+  padding:.22rem .55rem;
+  background:rgba(91,163,100,.08);
+  border:1px solid rgba(91,163,100,.2);
+  border-radius:4px;
+}
+.eng-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.25rem;
+  letter-spacing:-.01em;
+  margin:0;
+  flex-grow:1;
+}
+.eng-duration{
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  color:var(--muted);
+  padding:.25rem .55rem;
+  background:var(--sage-100);
+  border-radius:4px;
+  white-space:nowrap;
+}
+
+.eng-bar-outer{
+  height:6px;
+  background:var(--sage-100);
+  border-radius:3px;
+  overflow:hidden;
+  margin-bottom:1rem;
+  position:relative;
+}
+.eng-bar-inner{
+  height:100%;
+  background:linear-gradient(90deg, var(--forest) 0%, var(--emerald) 100%);
+  border-radius:3px;
+  width:0;
+  transition:width 1.2s cubic-bezier(.25,1,.3,1);
+}
+.eng-bar-inner.variable{
+  background:repeating-linear-gradient(90deg,
+    var(--forest) 0 8px,
+    var(--emerald) 8px 16px);
+}
+.eng-bar-inner.ongoing{
+  background:linear-gradient(90deg,
+    var(--forest) 0%,
+    var(--emerald) 60%,
+    rgba(126,195,137,.3) 100%);
+}
+
+.eng-desc{
+  color:var(--muted);
+  font-size:.92rem;
+  line-height:1.55;
+  margin:0 0 .8rem;
+}
+.eng-deliverables{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  gap:.35rem;
+}
+.eng-deliverables li{
+  position:relative;
+  padding-left:1.1rem;
+  font-size:.82rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.eng-deliverables li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.5rem;
+  width:8px;
+  height:4px;
+  border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);
+  transform:rotate(-45deg);
+}
+
+@media (max-width:600px){
+  .eng-row{padding:1.3rem 1.3rem}
+  .eng-title{font-size:1.1rem}
+  .eng-header{flex-wrap:wrap;gap:.5rem .75rem}
+  .eng-num{flex:0 0 auto}
+  .eng-title{flex:1 1 100%;order:3}
+  .eng-duration{order:2;margin-left:auto}
+}
+
+
+.i18n > [lang]{display:none}
+body[data-lang="en"] .i18n > [lang="en"],
+body[data-lang="sv"] .i18n > [lang="sv"],
+body[data-lang="da"] .i18n > [lang="da"]{display:inline}
+.i18n-block > [lang]{display:none}
+body[data-lang="en"] .i18n-block > [lang="en"],
+body[data-lang="sv"] .i18n-block > [lang="sv"],
+body[data-lang="da"] .i18n-block > [lang="da"]{display:block}
+
+.nav-links{position:relative}
+.nav-links > li{position:relative}
+
+.nav-links .has-deep{
+  display:inline-flex;align-items:center;gap:.25rem;
+  padding:.35rem 0;margin:-.35rem 0;
+  cursor:default;
+}
+.nav-links .has-deep > a{padding:.1rem 0}
+.nav-links .has-deep[data-deep="ai"] > a{display:inline-block;min-width:24px;text-align:right;margin-left:-10px}
+.deep-toggle{
+  width:24px;height:24px;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.5);border-radius:3px;padding:0;
+  margin:-3px -3px -3px -4px;background:transparent;border:none;cursor:pointer;
+  transition:color .2s var(--ease,cubic-bezier(.16,1,.3,1)),transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-toggle:hover,.deep-toggle:focus-visible{color:var(--emerald-bright);outline:none}
+.deep-toggle:focus-visible{outline:2px solid var(--emerald-bright);outline-offset:1px}
+.deep-toggle svg{
+  width:10px;height:10px;
+  transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.has-deep.open .deep-toggle{color:var(--emerald-bright)}
+.has-deep.open .deep-toggle svg{transform:rotate(180deg)}
+
+.deep-card{
+  position:absolute;top:calc(100% + .85rem);left:50%;
+  transform:translateX(-50%) translateY(-8px);
+  width:340px;background:#fff;
+  border:1px solid rgba(10,22,40,.1);border-radius:12px;
+  box-shadow:0 10px 24px rgba(10,22,40,.12),0 2px 6px rgba(10,22,40,.06);
+  padding:.5rem;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .22s var(--ease,cubic-bezier(.16,1,.3,1)),transform .28s var(--ease,cubic-bezier(.16,1,.3,1)),visibility .22s;
+  z-index:101;
+}
+.deep-card::before{
+  content:"";position:absolute;top:0;left:24px;right:24px;height:2px;
+  background:linear-gradient(90deg,transparent 0%,var(--emerald) 20%,var(--emerald-bright) 50%,var(--emerald) 80%,transparent 100%);
+  border-radius:0 0 2px 2px;
+}
+.deep-card::after{
+  content:"";position:absolute;top:-7px;left:50%;
+  transform:translateX(-50%) rotate(45deg);
+  width:12px;height:12px;background:#fff;
+  border-left:1px solid rgba(10,22,40,.1);border-top:1px solid rgba(10,22,40,.1);
+}
+.has-deep.open .deep-card{
+  opacity:1;visibility:visible;pointer-events:auto;
+  transform:translateX(-50%) translateY(0);
+}
+
+.deep-row{
+  display:block;padding:.85rem 1rem;border-radius:8px;
+  transition:background .18s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-row + .deep-row{margin-top:.2rem}
+.deep-row:hover,.deep-row:focus-visible{background:var(--sage-50);outline:none}
+.deep-row-label{
+  font-family:var(--f-display,'Fraunces',Georgia,serif);font-style:italic;
+  font-size:1rem;font-weight:500;color:var(--ink);
+  display:flex;align-items:center;gap:.4rem;margin-bottom:.18rem;
+}
+.deep-row-label .arrow{
+  display:inline-block;font-size:.85em;color:var(--emerald);
+  transition:transform .2s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-row:hover .deep-row-label .arrow{transform:translateX(3px)}
+.deep-row-desc{
+  font-family:var(--f-body,'Plus Jakarta Sans',sans-serif);
+  font-size:.76rem;line-height:1.45;color:var(--muted);font-style:normal;
+}
+.deep-row.primary .deep-row-label::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--emerald);display:inline-block;flex-shrink:0;
+}
+
+.lang-switch{position:relative;margin-left:.5rem;display:inline-flex;align-items:center}
+.lang-pill{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:999px;padding:.35rem .72rem .35rem .8rem;
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.85);cursor:pointer;
+  transition:all .2s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-pill:hover,.lang-pill:focus-visible{
+  background:rgba(255,255,255,.1);border-color:rgba(126,195,137,.3);
+  color:#fff;outline:none;
+}
+.lang-pill .chevron{
+  width:8px;height:8px;opacity:.7;
+  transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-switch.open .lang-pill .chevron{transform:rotate(180deg)}
+.lang-pill .dot{
+  width:5px;height:5px;border-radius:50%;
+  background:var(--emerald-bright);display:inline-block;
+}
+
+.lang-pop{
+  position:absolute;top:calc(100% + .75rem);right:0;
+  min-width:220px;background:#fff;
+  border:1px solid rgba(10,22,40,.1);border-radius:12px;
+  box-shadow:0 10px 24px rgba(10,22,40,.12),0 2px 6px rgba(10,22,40,.06);
+  padding:1.2rem 1.3rem 1.1rem;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateY(-6px) scale(.97);transform-origin:top right;
+  transition:opacity .22s var(--ease,cubic-bezier(.16,1,.3,1)),transform .28s var(--ease,cubic-bezier(.16,1,.3,1)),visibility .22s;
+  z-index:101;
+}
+.lang-pop::after{
+  content:"";position:absolute;top:-7px;right:18px;
+  width:12px;height:12px;background:#fff;transform:rotate(45deg);
+  border-left:1px solid rgba(10,22,40,.1);border-top:1px solid rgba(10,22,40,.1);
+}
+.lang-switch.open .lang-pop{
+  opacity:1;visibility:visible;pointer-events:auto;
+  transform:translateY(0) scale(1);
+}
+.lang-pop-label{
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.55rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:.75rem;
+}
+.lang-pop ul{display:flex;flex-direction:column;gap:.1rem;list-style:none;padding:0;margin:0}
+.lang-pop button{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  width:100%;padding:.55rem .6rem;border-radius:6px;text-align:left;
+  background:transparent;border:none;cursor:pointer;font:inherit;
+  transition:background .18s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-pop button:hover,.lang-pop button:focus-visible{background:var(--sage-50);outline:none}
+.lang-pop .native{
+  font-family:var(--f-display,'Fraunces',Georgia,serif);font-style:italic;
+  font-size:1.15rem;font-weight:400;color:var(--ink);letter-spacing:-.005em;
+}
+.lang-pop .code{
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.62rem;font-weight:600;letter-spacing:.14em;
+  color:var(--muted);text-transform:uppercase;
+}
+.lang-pop button[aria-pressed="true"] .native{color:var(--forest)}
+.lang-pop button[aria-pressed="true"] .native::after{
+  content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:var(--emerald);margin-left:.5rem;vertical-align:middle;
+}
+.lang-pop button[aria-pressed="true"] .code{color:var(--forest)}
+
+@media (max-width:980px){
+  .lang-switch{display:none}
+  .mobile-menu .lang-switch{display:block;margin-top:1rem;position:static}
+  .mobile-menu .lang-pop{
+    position:static;opacity:1;visibility:visible;pointer-events:auto;
+    transform:none;box-shadow:none;padding:1rem 0 0;
+    background:transparent;border:none;border-top:1px solid rgba(255,255,255,.08);
+  }
+  .mobile-menu .lang-pop::after{display:none}
+  .mobile-menu .lang-pop .native{color:rgba(255,255,255,.85)}
+  .mobile-menu .lang-pop .code{color:rgba(255,255,255,.5)}
+  .mobile-menu .lang-pop-label{color:rgba(255,255,255,.62)}
+  .mobile-menu .lang-pop button:hover{background:rgba(255,255,255,.05)}
+  .mobile-menu .lang-pop button[aria-pressed="true"] .native{color:var(--emerald-glow)}
+  .mobile-menu .lang-pop button[aria-pressed="true"] .code{color:var(--emerald-bright)}
+  .mobile-menu .deep-child{
+    padding-left:1.2rem;font-size:.88rem;color:rgba(255,255,255,.6);
+    border-bottom:1px solid rgba(255,255,255,.04)!important;
+  }
+  .mobile-menu .deep-child::before{content:"→ ";color:var(--emerald-bright)}
+}
+
+
+body {
+  font-feature-settings: "onum" 1, "liga" 1, "kern" 1;
+}
+h1, h2, h3, h4,
+.stat, .stat-num, .big-number,
+.kpi-value, .reel, .scare-num,
+.threat-pct, .threat-bar,
+.phase-dur, .eng-duration, .eng-num, .gov-num,
+.m-stat-num {
+  font-feature-settings: "lnum" 1, "liga" 1, "kern" 1;
+}
+.eyebrow, .mono, .scare-label, .scare-meta,
+.nav-links .lang-pill, .lang-pop .code,
+.dash-title, .chart-title, .kpi-label,
+.eng-duration, .arch-label {
+  font-feature-settings: "lnum" 1;
+}
+
+abbr {
+  font-variant-caps: all-small-caps;
+  font-feature-settings: "smcp" 1, "c2sc" 1, "lnum" 1;
+  letter-spacing: .05em;
+  text-decoration: none;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%235BA364'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%233B7D44'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%231B4A22'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.hero .eyebrow::before,
+.rollout .eyebrow::before,
+.scare-strip .eyebrow::before,
+.dark-section .eyebrow::before,
+.problem .eyebrow::before,
+.final-cta .eyebrow::before {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%237EC389'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%239BD7A4'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%235BA364'/></svg>");
+}
+
+.section-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .9rem;
+  padding: .45rem 1.2rem;
+  background: rgba(245,243,237,.92);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 999px;
+  box-shadow: 0 0 6px rgba(10,22,40,.1), 0 0 0 1px rgba(10,22,40,.04);
+  position: relative;
+  z-index: 2;
+}
+.section-mark-wrap {
+  position: relative;
+  height: 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 3;
+}
+.section-mark-wrap .section-mark {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.section-mark::before,
+.section-mark::after {
+  content: "";
+  width: 56px;
+  max-width: 56px;
+  flex: 0 0 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(27,74,34,.3), rgba(27,74,34,.42));
+}
+.section-mark::after {
+  background: linear-gradient(90deg, rgba(27,74,34,.42), rgba(27,74,34,.3), transparent);
+}
+.section-mark .mark {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%235BA364' opacity='.55'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%233B7D44' opacity='.55'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%231B4A22' opacity='.55'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.section-mark-wrap.dark .section-mark::before,
+.section-mark-wrap.dark .section-mark::after {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), rgba(255,255,255,.14));
+}
+.section-mark-wrap.dark .section-mark::after {
+  background: linear-gradient(90deg, rgba(255,255,255,.14), rgba(255,255,255,.08), transparent);
+}
+.section-mark-wrap.dark .section-mark .mark {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%237EC389' opacity='.55'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%239BD7A4' opacity='.55'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%235BA364' opacity='.55'/></svg>");
+}
+
+.use-list li::before,
+.eng-deliverables li::before,
+.comp-list li::before,
+.report-meta li::before {
+  content: "—" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 1rem !important;
+  height: auto !important;
+  color: var(--emerald) !important;
+  font-weight: 500 !important;
+  font-family: var(--font-body, inherit) !important;
+  border: none !important;
+  background: transparent !important;
+  transform: none !important;
+}
+.use-list li,
+.eng-deliverables li,
+.comp-list li,
+.report-meta li {
+  padding-left: 1.3rem !important;
+}
+
+.final-cta::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -60px;
+  transform: translateY(-50%);
+  width: 340px;
+  height: 300px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 62'><g fill='none' stroke='%23F5F3ED' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'><path d='M34,2 L58,16 L34,30 L10,16 Z'/><path d='M34,30 L58,16 L58,44 L34,58 Z'/><path d='M34,30 L10,16 L10,44 L34,58 Z'/></g><path d='M34,16 L46,23 L34,30 L22,23 Z' fill='%23F5F3ED'/><path d='M34,30 L22,23 L22,37 L34,44 Z' fill='%23C9C3B1'/><path d='M34,30 L46,23 L46,37 L34,44 Z' fill='%23A8A290'/><circle cx='40' cy='29' fill='%231B4A22' r='1.2'/><path d='M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z' fill='%239BD7A4'/><path d='M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z' fill='%237EC389'/><path d='M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z' fill='%233B7D44'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: .05;
+  pointer-events: none;
+  z-index: 1;
+}
+.final-cta-inner {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  .final-cta::after {
+    width: 240px;
+    height: 210px;
+    right: -80px;
+    opacity: .04;
+  }
+}
+
+
+.field-note {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 1.5px solid var(--emerald);
+  max-width: 680px;
+}
+.field-note + .hero-ctas {
+  margin-top: 2.4rem;
+}
+section:has(.field-note:last-child) {
+  padding-bottom: 3rem;
+}
+.field-note-label {
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-right: .35rem;
+  display: inline;
+}
+.field-note-dash {
+  color: var(--emerald);
+  font-weight: 500;
+  margin: 0 .25rem 0 .1rem;
+  display: inline;
+}
+.field-note-body {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: .97rem;
+  line-height: 1.55;
+  color: var(--ink);
+  display: inline;
+}
+.rollout .field-note,
+.final-cta .field-note,
+.scare-strip .field-note {
+  border-left-color: var(--emerald-bright);
+}
+.rollout .field-note-label,
+.final-cta .field-note-label,
+.scare-strip .field-note-label {
+  color: var(--emerald-bright);
+}
+.rollout .field-note-dash,
+.final-cta .field-note-dash,
+.scare-strip .field-note-dash {
+  color: var(--emerald-bright);
+}
+.rollout .field-note-body,
+.final-cta .field-note-body,
+.scare-strip .field-note-body {
+  color: rgba(245,243,237,.85);
+}
+
+html{overflow-x:clip}
+
+nav.site-nav{height:58px;box-sizing:border-box;background:#0A1628;border-bottom:1px solid rgba(255,255,255,.08)}
+nav.site-nav .nav-inner{max-width:none;height:100%;margin:0;padding:0 22px;gap:16px}
+nav.site-nav .sb-brand{display:flex;align-items:center;gap:11px;color:var(--sage-50);text-decoration:none;line-height:1.5}
+nav.site-nav .sb-brand svg{width:35px;height:35px;flex:none}
+nav.site-nav .sb-brand .brand-wm{display:flex;align-items:baseline;gap:9px}
+nav.site-nav .sb-brand .wordmark{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500;font-size:21px;letter-spacing:-.01em;color:var(--sage-50);line-height:1}
+nav.site-nav .sb-brand .wordmark .dot{display:inline-block;width:.2em;height:.2em;background:var(--emerald-bright);border-radius:50%;vertical-align:.12em;margin-left:.06em}
+nav.site-nav .sb-brand .tag{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.42);padding-bottom:1px}
+nav.site-nav .nav-links{gap:30px;margin-left:auto}
+nav.site-nav .nav-links a{color:var(--sage-200);font-size:.93rem;font-weight:400;letter-spacing:0}
+nav.site-nav .nav-links a:hover{color:var(--emerald-bright)}
+nav.site-nav .deep-toggle{color:var(--sage-200)}
+nav.site-nav .nav-links a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important}
+nav.site-nav .nav-links > li:last-child{margin-left:-14px}
+nav.site-nav .lang-switch{margin-left:0}
+nav.site-nav .lang-pill{gap:7px;height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:var(--sage-50);font:600 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em}
+nav.site-nav .lang-pill:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.16)}
+nav.site-nav .lang-pill .dot{width:7px;height:7px}
+nav.site-nav .lang-pill .chevron{display:none}
+nav.site-nav .acct-slot{width:34px;height:34px;flex:none;margin-left:14px}
+.mobile-menu{top:58px}
+@media (max-width:960px){
+  nav.site-nav .nav-inner{padding:0 22px}
+  nav.site-nav .acct-slot{display:none}
+}
+body{background:#EDEAE2}
+.problem,.architecture,.engage{background:#EDEAE2}
+
+</style>
+<style id="nav-2026-10">
+nav.site-nav .nav-inner{position:relative}
+nav.site-nav .nav-links > li:last-child{margin-left:0}
+nav.site-nav .nav-actions{margin:0 0 0 auto;display:flex;align-items:center;gap:14px;list-style:none;padding:0}
+nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important;text-decoration:none}
+@media (min-width:1180px){nav.site-nav .nav-links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0!important}}
+@media (max-width:980px){nav.site-nav .nav-actions{display:none}}
+.deep-card.deep-wide{width:380px}
+.soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
+</style>
+<link href="/shell.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("world-wait")</script>
+<link href="/motion.css" rel="stylesheet"/>
+</head>
+<body data-lang="da">
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="logo-vault" viewbox="0 0 72 62">
+<g fill="none" opacity=".3" stroke="#0A1628" stroke-dasharray="1.2 1.4" stroke-width=".5">
+<line x1="34" x2="34" y1="2" y2="30"></line>
+<line x1="58" x2="34" y1="44" y2="30"></line>
+<line x1="10" x2="34" y1="44" y2="30"></line>
+</g>
+<g fill="none" stroke="#0A1628" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<path d="M34,2 L58,16 L34,30 L10,16 Z"></path>
+<path d="M34,30 L58,16 L58,44 L34,58 Z"></path>
+<path d="M34,30 L10,16 L10,44 L34,58 Z"></path>
+</g>
+<path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#2A4A6A"></path>
+<path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#16304A"></path>
+<path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#0A1628"></path>
+<circle cx="40" cy="29" fill="#7EC389" r="1.2"></circle>
+<rect fill="#7EC389" height="2.5" rx=".3" width="1" x="39.5" y="29.5"></rect>
+<path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"></path>
+<path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"></path>
+<path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"></path>
+<line opacity=".6" stroke="#7EC389" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"></line>
+</symbol>
+<symbol id="logo-vault-dark" viewbox="0 0 72 62">
+<g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5">
+<line x1="34" x2="34" y1="2" y2="30"></line>
+<line x1="58" x2="34" y1="44" y2="30"></line>
+<line x1="10" x2="34" y1="44" y2="30"></line>
+</g>
+<g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<path d="M34,2 L58,16 L34,30 L10,16 Z"></path>
+<path d="M34,30 L58,16 L58,44 L34,58 Z"></path>
+<path d="M34,30 L10,16 L10,44 L34,58 Z"></path>
+</g>
+<path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"></path>
+<path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"></path>
+<path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"></path>
+<circle cx="40" cy="29" fill="#1B4A22" r="1.2"></circle>
+<rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"></rect>
+<path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"></path>
+<path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"></path>
+<path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"></path>
+<line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"></line>
+</symbol>
+<symbol id="use-rag" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="7" y1="8" x2="15" y2="8" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="11.5" x2="15" y2="11.5" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="15" x2="12" y2="15" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="18.5" cy="18.5" r="3" fill="#1B4A22"></circle>
+<circle cx="18.5" cy="18.5" r="1.1" fill="#7EC389"></circle>
+<line x1="20.6" y1="20.6" x2="22" y2="22" stroke="#1B4A22" stroke-width="1.5" stroke-linecap="round"></line>
+</symbol>
+<symbol id="use-capa" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<path d="M8 3 H14 V5 H8 Z" fill="currentColor" opacity=".15"></path>
+<line x1="7" y1="11" x2="15" y2="11" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="14" x2="15" y2="14" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="17" x2="12" y2="17" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="17" cy="7" r="2.8" fill="#1B4A22"></circle>
+<path d="M15.7 7 L16.7 8 L18.4 6.2" fill="none" stroke="#7EC389" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+<symbol id="use-regintel" viewbox="0 0 24 24">
+<circle cx="11" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<path d="M3 12 Q11 4 19 12" fill="none" opacity=".4" stroke="currentColor" stroke-width="1"></path>
+<path d="M3 12 Q11 20 19 12" fill="none" opacity=".4" stroke="currentColor" stroke-width="1"></path>
+<line x1="11" y1="4" x2="11" y2="20" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<circle cx="19.5" cy="6" r="2.5" fill="#1B4A22"></circle>
+<circle cx="19.5" cy="6" r="1" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-validated" viewbox="0 0 24 24">
+<path d="M12 3 L4 6 V11 C4 16 8 19 12 21 C16 19 20 16 20 11 V6 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<circle cx="12" cy="11" r="3.5" fill="#1B4A22"></circle>
+<path d="M10.3 11 L11.6 12.3 L13.9 9.8" fill="none" stroke="#7EC389" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+<symbol id="use-finance" viewbox="0 0 24 24">
+<rect x="3" y="4" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="5.5" y1="15" x2="18.5" y2="15" opacity=".35" stroke="currentColor" stroke-width="1"></line>
+<rect x="6" y="12" width="2" height="3" fill="currentColor" opacity=".55"></rect>
+<rect x="9.5" y="10" width="2" height="5" fill="currentColor" opacity=".55"></rect>
+<rect x="13" y="11" width="2" height="4" fill="currentColor" opacity=".55"></rect>
+<rect x="16.5" y="7.5" width="2" height="7.5" fill="#1B4A22"></rect>
+<circle cx="19" cy="6" r="2" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-pv" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<path d="M11 7 V11 M9 9 H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+<line x1="7" y1="14" x2="15" y2="14" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="17" x2="13" y2="17" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="18.5" cy="18.5" r="2.8" fill="#1B4A22"></circle>
+<circle cx="18.5" cy="18.5" r="1" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-sop" viewbox="0 0 24 24">
+<path d="M5 4 H15 L19 8 V20 H5 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<path d="M15 4 V8 H19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<line x1="8" y1="12" x2="16" y2="12" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<line x1="8" y1="15" x2="13" y2="15" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<path d="M10 19 L15 14 L17 16 L12 21 Z" fill="#1B4A22" stroke="#1B4A22" stroke-linejoin="round" stroke-width=".8"></path>
+<path d="M15 14 L17 16" stroke="#7EC389" stroke-width="1" stroke-linecap="round"></path>
+</symbol>
+<symbol id="use-supplier" viewbox="0 0 24 24">
+<circle cx="6" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<circle cx="12" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<circle cx="6" cy="17" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<line x1="7.4" y1="8.4" x2="10.6" y2="15.6" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<line x1="7.6" y1="7.8" x2="16" y2="7.2" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<line x1="6" y1="9" x2="6" y2="15.4" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<circle cx="18" cy="7" r="2.8" fill="#1B4A22"></circle>
+<path d="M18 5.6 V8 M18 8.8 V9.4" stroke="#7EC389" stroke-width="1.4" stroke-linecap="round"></path>
+</symbol>
+<symbol id="use-clinops" viewbox="0 0 24 24">
+<circle cx="8" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<path d="M3 19 C3 15.5 5 13.5 8 13.5 C11 13.5 13 15.5 13 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+<rect x="14" y="4" width="7" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="16" y1="7" x2="19" y2="7" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="16" y1="10" x2="19" y2="10" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="17.5" cy="18" r="2.6" fill="#1B4A22"></circle>
+<path d="M16.3 18 L17.2 18.9 L18.8 17.1" fill="none" stroke="#7EC389" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+
+<symbol id="chevron-down" viewBox="0 0 10 10">
+<path d="M1.5 3.5 L5 7 L8.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+</defs>
+</svg>
+<nav class="site-nav" id="siteNav">
+<div class="nav-inner">
+<a aria-label="MSET — tilbage til hovedsiden" data-i18n-aria="aria.main-site" class="sb-brand" href="/da/">
+<svg viewBox="0 0 128 120" fill="none"><path d="M52 62 52 18M52 62 90.1 84M52 62 13.9 84" stroke="#ECE8DB" stroke-width="2" stroke-dasharray="3 4.5" stroke-linecap="round" opacity=".4"/><g stroke="#ECE8DB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><polygon points="52,18 90.1,40 90.1,84 52,106 13.9,84 13.9,40"/><path d="M52 62 90.1 40M52 62 52 106M52 62 13.9 40"/></g><polygon points="52,40 71,51 52,62 33,51" fill="#F5F3ED"/><polygon points="33,51 52,62 52,84 33,73" fill="#E7E1CE"/><polygon points="52,62 71,51 71,73 52,84" fill="#D6CFB8"/><circle cx="61.5" cy="64.5" r="2.6" fill="#1B4A22"/><g stroke-linejoin="round"><polygon points="108,21 115.8,25.5 108,30 100.2,25.5" fill="#9BD7A4"/><polygon points="100.2,25.5 108,30 108,39 100.2,34.5" fill="#5BA364"/><polygon points="108,30 115.8,25.5 115.8,34.5 108,39" fill="#3B7D44"/></g></svg>
+<span class="brand-wm"><span class="wordmark">MSET<span class="dot"></span></span><span class="tag" aria-hidden="true">&#8203;</span></span>
+</a>
+<ul class="nav-links">
+<li class="has-deep" data-deep="gxp">
+<a data-i18n="nav.gxp" href="/da/#services">GxP</a>
+<button class="deep-toggle" type="button" aria-label="GxP — vis mere" data-i18n-aria="aria.gxp-more" aria-expanded="false" aria-controls="deep-gxp">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-gxp" role="menu">
+<a class="deep-row" href="/da/#services" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.overview">Oversigt</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.desc">De 4 servicekort på forsiden.</div>
+</a>
+<a class="deep-row primary" href="/da/gxp" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.gxp.deep">Dybdegående</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.deep-desc">Hele GxP-siden: hvad en inspektør spørger efter, trinene fra krav til godkendelse, Part 11 og Annex 11.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="ai">
+<a data-i18n="nav.ai" href="/da/#ai">AI</a>
+<button class="deep-toggle" type="button" aria-label="AI — vis mere" data-i18n-aria="aria.ai-more" aria-expanded="false" aria-controls="deep-ai">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-ai" role="menu">
+<a class="deep-row" href="/da/#ai" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.overview">Oversigt</span></div>
+<div class="deep-row-desc" data-i18n="nav.ai.desc">De 4 service-kort på hjemmesiden.</div>
+</a>
+<a class="deep-row primary" href="/da/ai" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.deep">Dybdegående</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.ai.deep-desc">Hele AI-konsulent-siden — 9 brugsscenarier, 3 arkitekturmønstre, 7 governance-dokumenter.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="security">
+<a data-i18n="nav.security" href="/da/#security">Sikkerhed</a>
+<button class="deep-toggle" type="button" aria-label="Sikkerhed — vis mere" data-i18n-aria="aria.sec-more" aria-expanded="false" aria-controls="deep-security">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-security" role="menu"><a class="deep-row" href="/da/#security" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.security.overview">Oversigt</span></div>
+<div class="deep-row-desc" data-i18n="nav.security.desc">IT-sikkerhedskortene på hjemmesiden.</div>
+</a>
+<a class="deep-row primary" href="/da/sat" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.security.deep">Dybdegående</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.security.deep-desc">Hele Security Awareness Training-siden — phishing-simuleringer, uddannelsesprogrammer.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="strategy">
+<a data-i18n="nav.strategy" href="/da/#strategy">Strategi</a>
+<button class="deep-toggle" type="button" aria-label="Strategi — vis mere" data-i18n-aria="aria.str-more" aria-expanded="false" aria-controls="deep-strategy">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-strategy" role="menu">
+<a class="deep-row" href="/da/#strategy" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.strategy.overview">Oversigt</span></div>
+<div class="deep-row-desc" data-i18n="nav.strategy.desc">IT-strategi-kortet på hjemmesiden.</div>
+</a>
+<a class="deep-row primary" href="/da/strategy" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.strategy.deep">Dybdegående</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.strategy.deep-desc">Hele strategi-siden — tre trin (Vurdering, Strategi &amp; Roadmap, Interim IT-chef).</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="products">
+<a data-i18n="nav.products" href="/da/products">Produkter</a>
+<button class="deep-toggle" type="button" aria-label="Produkter — vis mere" data-i18n-aria="aria.prod-more" aria-expanded="false" aria-controls="deep-products">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card deep-wide" id="deep-products" role="menu">
+<a class="deep-row" data-goatcounter-click="to-products-sign" data-goatcounter-title="To the sign product" href="/da/products#sign" role="menuitem">
+<div class="deep-row-label"><span>MSET Sign</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.sign-desc">Elektroniske signaturer til reguleret arbejde – SES, eID, QES og 21 CFR Part 11.</div>
+</a>
+<a class="deep-row" data-goatcounter-click="to-products-trust" data-goatcounter-title="To the trust product" href="/da/products#trust" role="menuitem">
+<div class="deep-row-label"><span>MSET Trust</span> <span class="soon" data-i18n="nav.soon">Kommer snart</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.trust-desc">Et trust center: jeres compliance-status på nettet, nem adgang for auditorer.</div>
+</a>
+<a class="deep-row" data-goatcounter-click="to-products-transcribe" data-goatcounter-title="To the transcribe product" href="/da/products#transcribe" role="menuitem">
+<div class="deep-row-label"><span>MSET Transcribe</span> <span class="soon" data-i18n="nav.soon">Kommer snart</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.transcribe-desc">Transskribering af møder, med resuméer og handlingspunkter at dele.</div>
+</a>
+<a class="deep-row primary" href="/da/products" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.products.all">Alle produkter</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.all-desc">Hvad hvert produkt gør, og hvornår det udkommer.</div>
+</a>
+</div>
+</li>
+<li><a data-i18n="nav.about" href="/da/#about">Om os</a></li>
+</ul>
+<ul class="nav-actions">
+<li><a class="nav-cta" data-i18n="nav.cta" href="/da/#contact">Book et møde</a></li>
+<li>
+<div class="lang-switch" id="langSwitch">
+<button class="lang-pill" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop">
+<span class="dot" aria-hidden="true"></span>
+<span class="current-code">EN</span>
+<svg class="chevron" aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="lang-pop" id="langPop" role="menu">
+<div class="lang-pop-label" data-i18n="nav.lang-label">Sprog</div>
+<ul>
+<li><button type="button" data-lang="en" aria-pressed="true" role="menuitemradio"><span class="native">English</span><span class="code">EN</span></button></li>
+<li><button type="button" data-lang="sv" aria-pressed="false" role="menuitemradio"><span class="native">Svenska</span><span class="code">SV</span></button></li>
+<li><button type="button" data-lang="da" aria-pressed="false" role="menuitemradio"><span class="native">Dansk</span><span class="code">DA</span></button></li>
+</ul>
+</div>
+</div>
+</li>
+</ul>
+<span class="acct-slot" aria-hidden="true"></span>
+<button aria-label="Menu" data-i18n-aria="aria.menu" class="nav-hamburger" id="hamburger">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+<a data-i18n="nav.gxp" href="/da/#services">GxP</a>
+<a data-i18n="nav.gxp.deep" class="deep-child" href="/da/gxp">Dybdegående</a>
+<a data-i18n="nav.ai" href="/da/#ai">AI</a>
+<a data-i18n="nav.ai.deep" class="deep-child" href="/da/ai">Dybdegående</a>
+<a data-i18n="nav.security" href="/da/#security">Sikkerhed</a>
+<a data-i18n="nav.security.deep" class="deep-child" href="/da/sat">Dybdegående</a>
+<a data-i18n="nav.strategy" href="/da/#strategy">Strategi</a>
+<a data-i18n="nav.strategy.deep" class="deep-child" href="/da/strategy">Dybdegående</a>
+<a data-i18n="nav.products" href="/da/products">Produkter</a>
+<a data-i18n="nav.about" href="/da/#about">Om os</a>
+<a class="nav-cta" data-i18n="nav.cta" href="/da/#contact">Book et møde</a>
+
+<div class="lang-switch" role="group" aria-label="Sprog" data-i18n-aria="aria.language">
+<div class="lang-pop" id="langPopMobile">
+<div class="lang-pop-label" data-i18n="nav.lang-label">Sprog</div>
+<ul>
+<li><button type="button" data-lang="en" aria-pressed="true"><span class="native">English</span><span class="code">EN</span></button></li>
+<li><button type="button" data-lang="sv" aria-pressed="false"><span class="native">Svenska</span><span class="code">SV</span></button></li>
+<li><button type="button" data-lang="da" aria-pressed="false"><span class="native">Dansk</span><span class="code">DA</span></button></li>
+</ul>
+</div>
+</div>
+</div>
+<main id="main">
+<section class="hero" id="top">
+<div class="hero-inner">
+<div class="reveal">
+<div class="hero-eyebrow">
+<span class="eyebrow" data-i18n="aip.hero.eyebrow">AI-rådgivning</span>
+</div>
+<h1 class="display"><span data-i18n="aip.hero.h1.1">Jeres data.</span><br/><em data-i18n="aip.hero.h1.2">Jeres AI.</em></h1>
+<p class="hero-lede" data-i18n="aip.hero.lede">AI til virksomheder i reguleret life science. Jeres dokumenter og tal bliver, hvor de er, jeres spørgsmål træner ikke andres model, og jeres auditorer kan se, hvad der er sket.</p>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Fra felten</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.ai.hero">Mange AI-politikker begynder med ”indsæt ikke fortrolige data i ChatGPT”. Det er kun en halv politik. Den anden halvdel siger, hvad man kan bruge i stedet.</span></div>
+<div class="hero-ctas">
+<a class="btn-primary" data-i18n="aip.hero.cta1" href="#contact">Begynd med en gennemgang</a>
+<a class="btn-secondary" data-i18n="aip.hero.cta2" href="#use-cases">Se, hvad den kan</a>
+</div>
+</div>
+<div class="hero-visual has-dashboard reveal">
+<div class="world" id="askWorld" data-film-loop="20" data-film-own role="group" aria-label="Animation: på et kontor af glas stiller en person et spørgsmål. Lys går til de rum, der ved det, svaret kommer tilbage med sine kilder, et menneske godkender det, og intet slipper ud gennem væggene." data-i18n-aria="aria.glass">
+<canvas id="worldScene" aria-hidden="true"></canvas>
+<div class="world-stops" aria-hidden="true"><span class="world-stop" data-stop="q"><b data-i18n="aip.hero.dash.q">Hvorfor skiller september sig ud?</b></span><span class="world-stop" data-stop="a"><b data-i18n="aip.hero.dash.ready">Indsigt klar</b></span><span class="world-stop" data-stop="ok"><b data-i18n="aip.hero.dash.ok">✓ Godkendt af et menneske</b></span><span class="world-stop" data-stop="zero"><b data-i18n="world.zero">Intet forlader huset</b></span></div>
+<button type="button" class="film-button" aria-label="Sæt animationen på pause" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+</div>
+<div class="world-fallback">
+<div class="ask" data-film-loop="14.5" data-steps="in:.2 ask:1.2 scan:2.1 flag:4.1 ans:5.3 src:7.1 ok:8.7" role="img" aria-label="Animation: en person spørger, hvorfor september skiller sig ud. AI’en læser tallene i virksomhedens eget miljø, svarer med sine kilder, og et menneske godkender svaret." data-i18n-aria="aria.ask">
+<svg class="ask-edge" aria-hidden="true"><rect x="1" y="1" rx="16"></rect></svg>
+<span class="ask-tag"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.6"></rect><path d="M5.2 7V5a2.8 2.8 0 0 1 5.6 0v2"></path></svg><span data-i18n="aip.hero.dash.perimeter">Jeres tenant · on-prem</span></span>
+<div class="ask-head"><div class="ask-title" data-i18n="aip.hero.dash.title">F&amp;U-forbrug · regnskabsår til dato</div>
+<span class="ask-status"><span class="one" data-i18n="aip.hero.dash.analyzing">Analyserer</span><span class="two" data-i18n="aip.hero.dash.ready">Indsigt klar</span></span></div>
+<div class="ask-kpis">
+<div><span data-i18n="aip.hero.dash.spent">Forbrugt</span><b data-i18n="aip.hero.dash.spent-v">€4,2M</b></div>
+<div><span data-i18n="aip.hero.dash.budget">Budget</span><b>87%</b></div>
+<div class="risk"><span data-i18n="aip.hero.dash.atrisk">I risikozonen</span><b>2</b></div>
+</div>
+<div class="ask-chart">
+<p data-i18n="aip.hero.dash.monthly">Månedligt forbrug · €K</p>
+<div class="ask-cols"><div class="ask-col"><i style="height:35%"></i><span>Mar</span></div><div class="ask-col"><i style="height:42%"></i><span>Apr</span></div><div class="ask-col"><i style="height:38%"></i><span data-i18n="aip.hero.dash.m2">Maj</span></div><div class="ask-col"><i style="height:48%"></i><span>Jun</span></div><div class="ask-col"><i style="height:52%"></i><span>Jul</span></div><div class="ask-col"><i style="height:56%"></i><span>Aug</span></div><div class="ask-col flagged"><i style="height:94%"></i><span>Sep</span></div><div class="ask-col"><i style="height:50%"></i><span data-i18n="aip.hero.dash.m7">Okt</span></div><div class="ask-col ahead"><i style="height:58%"></i><span>Nov</span></div><div class="ask-col ahead"><i style="height:54%"></i><span>Dec</span></div>
+<div class="ask-line"><span data-i18n="aip.hero.dash.budget-line">budget</span></div>
+<div class="ask-note" data-i18n="aip.hero.dash.anomaly">€0,3M over</div>
+<div class="ask-scan"></div>
+</div>
+</div>
+<p class="ask-q" data-i18n="aip.hero.dash.q">Hvorfor skiller september sig ud?</p>
+<div class="ask-a"><span class="ask-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+<p><strong data-i18n="aip.hero.dash.flagged">AI · Markeret</strong> <span data-i18n="aip.hero.dash.insight">September er det dobbelte af 6-måneders gennemsnittet: forsøgscentrene startede 2 måneder før tid.</span></p>
+<div class="ask-src"><span data-i18n="aip.hero.dash.src1">Hovedbog, sept</span><span data-i18n="aip.hero.dash.src2">Forsøgsplan, s. 4</span><em data-i18n="aip.hero.dash.ok">✓ Godkendt af et menneske</em></div>
+</div>
+<span class="ask-foot" data-i18n="aip.hero.dash.footnote">analyseres on-prem · nul egress</span>
+</div>
+<button type="button" class="film-button" aria-label="Sæt animationen på pause" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+</div>
+</div>
+</div>
+</section><div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="problem">
+<div class="section-inner">
+<div class="section-head reveal">
+<span class="eyebrow" data-i18n="aip.prob.eyebrow">Problemet</span>
+<h2><span data-i18n="aip.prob.h2.1">Det sker</span> <em data-i18n="aip.prob.h2.2">allerede.</em></h2>
+<p data-i18n="aip.prob.lede">Medarbejdere bruger AI i arbejdet, uanset om der er regler eller ej. Her er nogle tal fra de seneste år.</p>
+</div>
+
+<div class="scare-strip reveal">
+<div class="scare-head">
+<span class="scare-label" data-i18n="aip.prob.strip.label">Tal 2023–2025</span>
+<span class="scare-meta" data-i18n="aip.prob.strip.meta">4 kilder</span>
+</div>
+<div class="scare-grid stagger">
+<div class="scare-card">
+<div class="scare-num">3</div>
+<div class="scare-cap" data-i18n="aip.prob.card1.cap">læk på omkring 20 dage, da ansatte indsatte kode og noter i ChatGPT</div>
+<div class="scare-src" data-i18n="aip.prob.card1.src">Samsung · 2023</div>
+</div>
+<div class="scare-card">
+<div class="scare-num">83%</div>
+<div class="scare-cap" data-i18n="aip.prob.card3.cap">af organisationerne har ingen teknisk kontrol, der stopper følsomme data i at havne i AI-værktøjer</div>
+<div class="scare-src" data-i18n="aip.prob.card3.src">Kiteworks · 2025</div>
+</div>
+<div class="scare-card">
+<div class="scare-num">65%</div>
+<div class="scare-cap" data-i18n="aip.prob.card4.cap">af de 20 største medicinalvirksomheder tillod ikke ChatGPT</div>
+<div class="scare-src" data-i18n="aip.prob.card4.src">ZoomRx · 2024</div>
+</div>
+<div class="scare-card">
+<div class="scare-num">+56.4%</div>
+<div class="scare-cap" data-i18n="aip.prob.card5.cap">flere rapporterede AI-hændelser på ét år</div>
+<div class="scare-src" data-i18n="aip.prob.card5.src">Stanford AI Index · 2025</div>
+</div>
+</div>
+</div>
+
+<div class="threat-grid stagger">
+<div class="threat-card">
+<span class="threat-num">01</span>
+<h3 data-i18n="aip.prob.t1.title">Jeres spørgsmål kan træne deres model</h3>
+<p data-i18n="aip.prob.t1.body">Når nogen indsætter en syntesevej eller et klinisk udkast i en privat AI-konto, kan teksten blive brugt til træning, hvis personen ikke har slået det fra. Den bliver også gemt et stykke tid hos leverandøren. ”Vi bruger ikke jeres data” er ofte en indstilling, og nogen skal kontrollere den.</p>
+</div>
+<div class="threat-card">
+<span class="threat-num">02</span>
+<h3 data-i18n="aip.prob.t2.title">Intet audit trail</h3>
+<p data-i18n="aip.prob.t2.body">21 CFR Part 11 og Annex 11 spørger, hvem der gjorde hvad, hvornår og i hvilken version af systemet. En almindelig chathistorik kan ikke svare på det. Når en auditor spørger, hvem der godkendte et svar, og hvor det er gemt, skal I have noget bedre at vise.</p>
+</div>
+<div class="threat-card">
+<span class="threat-num">03</span>
+<h3 data-i18n="aip.prob.t3.title">Patientdata og kontrakter</h3>
+<p data-i18n="aip.prob.t3.body">GDPR stiller betingelser for at sende personoplysninger uden for EU, og jeres kontrakter siger ofte, hvem der må se jeres partneres oplysninger. Med en privat AI-konto ved I sjældent, hvor data ender, eller hvilke underleverandører der ser dem.</p>
+</div>
+</div>
+</div>
+</section><div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="use-cases" id="use-cases">
+<div class="section-inner">
+<div class="section-head reveal">
+<span class="eyebrow" data-i18n="aip.uses.eyebrow">Det her hjælper vi med</span>
+<h2><span data-i18n="aip.uses.h2.1">Ni opgaver</span> <em data-i18n="aip.uses.h2.2">hvor AI hjælper.</em></h2>
+<p data-i18n="aip.uses.lede">Det er opgaver inden for lægemidler, bioteknologi og medicinsk udstyr, der egner sig til AI. Vi hjælper jer med at vælge, hvor I skal begynde. I dem alle er det et menneske, der kontrollerer og godkender.</p>
+</div>
+
+<div class="uses-grid stagger">
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-rag"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c1.title">Svar fra jeres egne dokumenter</h3>
+<p class="use-body" data-i18n="aip.uses.c1.body">Stil spørgsmål om jeres SOP'er, batchjournaler og afvigelser. Svaret viser, hvilket dokument og hvilken side det kommer fra, og dokumenterne bliver hos jer.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-capa"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c2.title">Afvigelser og CAPA</h3>
+<p class="use-body" data-i18n="aip.uses.c2.body">AI'en ser på tidligere afvigelser og skriver et udkast til undersøgelse og handlinger. Kvalitet godkender, ændrer eller afviser, og hvert trin logges.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-regintel"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c3.title">Nye regler og vejledninger</h3>
+<p class="use-body" data-i18n="aip.uses.c3.body">AI'en følger, hvad FDA, EMA og de svenske og danske lægemiddelmyndigheder udgiver, og fortæller, hvad der vedrører jeres produkter, med links til kilden.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-validated"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c4.title">AI i en GxP-proces</h3>
+<p class="use-body" data-i18n="aip.uses.c4.body">Den sværeste. IQ, OQ og PQ tilpasset AI, ændringsstyring for nye versioner af modellen og dokumentation, der forklarer, hvordan den når frem til sit resultat.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-finance"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c5.title">Omkostninger og budget</h3>
+<p class="use-body" data-i18n="aip.uses.c5.body">AI'en sammenligner de faktiske omkostninger med budgettet for jeres projekter og studier, peger på det, der stikker ud, og skriver et udkast til ledelsesrapporten.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-pv"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c6.title">Bivirkninger</h3>
+<p class="use-body" data-i18n="aip.uses.c6.body">Sorterer indkomne rapporter, skriver udkast til sagsbeskrivelser og leder efter mønstre mellem sagerne. Et menneske gennemgår og underskriver, før noget går til en myndighed.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-sop"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c7.title">SOP'er og andre dokumenter</h3>
+<p class="use-body" data-i18n="aip.uses.c7.body">Udkast og opdateringer i jeres egne skabeloner, med registrerede ændringer, så alle kan se, hvad der er nyt. Derefter følger jeres sædvanlige gennemgang.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-supplier"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c8.title">Jeres leverandører</h3>
+<p class="use-body" data-i18n="aip.uses.c8.body">AI'en holder øje med nyheder om de leverandører, I er afhængige af: databrud, certifikater, der udløber, og andre ændringer, som jeres kvalitetsafdeling bør kende til.</p>
+</div>
+
+<div class="use-card">
+<div class="use-icon"><svg><use href="#use-clinops"></use></svg></div>
+<h3 class="use-title" data-i18n="aip.uses.c9.title">Kliniske studier</h3>
+<p class="use-body" data-i18n="aip.uses.c9.body">Holder styr på protokolafvigelser, skriver udkast til spørgsmål til centrene og viser, hvor rekrutteringen går trægt. Teamet kan bruge tiden på det, der kræver en beslutning.</p>
+</div>
+</div>
+</div>
+</section><div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="architecture">
+<div class="section-inner">
+<div class="section-head reveal">
+<span class="eyebrow" data-i18n="aip.arch.eyebrow">Hvor AI'en kører</span>
+<h2><span data-i18n="aip.arch.h2.1">Tre måder</span> <em data-i18n="aip.arch.h2.2">at beskytte jeres data på.</em></h2>
+<p data-i18n="aip.arch.lede">De adskiller sig i, hvor meget kontrol I har, hvad det koster, og hvor dygtig AI'en er. Vi vælger den, der passer til jeres data og jeres team.</p>
+</div>
+
+<div class="arch-grid stagger">
+<div class="arch-card">
+<span class="arch-label" data-i18n="aip.arch.a.label">Mulighed A</span>
+<h3 class="arch-title" data-i18n="aip.arch.a.title">På jeres egne servere</h3>
+<div class="arch-diagram">
+<div class="arch-zone">
+<span class="zone-label" data-i18n="aip.arch.a.zone">Jeres hardware</span>
+<div class="arch-flow">
+<span class="node" data-i18n="aip.arch.n-user">Bruger</span><span class="arrow">→</span>
+<span class="node" data-i18n="aip.arch.n-prompt">Spørgsmål</span><span class="arrow">→</span>
+<span class="node hl" data-i18n="aip.arch.n-model">Model</span><span class="arrow">→</span>
+<span class="node" data-i18n="aip.arch.n-data">Data</span>
+</div>
+</div>
+</div>
+<p class="arch-body" data-i18n="aip.arch.a.body">Alt bliver på jeres egen hardware, og intet sendes ud. I har fuld kontrol, og I skal have servere, der er kraftige nok.</p>
+<p class="arch-tradeoff"><strong data-i18n="aip.arch.tradeoff-label">Trade-off</strong> <span data-i18n="aip.arch.a.tradeoff">Jeres egen IT skal drive det, og de åbne modeller er mindre dygtige end de største.</span></p>
+</div>
+
+<div class="arch-card">
+<span class="arch-label" data-i18n="aip.arch.b.label">Mulighed B</span>
+<h3 class="arch-title" data-i18n="aip.arch.b.title">I jeres egen cloud</h3>
+<div class="arch-diagram">
+<div class="arch-zone">
+<span class="zone-label" data-i18n="aip.arch.b.zone">Jeres cloud</span>
+<div class="arch-flow">
+<span class="node" data-i18n="aip.arch.n-user">Bruger</span><span class="arrow">→</span>
+<span class="node" data-i18n="aip.arch.n-prompt">Spørgsmål</span><span class="arrow">→</span>
+<span class="node hl" data-i18n="aip.arch.n-model">Model</span><span class="arrow">→</span>
+<span class="node" data-i18n="aip.arch.n-data">Data</span>
+</div>
+</div>
+</div>
+<p class="arch-body" data-i18n="aip.arch.b.body">De stærkeste modeller, i det cloudmiljø, I allerede har. Jeres aftale med cloudleverandøren siger, hvad der må ske med data.</p>
+<p class="arch-tradeoff"><strong data-i18n="aip.arch.tradeoff-label2">Trade-off</strong> <span data-i18n="aip.arch.b.tradeoff">Leverandøren behandler jeres spørgsmål, inden for den aftale I allerede har.</span></p>
+</div>
+
+<div class="arch-card">
+<span class="arch-rec" data-i18n="aip.arch.rec">Anbefalet</span>
+<span class="arch-label" data-i18n="aip.arch.c.label">Mulighed C</span>
+<h3 class="arch-title" data-i18n="aip.arch.c.title">En blanding</h3>
+<div class="arch-diagram split">
+<div class="arch-zone">
+<span class="zone-label" data-i18n="aip.arch.c.zone1">Jeres miljø</span>
+<div class="arch-flow">
+<span class="node" data-i18n="aip.arch.n-user">Bruger</span><span class="arrow">→</span>
+<span class="node" data-i18n="aip.arch.n-data">Data</span><span class="arrow">→</span>
+<span class="node hl" data-i18n="aip.arch.n-embed">Indeks</span>
+</div>
+</div>
+<div class="arch-bridge">⇄</div>
+<div class="arch-zone external">
+<span class="zone-label" data-i18n="aip.arch.c.zone2">Intet gemmes</span>
+<div class="arch-flow">
+<span class="node" data-i18n="aip.arch.n-model">Model</span>
+</div>
+</div>
+</div>
+<p class="arch-body" data-i18n="aip.arch.c.body">Søgningen i jeres dokumenter foregår hos jer. Kun de få linjer, der er brug for til svaret, sendes til en stærk model, med aftale om, at intet gemmes.</p>
+<p class="arch-tradeoff"><strong data-i18n="aip.arch.tradeoff-label3">Trade-off</strong> <span data-i18n="aip.arch.c.tradeoff">Passer til de fleste virksomheder. Det kræver omhu med, hvad der sendes, og en log over hvert spørgsmål.</span></p>
+</div>
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="governance">
+<div class="section-inner">
+<div class="section-head reveal">
+<span class="eyebrow" data-i18n="aip.gov.eyebrow">Regler og dokumenter</span>
+<h2><span data-i18n="aip.gov.h2.1">Syv dokumenter</span> <em data-i18n="aip.gov.h2.2">som kvalitet vil spørge efter.</em></h2>
+<p data-i18n="aip.gov.lede">Det har kvalitet, IT og jura brug for, før AI kan blive en del af en reguleret proces. Vi skriver dem sammen med jer, til jeres data, jeres værktøjer og jeres måde at arbejde på.</p>
+</div>
+<div class="gov-card reveal">
+<ol class="gov-list">
+<li class="gov-row">
+<span class="gov-num">01</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r1.title">Regler for brug af AI</h3>
+<span class="gov-tag" data-i18n="aip.gov.r1.tag">Politik</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r1.desc">Hvilke værktøjer, hvilke data og hvilke roller. Så ingen behøver at gætte eller bruge sin egen konto.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">02</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r2.title">Hvilke data må gå hvorhen</h3>
+<span class="gov-tag" data-i18n="aip.gov.r2.tag">Matrix</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r2.desc">For hver type information, fra offentlig til reguleret: hvilken slags AI der er tilladt.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">03</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r3.title">Fortegnelse over jeres AI</h3>
+<span class="gov-tag" data-i18n="aip.gov.r3.tag">Fortegnelse</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r3.desc">Hver AI-tjeneste, der er i brug, med ejer, data, valideringsstatus og seneste gennemgang. Som jeres fortegnelse over GxP-systemer.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">04</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r4.title">Ændringsstyring</h3>
+<span class="gov-tag" data-i18n="aip.gov.r4.tag">Procedure</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r4.desc">Hvilke ændringer der kræver godkendelse og nye tests, og hvilke der ikke gør.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">05</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r5.title">Audit trail for AI</h3>
+<span class="gov-tag" data-i18n="aip.gov.r5.tag">Skabelon</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r5.desc">Hvad der blev spurgt om, hvad der blev svaret, hvem der godkendte, hvilken version og hvilken kilde.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">06</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r6.title">Når noget går galt</h3>
+<span class="gov-tag" data-i18n="aip.gov.r6.tag">Playbook</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r6.desc">Hvad I gør, når AI'en tager fejl, når data er lækket, eller når leverandøren har haft et brud.</p>
+</li>
+<li class="gov-row">
+<span class="gov-num">07</span>
+<div class="gov-meta">
+<h3 class="gov-title" data-i18n="aip.gov.r7.title">AI-gruppen</h3>
+<span class="gov-tag" data-i18n="aip.gov.r7.tag">Charter</span>
+</div>
+<p class="gov-desc" data-i18n="aip.gov.r7.desc">Dem fra kvalitet, IT, jura og klinik, der godkender nye anvendelser og gennemgår hændelser. Hvem de er, og hvor ofte de mødes.</p>
+</li>
+</ol>
+</div>
+</div>
+</section><div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="engage">
+<div class="section-inner">
+<div class="section-head reveal">
+<span class="eyebrow" data-i18n="aip.eng.eyebrow">Sådan arbejder vi</span>
+<h2><span data-i18n="aip.eng.h2.1">Fire trin,</span> <em data-i18n="aip.eng.h2.2">i den rigtige rækkefølge.</em></h2>
+<p data-i18n="aip.eng.lede">Først finder vi ud af, hvad I har, så kommer reglerne, så bygger vi. Derefter holder vi orden på det.</p>
+</div>
+
+<div class="eng-list stagger">
+<div class="eng-row">
+<div class="eng-header">
+<span class="eng-num" data-i18n="aip.eng.p1.num">Trin 1</span>
+<h3 class="eng-title" data-i18n="aip.eng.p1.title">Gennemgang</h3>
+<span class="eng-duration" data-i18n="aip.eng.p1.dur">2 uger</span>
+</div>
+<div class="eng-bar-outer">
+<div class="eng-bar-inner" data-w="25%"></div>
+</div>
+<p class="eng-desc" data-i18n="aip.eng.p1.desc">Hvilken AI der allerede bruges, med hvilke data, og hvilke regler der mangler.</p>
+<ul class="eng-deliverables">
+<li data-i18n="aip.eng.p1.d1">En liste over værktøjer, brugere og data, også de uofficielle</li>
+<li data-i18n="aip.eng.p1.d2">Risici, og hvad der mangler i forhold til reglerne</li>
+<li data-i18n="aip.eng.p1.d3">Hvor klar I er, og hvad I bør gøre først</li>
+</ul>
+</div>
+
+<div class="eng-row">
+<div class="eng-header">
+<span class="eng-num" data-i18n="aip.eng.p2.num">Trin 2</span>
+<h3 class="eng-title" data-i18n="aip.eng.p2.title">Plan og regler</h3>
+<span class="eng-duration" data-i18n="aip.eng.p2.dur">2–4 uger</span>
+</div>
+<div class="eng-bar-outer">
+<div class="eng-bar-inner" data-w="45%"></div>
+</div>
+<p class="eng-desc" data-i18n="aip.eng.p2.desc">En plan for, hvor AI skal bruges, og de dokumenter, der gør, at I kan gå videre.</p>
+<ul class="eng-deliverables">
+<li data-i18n="aip.eng.p2.d1">Hvor AI'en skal køre, og hvilke opgaver der kommer først</li>
+<li data-i18n="aip.eng.p2.d2">De syv dokumenter ovenfor</li>
+<li data-i18n="aip.eng.p2.d3">Materiale til beslutning i ledelse og kvalitet</li>
+</ul>
+</div>
+
+<div class="eng-row">
+<div class="eng-header">
+<span class="eng-num" data-i18n="aip.eng.p3.num">Trin 3</span>
+<h3 class="eng-title" data-i18n="aip.eng.p3.title">Byg</h3>
+<span class="eng-duration" data-i18n="aip.eng.p3.dur">Afhænger af størrelse</span>
+</div>
+<div class="eng-bar-outer">
+<div class="eng-bar-inner variable" data-w="75%"></div>
+</div>
+<p class="eng-desc" data-i18n="aip.eng.p3.desc">Vi bygger én ting ad gangen og tester den med dem, der skal bruge den. Afsæt også tid i jeres eget team: de gennemgår, tester og godkender.</p>
+<ul class="eng-deliverables">
+<li data-i18n="aip.eng.p3.d1">Et system, der virker i jeres eget miljø</li>
+<li data-i18n="aip.eng.p3.d2">IQ, OQ og PQ med dokumentation</li>
+<li data-i18n="aip.eng.p3.d3">Instruktioner til driften</li>
+</ul>
+</div>
+
+<div class="eng-row">
+<div class="eng-header">
+<span class="eng-num" data-i18n="aip.eng.p4.num">Trin 4</span>
+<h3 class="eng-title" data-i18n="aip.eng.p4.title">Hold orden</h3>
+<span class="eng-duration" data-i18n="aip.eng.p4.dur">Kvartalsaftale</span>
+</div>
+<div class="eng-bar-outer">
+<div class="eng-bar-inner ongoing" data-w="100%"></div>
+</div>
+<p class="eng-desc" data-i18n="aip.eng.p4.desc">Vi gennemgår ændringer, hændelser og nye ønsker med jer hvert kvartal.</p>
+<ul class="eng-deliverables">
+<li data-i18n="aip.eng.p4.d1">Gennemgang hvert kvartal</li>
+<li data-i18n="aip.eng.p4.d2">Fortegnelsen over jeres AI holdes ajour</li>
+<li data-i18n="aip.eng.p4.d3">Hjælp, når noget går galt</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="faq">
+<div class="section-inner">
+<div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
+<span class="eyebrow" data-i18n="aip.faq.eyebrow" style="display:inline-flex">Ofte stillede spørgsmål</span>
+<h2><span data-i18n="aip.faq.h2.1">Godt at vide</span> <em data-i18n="aip.faq.h2.2">før I går i gang.</em></h2>
+<p data-i18n="aip.faq.lede" style="margin-left:auto;margin-right:auto">Korte svar på almindelige spørgsmål om AI i regulerede virksomheder.</p>
+</div>
+<div class="faq-list">
+<details class="faq-item">
+<summary data-i18n="aip.faq.q1.q">Kan vi ikke bare bruge ChatGPT eller Copilot?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q1.p1">Til hverdagsarbejde med oplysninger, der ikke er følsomme: ja. Til SOP'er, batchjournaler, kliniske data, opfindelser eller patientoplysninger: ikke med en privat konto. I ved ikke, hvor teksten ender, og der er intet audit trail.</p>
+<p data-i18n="aip.faq.q1.p2">Virksomhedsversionerne beskytter jeres data bedre. De rækker ofte langt, men en reguleret proces har også brug for validering, godkendelse og audit trail omkring dem. Det er den del, vi hjælper med.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q2.q">Hvad med Microsoft 365 Copilot?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q2.p1">Copilot kører i jeres eget Microsoft 365, så indholdet bliver i det miljø, I allerede bruger. Det fungerer godt til resuméer af møder, mails samt Word og Excel.</p>
+<p data-i18n="aip.faq.q2.p2">Copilot kan vise en person alt, hvad vedkommende har adgang til, også det, vedkommende aldrig burde have haft adgang til. Gennemgå derfor adgangene først. Det kan vi gøre sammen og sætte grænserne for, hvad Copilot må bruges til.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q3.q">Hvor lang tid tager det at få svar fra vores egne dokumenter?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q3.p1">En første version med én samling dokumenter tager som regel 4 til 6 uger. En færdig løsning med adgange, audit trail og gennemgang tager 2 til 4 måneder, afhængigt af størrelsen.</p>
+<p data-i18n="aip.faq.q3.p2">Det er sjældent AI'en, der tager tid. Det er at vide, hvilke dokumenter der gælder, hvem der må se hvad, og hvordan I kontrollerer, at svarene er rigtige.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q4.q">Hvilken model skal vi bruge?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q4.p1">Det afhænger af opgaven, af hvor jeres data er, og af hvad jeres kvalitetsafdeling kan acceptere. Modellerne skifter flere gange om året, så vi anbefaler ikke en bestemt her.</p>
+<p data-i18n="aip.faq.q4.p2">Vi tester nogle af dem på jeres egen opgave, før I vælger, og bygger, så modellen kan udskiftes senere.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q5.q">Skal vi have vores egne AI-servere?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q5.p1">Som regel ikke. I jeres egen cloud, eller med en blanding, kører AI'en hos leverandøren.</p>
+<p data-i18n="aip.faq.q5.p2">Hvis alt skal blive hos jer, skal I have en server med kraftige grafikkort. Hvor stor den skal være, afhænger af, hvor mange der bruger den samtidig. Det regner vi på, før I køber noget.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q6.q">Hvad viser vi auditoren?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q6.p1">Hvad AI'en bruges til, og hvad den ikke må bruges til. IQ, OQ og PQ med tests på faste spørgsmål, som I kender svarene på. Og et audit trail med spørgsmål, kilde, svar, version og hvem der godkendte.</p>
+<p data-i18n="aip.faq.q6.p2">I skal også have en regel for, hvornår testene skal laves om, for eksempel når leverandøren udgiver en ny version.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="aip.faq.q7.q">Hvad koster det?</summary>
+<div class="faq-body">
+<p data-i18n="aip.faq.q7.p1">Gennemgangen og planen har en fast pris, som I kender, før vi begynder. Når de er færdige, ved vi, hvor meget der skal bygges, og så får I også en pris på det. Kvartalsaftalen kommer derefter, hvis I ønsker den.</p>
+<p data-i18n="aip.faq.q7.p2">I får et tilbud efter en kort indledende samtale.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="final-cta">
+<div class="final-cta-inner">
+<h2 class="display"><span data-i18n="aip.final.h2.1">Begynd med</span> <em data-i18n="aip.final.h2.2">tredive minutter.</em></h2>
+<p data-i18n="aip.final.lede">Fortæl os, hvordan I arbejder i dag, og hvad I vil bruge AI til. Vi siger ærligt, hvor det passer, og hvor det ikke gør.</p>
+<div class="hero-ctas" style="justify-content:center">
+<a class="btn-primary" data-i18n="aip.final.cta1" href="#contact">Book en samtale</a>
+<a class="btn-secondary" data-i18n="aip.final.cta2" href="/da/#services">Se alle MSET-ydelser</a>
+</div>
+</div>
+</section>
+
+<section class="fs-contact" id="contact">
+<div class="fs-contact-inner">
+<div class="fs-contact-info">
+<p data-i18n="contact.eyebrow" class="fs-eyebrow">Kontakt os</p>
+<h2 class="fs-title"><span data-i18n="contact.title.1">Lad os tale om jeres</span> <em data-i18n="contact.title.2">næste projekt.</em></h2>
+<p data-i18n="contact.intro" class="fs-lede">Uanset om I planlægger en systemvalidering, udforsker AI-muligheder, har brug for en interim IT-leder eller ønsker et ekspertandenbud — vi hører gerne fra jer.</p>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><path d="M10 2a6 6 0 0 0-6 6c0 5 6 10 6 10s6-5 6-10a6 6 0 0 0-6-6z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><circle cx="10" cy="8" fill="currentColor" r="2"/></svg></div><div><p data-i18n="contact.loc.label" class="fs-detail-label">Placering</p><p class="fs-detail-value" data-i18n="contact.loc.value">Skåne, Sverige</p></div></div>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><rect height="12" rx="2" stroke="currentColor" stroke-width="1.5" width="16" x="2" y="4"/><path d="M2 6l8 5 8-5" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div><p data-i18n="contact.email.label" class="fs-detail-label">E-mail</p><p class="fs-detail-value"><a data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">info@mset.se</a></p></div></div>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16" stroke="currentColor" stroke-width="1.2"/></svg></div><div><p data-i18n="contact.web.label" class="fs-detail-label">Web</p><p class="fs-detail-value"><a href="https://mset.se/">www.mset.se</a></p></div></div>
+</div>
+<div>
+<form action="https://formspree.io/f/xwvalvkj" class="fs-form" id="contactForm" method="POST">
+<input name="_site" type="hidden" value="mset.se"/>
+<input aria-hidden="true" autocomplete="off" class="fs-trap" name="_gotcha" tabindex="-1" type="text"/>
+<div class="fs-row">
+<div class="fs-group"><label data-i18n="form.first-name" for="fname">Fornavn</label><input autocomplete="given-name" id="fname" name="first_name" data-i18n-placeholder="form.ph.first" placeholder="Dit fornavn" required="" type="text"/></div>
+<div class="fs-group"><label data-i18n="form.last-name" for="lname">Efternavn</label><input autocomplete="family-name" id="lname" name="last_name" data-i18n-placeholder="form.ph.last" placeholder="Dit efternavn" required="" type="text"/></div>
+</div>
+<div class="fs-row">
+<div class="fs-group"><label data-i18n="form.email" for="email">E-mailadresse</label><input autocomplete="email" id="email" name="email" data-i18n-placeholder="form.ph.email" placeholder="dig@firma.dk" required="" type="email"/></div>
+<div class="fs-group"><label data-i18n="form.company" for="company">Firma</label><input autocomplete="organization" id="company" name="company" data-i18n-placeholder="form.ph.company" placeholder="Valgfrit" type="text"/></div>
+</div>
+<div class="fs-group"><label data-i18n="form.interest" for="topic">Jeg er interesseret i</label><select id="topic" name="interest" required=""><option data-i18n="form.select" value="">Vælg et emne...</option><optgroup data-i18n-label="form.grp.consulting" label="Konsulentydelser"><option data-i18n="form.opt.gxp" value="GxP Systems &amp; Validation">GxP-systemer &amp; validering</option><option data-i18n="form.opt.ai" selected="" value="AI Strategy &amp; Implementation">AI-strategi &amp; implementering</option><option data-i18n="form.opt.sec" value="IT Security">IT-sikkerhed</option><option data-i18n="form.opt.sat" value="Security Awareness Training">Træning i sikkerhedsbevidsthed</option><option data-i18n="form.opt.net" value="Network &amp; WiFi">Netværk &amp; WiFi</option><option data-i18n="form.opt.strat" value="IT Strategy &amp; Leadership">IT-strategi &amp; ledelse</option><option data-i18n="form.opt.interim" value="Interim IT Director">Interim IT-chef</option><option data-i18n="form.opt.assess" value="Independent IT Assessment">Uafhængig IT-vurdering</option><option data-i18n="form.opt.other" value="Something else">Andet</option></optgroup><optgroup data-i18n-label="form.grp.products" label="Produkter"><option data-i18n="form.opt.sign" value="MSET Sign">MSET Sign – elektroniske signaturer</option><option data-i18n="form.opt.trust" value="MSET Trust">MSET Trust – trust center</option><option data-i18n="form.opt.transcribe" value="MSET Transcribe">MSET Transcribe – transskribering af møder</option></optgroup></select></div>
+<div aria-live="polite" id="pqMount"></div>
+<div class="fs-group"><label data-i18n="form.message" for="message">Din besked</label><textarea id="message" name="message" data-i18n-placeholder="form.ph.message" placeholder="Fortæl os lidt om jeres projekt eller udfordring..." required=""></textarea></div>
+<button class="fs-submit" type="submit"><span data-i18n="form.send">Send besked</span></button>
+<p class="fs-note"><span data-i18n="form.notice2">Sendes til MSET via Formspree, som kontrollerer, at det ikke er spam. Vi svarer normalt inden for en hverdag og bruger kun jeres oplysninger til at svare. Se</span> <a data-i18n="form.notice.link" href="/privacy">privatlivspolitikken</a>.</p>
+</form>
+<div class="fs-success" hidden="" id="formSuccess" role="status"><svg aria-hidden="true" height="48" viewBox="0 0 32 32" width="48"><circle cx="16" cy="16" fill="none" r="14" stroke="#7EC389" stroke-width="2"/><path d="M10 16.5 L14 20.5 L22 12" fill="none" stroke="#7EC389" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg><h3 data-i18n="form.success.title">Besked modtaget.</h3><p><span data-i18n="form.success.body">Tak, vi svarer normalt inden for en hverdag. Hvis det haster, send en e-mail til</span> <a href="mailto:info@mset.se" data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se">info@mset.se</a>.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="fs-foot">
+<div class="fs-foot-inner">
+<div class="fs-foot-grid">
+<div class="fs-foot-brand">
+<a aria-label="MSET — Kifarkis Nätsäkerhet" class="fs-brand" href="/da/"><svg aria-hidden="true" focusable="false" viewBox="0 0 72 62"><g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5"><line x1="34" x2="34" y1="2" y2="30"/><line x1="58" x2="34" y1="44" y2="30"/><line x1="10" x2="34" y1="44" y2="30"/></g><g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M34,2 L58,16 L34,30 L10,16 Z"/><path d="M34,30 L58,16 L58,44 L34,58 Z"/><path d="M34,30 L10,16 L10,44 L34,58 Z"/></g><path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"/><path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"/><path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"/><circle cx="40" cy="29" fill="#1B4A22" r="1.2"/><rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"/><path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"/><path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"/><path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"/><line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"/></svg><span class="fs-wm"><span class="fs-word">MSET<span class="fs-dot"></span></span></span></a>
+<p data-i18n="footer.brand.body">Life science-IT og AI-rådgivning. Uafhængige, hjemme i den regulerede industri, baseret i Skåne.</p>
+<span data-i18n="footer.tag" class="fs-tag">Säkerhet som en tjänst</span>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col1">Ydelser</h2>
+<ul><li><a data-i18n="footer.services.gxp" href="/da/gxp">GxP-systemer</a></li><li><a data-i18n="footer.services.ai" href="/da/ai" aria-current="page">AI-rådgivning</a></li><li><a data-i18n="footer.services.sec" href="/da/#security">IT-sikkerhed</a></li><li><a data-i18n="footer.services.sat" href="/da/sat">Security Awareness Training</a></li><li><a data-i18n="footer.services.strat" href="/da/strategy">IT-strategi</a></li></ul>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col.products">Produkter</h2>
+<ul><li><a href="/da/products#sign">MSET Sign</a></li><li><a href="/da/products#trust">MSET Trust</a></li><li><a href="/da/products#transcribe">MSET Transcribe</a></li></ul>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col2">Firma</h2>
+<ul><li><a data-i18n="footer.about" href="/da/#about">Om MSET</a></li><li><a data-i18n="footer.allproducts" href="/da/products">Alle produkter</a></li><li><a data-i18n="footer.contact" href="/da/#contact">Kontakt</a></li></ul>
+</div>
+</div>
+<div class="fs-foot-bottom">
+<p data-i18n="footer.copyright">© 2026 Design &amp; Animation i Vellinge AB · Kifarkis Nätsäkerhet MSET · Vellinge, Sverige.</p>
+<nav aria-label="Legal"><a data-i18n="footer.privacy" href="/privacy">Privatlivspolitik</a><a data-i18n="footer.dpa" href="/dpa">Databehandleraftale</a><a data-i18n="footer.a11y" href="/accessibility">Tilgængelighed</a></nav>
+</div>
+</div>
+</footer>
+<div aria-hidden="true" inert class="floating-footer" id="floatingFooter">
+<div class="ff-inner">
+<a aria-label="Tilbage til MSET&#x27;s forside" data-i18n-aria="aria.back-home" class="ff-brand" href="/da/">
+<svg aria-hidden="true" class="mark"><use href="#logo-vault-dark"></use></svg>
+<span class="wordmark">MSET<span class="dot"></span></span>
+</a>
+<a class="ff-action" href="/da/">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><line x1="19" x2="5" y1="12" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+<span data-i18n="aria.back">Tilbage til MSET</span>
+</a>
+</div>
+</div>
+<div aria-live="polite" class="privacy-notice" id="privacyNotice" role="status">
+<p><span data-i18n="privacy-notice.body">Vi opbevarer og behandler oplysninger fra kontaktformularen udelukkende for at svare jer. Ingen tracking-cookies, ingen analyseprofilering.</span> <span data-i18n="privacy-notice.see">Se vores</span> <a data-i18n="privacy-notice.link" href="/privacy">privatlivspolitik</a> <span data-i18n="privacy-notice.for-full">for det fulde billede.</span></p>
+<div class="privacy-notice-actions">
+<button class="privacy-notice-dismiss" data-i18n="privacy-notice.got-it" id="privacyNoticeDismiss" type="button">Fint</button>
+</div>
+</div>
+<script>
+(function(){
+  var nav = document.getElementById('siteNav');
+  if(!nav) return;
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  }, { passive:true });
+})();
+
+(function(){
+  var burger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(!burger || !mobileMenu) return;
+  burger.addEventListener('click', function(){
+    burger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      burger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+})();
+
+(function(){
+  var floatingFooter = document.getElementById('floatingFooter');
+  var realFooter = document.querySelector('footer');
+  if(!floatingFooter) return;
+  var footerInView = false;
+  if(realFooter && 'IntersectionObserver' in window){
+    var ffIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ footerInView = e.isIntersecting; update(); });
+    }, { rootMargin: '0px 0px 0px 0px', threshold: 0 });
+    ffIo.observe(realFooter);
+  }
+  function update(){
+    var scrolledEnough = window.scrollY > 300;
+    if(scrolledEnough && !footerInView){
+      floatingFooter.classList.add('visible');
+      floatingFooter.classList.remove('hidden');
+      floatingFooter.setAttribute('aria-hidden','false');
+      floatingFooter.removeAttribute('inert');
+    } else {
+      floatingFooter.classList.remove('visible');
+      floatingFooter.classList.add('hidden');
+      floatingFooter.setAttribute('aria-hidden','true');
+      floatingFooter.setAttribute('inert','');
+    }
+  }
+  window.addEventListener('scroll', update, { passive:true });
+  update();
+})();
+
+(function(){
+  const els = document.querySelectorAll('.reveal, .stagger');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(e => e.classList.add('in'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  els.forEach(e => io.observe(e));
+})();
+
+(function(){
+  const bars = document.querySelectorAll('[data-w]');
+  if(!('IntersectionObserver' in window)){
+    bars.forEach(b => b.style.width = b.dataset.w);
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const b = entry.target;
+        requestAnimationFrame(() => { b.style.width = b.dataset.w; });
+        io.unobserve(b);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(b => io.observe(b));
+})();
+(function(){
+  var el = document.getElementById('privacyNotice');
+  var btn = document.getElementById('privacyNoticeDismiss');
+  if(!el || !btn) return;
+  var KEY = 'mset_privacy_notice_dismissed';
+  try { if(!localStorage.getItem(KEY)) setTimeout(function(){ el.classList.add('visible'); }, 1500); }
+  catch(e){ setTimeout(function(){ el.classList.add('visible'); }, 1500); }
+  btn.addEventListener('click', function(){
+    el.classList.remove('visible');
+    try { localStorage.setItem(KEY, '1'); } catch(e){}
+  });
+})();</script>
+
+<script src="/translations.js"></script>
+<script src="/motion.js"></script>
+<script src="/world.js" defer></script>
+<script src="/world-ai.js" defer></script>
+<script>
+(function(){
+  function getDict(){ return window.MSET_TRANSLATIONS || {}; }
+  function apply(){
+    var dict = getDict();
+    var lang = document.body.getAttribute('data-lang') || 'en';
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      if (!el.hasAttribute('data-i18n-aria-en')) el.setAttribute('data-i18n-aria-en', el.getAttribute('aria-label') || '');
+      var en = el.getAttribute('data-i18n-aria-en'), e = dict[el.getAttribute('data-i18n-aria')];
+      el.setAttribute('aria-label', (lang !== 'en' && e && e[lang]) ? e[lang] : en);
+    });
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var key = el.getAttribute('data-i18n');
+      if (!el.hasAttribute('data-i18n-en')){
+        var orig = Array.prototype.filter.call(el.childNodes, function(n){
+          return n.nodeType === 3;
+        }).map(function(n){ return n.nodeValue; }).join('').trim();
+        if (!orig) orig = el.textContent.trim();
+        el.setAttribute('data-i18n-en', orig);
+      }
+      if (lang === 'en'){
+        var target = el.getAttribute('data-i18n-en');
+        var replaced = false;
+        for (var i=0; i<el.childNodes.length; i++){
+          var n = el.childNodes[i];
+          if (n.nodeType === 3 && n.nodeValue.trim()){
+            n.nodeValue = (replaced ? '' : target);
+            replaced = true;
+          }
+        }
+        if (!replaced){ el.textContent = target; }
+        return;
+      }
+      var entry = dict[key];
+      if (!entry || !entry[lang]) return;
+      var replaced = false;
+      for (var i=0; i<el.childNodes.length; i++){
+        var n = el.childNodes[i];
+        if (n.nodeType === 3 && n.nodeValue.trim()){
+          n.nodeValue = (replaced ? '' : entry[lang]);
+          replaced = true;
+        }
+      }
+      if (!replaced){ el.textContent = entry[lang]; }
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el){
+      var key = el.getAttribute('data-i18n-placeholder');
+      if (!el.hasAttribute('data-i18n-placeholder-en')){
+        el.setAttribute('data-i18n-placeholder-en', el.getAttribute('placeholder') || '');
+      }
+      if (lang === 'en'){
+        el.setAttribute('placeholder', el.getAttribute('data-i18n-placeholder-en'));
+        return;
+      }
+      var entry = dict[key];
+      if (!entry || !entry[lang]) return;
+      el.setAttribute('placeholder', entry[lang]);
+    });
+  }
+  var mo = new MutationObserver(function(muts){
+    muts.forEach(function(m){ if (m.attributeName === 'data-lang') apply(); });
+  });
+  mo.observe(document.body, { attributes: true });
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', apply);
+  } else { apply(); }
+})();
+</script>
+
+<script>
+(function(){
+  var SUPPORTED = ['en','sv','da'];
+  var STORAGE_KEY = 'mset_lang';
+  var OPEN_DELAY = 140;
+  var CLOSE_DELAY = 320;
+  var supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function getInitialLang(){
+    if (document.documentElement.hasAttribute('data-lang-sv')) return document.documentElement.lang;
+    try {
+      var hash = window.location.hash.replace('#','');
+      if (SUPPORTED.indexOf(hash) !== -1) return hash;
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q && SUPPORTED.indexOf(q) !== -1) return q;
+    } catch(e){}
+    try {
+      var stored = localStorage.getItem(STORAGE_KEY);
+      if (stored && SUPPORTED.indexOf(stored) !== -1) return stored;
+    } catch(e){}
+    try {
+      var nav = (navigator.language || 'en').slice(0,2).toLowerCase();
+      if (SUPPORTED.indexOf(nav) !== -1) return nav;
+    } catch(e){}
+    return 'en';
+  }
+
+  function setLang(lang){
+    if (SUPPORTED.indexOf(lang) === -1) lang = 'en';
+    document.body.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch(e){}
+    document.querySelectorAll('.lang-pop button[data-lang]').forEach(function(b){
+      b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');
+    });
+    document.querySelectorAll('.current-code').forEach(function(el){
+      el.textContent = lang.toUpperCase();
+    });
+    if (typeof window.__msetApplyI18n === 'function') window.__msetApplyI18n();
+  }
+
+  var deepItems = document.querySelectorAll('.nav-links .has-deep');
+  var openTimers = new WeakMap();
+  var closeTimers = new WeakMap();
+
+  function openDeep(item){
+    clearTimeout(closeTimers.get(item));
+    deepItems.forEach(function(other){
+      if (other !== item && other.classList.contains('open')) closeDeep(other);
+    });
+    closeLangPop();
+    item.classList.add('open');
+    var btn = item.querySelector('.deep-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  function closeDeep(item){
+    clearTimeout(openTimers.get(item));
+    item.classList.remove('open');
+    var btn = item.querySelector('.deep-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  function closeAllDeeps(){ deepItems.forEach(closeDeep); }
+
+  deepItems.forEach(function(item){
+    var toggle = item.querySelector('.deep-toggle');
+    if (supportsHover){
+      item.addEventListener('mouseenter', function(){
+        clearTimeout(closeTimers.get(item));
+        openTimers.set(item, setTimeout(function(){ openDeep(item); }, OPEN_DELAY));
+      });
+      item.addEventListener('mouseleave', function(){
+        clearTimeout(openTimers.get(item));
+        closeTimers.set(item, setTimeout(function(){ closeDeep(item); }, CLOSE_DELAY));
+      });
+    }
+    if (toggle){
+      toggle.addEventListener('click', function(e){
+        e.preventDefault();
+        e.stopPropagation();
+        if (item.classList.contains('open')) closeDeep(item);
+        else openDeep(item);
+      });
+    }
+  });
+
+  var langSwitchDesktop = document.querySelector('#langSwitch');
+  var langPill = langSwitchDesktop ? langSwitchDesktop.querySelector('.lang-pill') : null;
+  var langOpenTimer, langCloseTimer;
+
+  function openLangPop(){
+    clearTimeout(langCloseTimer);
+    if (!langSwitchDesktop) return;
+    closeAllDeeps();
+    langSwitchDesktop.classList.add('open');
+    if (langPill) langPill.setAttribute('aria-expanded', 'true');
+  }
+  function closeLangPop(){
+    clearTimeout(langOpenTimer);
+    document.querySelectorAll('#langSwitch').forEach(function(ls){
+      ls.classList.remove('open');
+    });
+    if (langPill) langPill.setAttribute('aria-expanded', 'false');
+  }
+
+  if (supportsHover && langSwitchDesktop){
+    langSwitchDesktop.addEventListener('mouseenter', function(){
+      clearTimeout(langCloseTimer);
+      langOpenTimer = setTimeout(openLangPop, OPEN_DELAY);
+    });
+    langSwitchDesktop.addEventListener('mouseleave', function(){
+      clearTimeout(langOpenTimer);
+      langCloseTimer = setTimeout(closeLangPop, CLOSE_DELAY);
+    });
+  }
+  if (langPill){
+    langPill.addEventListener('click', function(e){
+      e.stopPropagation();
+      if (langSwitchDesktop.classList.contains('open')) closeLangPop();
+      else openLangPop();
+    });
+  }
+
+  document.querySelectorAll('.lang-pop button[data-lang]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      try { localStorage.setItem(STORAGE_KEY, btn.dataset.lang); } catch(e){}
+      var to = document.documentElement.getAttribute('data-lang-' + btn.dataset.lang);
+      if (to && btn.dataset.lang !== document.documentElement.lang){ window.location.href = to + window.location.hash; return; }
+      setLang(btn.dataset.lang);
+      closeLangPop();
+    });
+  });
+
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('.has-deep') && !e.target.closest('.lang-switch')){
+      closeAllDeeps();
+      closeLangPop();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ closeAllDeeps(); closeLangPop(); }
+  });
+
+  function init(){ setLang(getInitialLang()); }
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+<script defer src="/events.js"></script>
+<script async data-goatcounter="https://mset.goatcounter.com/count" src="/count.js"></script>
+<script defer src="/shell.js"></script>
+</body>
+</html>

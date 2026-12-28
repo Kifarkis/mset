@@ -1,0 +1,3742 @@
+<!DOCTYPE html>
+
+<html lang="sv" data-lang-en="/strategy" data-lang-sv="/sv/strategy" data-lang-da="/da/strategy">
+<head>
+<meta charset="utf-8"/>
+<meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com; connect-src 'self' https://mset.goatcounter.com; form-action 'self'; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>(function(h){try{var q=new URLSearchParams(location.search),r=/^(en|sv|da)$/,t=location.hash,a=q.get('lang')||'',b=t.slice(1),m=h.lang,l=r.test(a)?a:r.test(b)?b:'';if(r.test(b))t='';if(l)localStorage.setItem('mset_lang',l);else if(m==='en')l=localStorage.getItem('mset_lang')||(navigator.language||'').slice(0,2);if(r.test(l)&&l!==m){q.delete('lang');var s=q.toString();location.replace(h.getAttribute('data-lang-'+l)+(s?'?'+s:'')+t);}}catch(e){}})(document.documentElement);</script>
+<link href="/favicon.svg?v=2" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png?v=2" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon-192.png?v=2" rel="apple-touch-icon" sizes="192x192"/>
+<link href="/favicon.ico?v=2" rel="alternate icon"/>
+<title data-i18n="title.strategy">IT-strategi och interim IT-chef för life science · MSET</title>
+<meta content="Oberoende IT-bedömning, strategi och roadmap samt interim IT-chef för växande bolag, med lång erfarenhet av reglerade branscher." name="description"/>
+<link href="https://mset.se/sv/strategy" rel="canonical"/>
+<link href="https://mset.se/strategy" hreflang="en" rel="alternate"/>
+<link href="https://mset.se/sv/strategy" hreflang="sv" rel="alternate"/>
+<link href="https://mset.se/da/strategy" hreflang="da" rel="alternate"/>
+<link href="https://mset.se/strategy" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mset.se/sv/strategy" property="og:url"/>
+<meta content="IT-strategi och interim IT-chef för life science · MSET" property="og:title"/>
+<meta content="Oberoende IT-bedömning, strategi och roadmap samt interim IT-chef för växande bolag, med lång erfarenhet av reglerade branscher." property="og:description"/>
+<meta content="https://mset.se/og-image-ai.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AI Consulting by MSET — Your data. Your AI." property="og:image:alt"/>
+<meta content="sv_SE" property="og:locale"/>
+<meta content="MSET" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="IT-strategi och interim IT-chef för life science · MSET" name="twitter:title"/>
+<meta content="Oberoende IT-bedömning, strategi och roadmap samt interim IT-chef för växande bolag, med lång erfarenhet av reglerade branscher." name="twitter:description"/>
+<meta content="https://mset.se/og-image-ai.png" name="twitter:image"/>
+<meta content="AI Consulting by MSET" name="twitter:image:alt"/>
+<link as="font" crossorigin="" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#0A1628; --ink-2:#0F2338; --ink-3:#16304A; --ink-4:#1E3A55; --ink-5:#2A4A6A;
+  --sage-50:#F5F3ED; --sage-100:#ECE8DB; --sage-200:#D9D3BF;
+  --forest:#1B4A22; --forest-2:#0F3414; --forest-light:#2E6E38;
+  --emerald:#5BA364; --emerald-bright:#7EC389; --emerald-glow:#9BD7A4; --emerald-deep:#3B7D44;
+  --muted:#556a82; --muted-2:#6a7f96;
+  --danger:#C04040; --warn:#D97B2B;
+  --border:rgba(10,22,40,.09); --border-2:rgba(10,22,40,.14);
+  --shadow-sm:0 1px 2px rgba(10,22,40,.04), 0 2px 8px rgba(10,22,40,.04);
+  --shadow-md:0 4px 16px rgba(10,22,40,.06), 0 12px 32px rgba(10,22,40,.05);
+  --shadow-lg:0 10px 40px rgba(10,22,40,.10), 0 30px 60px rgba(10,22,40,.08);
+  --font-display:"Fraunces", Georgia, serif;
+  --font-body:"Plus Jakarta Sans", -apple-system, system-ui, sans-serif;
+  --font-mono:"JetBrains Mono", ui-monospace, monospace;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  background:var(--sage-50);
+  color:var(--ink);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none}
+
+.display{font-family:var(--font-display);font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.display em{font-style:italic;color:var(--forest)}
+.mono{font-family:var(--font-mono)}
+.eyebrow{
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--forest);font-weight:500;
+}
+
+.nav-logo{display:flex;align-items:center;gap:.75rem}
+.nav-logo .mark{width:44px;height:38px}
+.nav-logo .wordmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:1.45rem;line-height:.9;letter-spacing:-.01em;color:var(--sage-50);
+}
+.nav-logo .dot{
+  display:inline-block;width:.22em;height:.22em;
+  background:var(--emerald-bright);border-radius:50%;
+  vertical-align:.14em;margin-left:.08em;
+}
+
+.site-nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:#0A1628;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:background .2s;
+}
+.site-nav.scrolled{background:#0A1628}
+.nav-inner{
+  max-width:1280px;margin:0 auto;padding:.85rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;
+}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  font-size:.8rem;font-weight:500;
+  color:rgba(255,255,255,.68);letter-spacing:.005em;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--emerald-bright)}
+.nav-cta{
+  padding:.55rem 1.15rem;background:var(--emerald);
+  color:var(--ink)!important;border-radius:999px;
+  font-weight:600!important;transition:all .2s;
+  font-size:.85rem;
+}
+.nav-cta:hover{background:var(--emerald-bright);transform:translateY(-1px)}
+
+.nav-hamburger{
+  display:none;width:40px;height:40px;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  background:transparent;
+}
+.nav-hamburger span{
+  width:22px;height:2px;background:#fff;border-radius:2px;
+  transition:all .3s ease;
+}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.mobile-menu{
+  display:none;position:fixed;top:62px;left:0;right:0;
+  background:rgba(10,22,40,.98);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  z-index:99;padding:1.25rem 1.5rem;
+  flex-direction:column;
+  max-height:calc(100vh - 62px);
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior:contain;
+  opacity:0;transform:translateY(-8px);
+  transition:opacity .25s ease, transform .25s ease;
+}
+.mobile-menu.open{display:flex;opacity:1;transform:translateY(0)}
+.mobile-menu a{
+  color:rgba(255,255,255,.8);font-size:1rem;font-weight:500;
+  padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.06);
+}
+.mobile-menu a:last-child{border-bottom:none;margin-top:.5rem}
+.mobile-menu .nav-cta{text-align:center;margin-top:.75rem}
+.hero{
+  background:linear-gradient(180deg, var(--sage-50) 0%, var(--sage-100) 100%);
+  padding:8rem 2rem 6rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(91,163,100,.06), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(27,74,34,.05), transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1240px;margin:0 auto;position:relative;
+  display:grid;grid-template-columns:1.3fr 1fr;gap:4rem;align-items:center;
+}
+.hero-eyebrow{display:flex;align-items:center;gap:.6rem;margin-bottom:1.2rem}
+.hero-eyebrow::before{
+  content:"";width:28px;height:1px;background:var(--emerald);
+}
+.hero h1{
+  font-size:clamp(2.4rem, 5vw, 4.2rem);
+  margin:0 0 1.4rem;font-weight:500;
+}
+.hero-lede{
+  font-size:1.15rem;color:var(--ink-4);line-height:1.55;
+  max-width:560px;margin:0 0 2rem;
+}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--ink);color:var(--sage-50);
+  padding:.95rem 1.6rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  transition:transform .2s, box-shadow .2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(10,22,40,.18)}
+.btn-secondary{
+  display:inline-flex;align-items:center;gap:.5rem;
+  color:var(--ink);padding:.95rem 1.6rem;border-radius:10px;
+  font-weight:600;font-size:.95rem;
+  border:1.5px solid var(--border-2);background:rgba(255,255,255,.3);
+  transition:border-color .2s, background .2s;
+}
+.btn-secondary:hover{border-color:var(--ink);background:rgba(255,255,255,.6)}
+
+.hero-visual{
+  position:relative;aspect-ratio:1;max-width:440px;justify-self:end;width:100%;
+}
+.mail-scene{
+  width:100%;height:100%;position:relative;
+  display:flex;flex-direction:column;justify-content:center;gap:1.1rem;
+}
+.mail-window{
+  background:#fff;
+  border:1px solid var(--border-2);
+  border-radius:14px;
+  box-shadow:0 20px 50px rgba(10,22,40,.15), 0 4px 14px rgba(10,22,40,.06);
+  position:relative;
+}
+.mail-bar{
+  background:var(--sage-100);
+  padding:.7rem 1rem;
+  display:flex;align-items:center;gap:.9rem;
+  border-bottom:1px solid var(--border);
+  border-radius:14px 14px 0 0;
+}
+.mail-dots{display:flex;gap:.35rem}
+.md-dot{width:10px;height:10px;border-radius:50%;display:block}
+.mail-title{
+  font-family:var(--font-mono);font-size:.7rem;color:var(--muted);
+  letter-spacing:.04em;
+}
+.mail-body{padding:.15rem 0;border-radius:0 0 14px 14px;overflow:hidden}
+.mail-row{
+  display:grid;grid-template-columns:38px 1fr auto;
+  gap:.85rem;align-items:center;
+  padding:.75rem 1rem;
+  border-bottom:1px solid var(--border);
+  position:relative;
+  border-left:3px solid transparent;
+  padding-left:calc(1rem - 3px);
+}
+.mail-row:last-child{border-bottom:none}
+.mr-avatar{
+  width:38px;height:38px;border-radius:9px;
+  background:var(--sage-100);color:var(--muted);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:.72rem;font-weight:600;
+}
+.mr-from{font-size:.72rem;color:var(--muted);font-weight:500;margin-bottom:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-subject{font-size:.84rem;color:var(--ink);font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-time{font-family:var(--font-mono);font-size:.68rem;color:var(--muted-2)}
+
+section{padding:6rem 2rem;position:relative}
+.section-inner{max-width:1240px;margin:0 auto}
+.section-head{max-width:780px;margin-bottom:3.5rem}
+.section-head h2{
+  font-family:var(--font-display);font-weight:500;font-size:clamp(1.8rem, 3.2vw, 2.8rem);
+  margin:.8rem 0 1rem;letter-spacing:-.02em;line-height:1.15;
+}
+.section-head h2 em{font-style:italic;color:var(--forest)}
+.section-head p{color:var(--muted);font-size:1.05rem;margin:0;max-width:640px}
+
+.problem{background:var(--sage-50)}
+.stat-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-bottom:3rem;
+}
+.stat-tile{
+  background:#fff;border:1px solid var(--border);border-radius:16px;
+  padding:2rem 1.8rem;position:relative;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:transform .3s, box-shadow .3s;
+}
+.stat-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.stat-tile::before{
+  content:"";position:absolute;top:0;left:0;width:40%;height:3px;
+  background:linear-gradient(90deg, var(--emerald), var(--emerald-bright));
+  border-radius:0 2px 0 0;
+}
+.stat-num{
+  font-family:var(--font-display);font-weight:500;letter-spacing:-.03em;
+  font-size:3.2rem;line-height:1;color:var(--ink);margin-bottom:.6rem;
+}
+.stat-num em{font-style:italic;color:var(--forest)}
+.stat-num .unit{font-size:1.6rem;color:var(--muted);margin-left:.15em}
+.stat-label{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--forest);font-weight:500;margin-bottom:.5rem;
+}
+.stat-body{color:var(--muted);font-size:.92rem;line-height:1.55;margin:0}
+
+.problem-copy{
+  background:var(--ink);color:var(--sage-50);border-radius:20px;
+  padding:3rem 3rem;display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.problem-copy::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 90% 50%, rgba(91,163,100,.12), transparent 55%);
+  pointer-events:none;
+}
+.problem-copy .qmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:6rem;line-height:.7;color:var(--emerald-bright);opacity:.5;
+  position:relative;
+}
+.problem-copy p{
+  margin:0;font-family:var(--font-display);font-style:italic;font-weight:400;
+  font-size:1.4rem;line-height:1.4;letter-spacing:-.01em;position:relative;
+}
+.problem-copy p em{color:var(--emerald-bright);font-style:italic;font-weight:500}
+
+.why-fail{background:var(--sage-100)}
+.fail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.fail-card{
+  background:#fff;border:1px solid var(--border);border-radius:14px;
+  padding:1.8rem;padding-top:3.4rem;position:relative;
+  transition:transform .3s, box-shadow .3s;
+}
+.fail-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.fail-card .fail-icon{width:44px;height:44px;margin-bottom:1.1rem}
+.fail-card h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.2rem;
+  margin:0 0 .6rem;letter-spacing:-.01em;
+}
+.fail-card p{color:var(--muted);font-size:.92rem;line-height:1.55;margin:0}
+.fail-card .card-badge{
+  position:absolute;top:1.2rem;right:1.2rem;
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.3rem .65rem;border-radius:20px;
+  font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:600;
+}
+.fail-card .card-badge.included{
+  background:rgba(91,163,100,.12);color:var(--forest-light);
+}
+.fail-card .card-badge.addon{
+  background:rgba(27,74,34,.06);color:var(--forest-light);
+  border:1px dashed rgba(91,163,100,.5);
+}
+.fail-card .card-badge svg{width:10px;height:10px;stroke:currentColor;fill:none;stroke-width:2.5}
+
+.programme{background:var(--sage-50)}
+.comp-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.comp{
+  background:#fff;border:1px solid var(--border);border-radius:16px;
+  padding:2rem;display:grid;grid-template-columns:56px 1fr;gap:1.4rem;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+}
+.comp:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--border-2)}
+.comp.full{grid-column:1 / -1}
+.comp .comp-icon{width:56px;height:56px}
+.comp h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.35rem;
+  margin:0 0 .5rem;letter-spacing:-.01em;
+}
+.comp-body{color:var(--muted);font-size:.95rem;line-height:1.55;margin:0 0 1rem}
+.comp-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .9rem}
+.comp.full .comp-list{grid-template-columns:1fr 1fr 1fr}
+.comp-list li{
+  font-size:.86rem;color:var(--ink-4);padding-left:1.3rem;position:relative;line-height:1.45;
+}
+.comp-list li::before{
+  content:"";position:absolute;left:0;top:.45rem;
+  width:10px;height:6px;border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);transform:rotate(-45deg);
+}
+
+.rollout{background:var(--ink);color:var(--sage-50);position:relative}
+.rollout::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(var(--ink-2) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ink-2) 1px, transparent 1px);
+  background-size:40px 40px;opacity:.3;pointer-events:none;
+}
+.rollout .section-head h2{color:var(--sage-50)}
+.rollout .section-head h2 em{color:var(--emerald-bright)}
+.rollout .section-head p{color:rgba(245,243,237,.6)}
+.rollout .eyebrow{color:var(--emerald-bright)}
+.final-cta .eyebrow{color:var(--emerald-bright)}
+.phase-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  position:relative;
+}
+.phase{
+  background:var(--ink-2);border:1px solid var(--ink-4);border-radius:14px;
+  padding:1.8rem 1.6rem;position:relative;
+  display:flex;flex-direction:column;
+}
+.phase p{
+  font-size:.88rem;color:rgba(245,243,237,.65);line-height:1.55;margin:0 0 1rem;
+  flex-grow:1;
+}
+.phase-num{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.18em;
+  color:var(--emerald-bright);font-weight:500;margin-bottom:.8rem;
+}
+.phase-num-row{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:.6rem;margin-bottom:.8rem;flex-wrap:wrap;
+}
+.phase-num-row .phase-num{margin-bottom:0}
+.phase-custom-pill{
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:500;color:var(--emerald-glow);
+  padding:.28rem .55rem;border-radius:4px;
+  background:rgba(91,163,100,.1);border:1px solid rgba(91,163,100,.3);
+  white-space:nowrap;
+}
+.phase h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.2rem;
+  margin:0 0 .6rem;color:var(--sage-50);
+}
+.phase-dur{
+  font-family:var(--font-mono);font-size:.72rem;color:var(--emerald-glow);
+  padding-top:.9rem;border-top:1px solid var(--ink-4);display:flex;justify-content:space-between;
+}
+.phase-dur .dur-label{color:rgba(245,243,237,.4)}
+
+.phase-bars{
+  margin-top:3rem;background:var(--ink-2);border:1px solid var(--ink-4);
+  border-radius:14px;padding:2rem;
+}
+.phase-bars-title{
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;
+  color:var(--emerald-bright);font-weight:500;margin:0 0 1.5rem;
+}
+.bar-row{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:center;
+  margin-bottom:.8rem;
+}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{
+  font-family:var(--font-mono);font-size:.75rem;color:rgba(245,243,237,.7);
+}
+.bar-outer{
+  height:28px;background:var(--ink);border-radius:6px;position:relative;
+}
+.bar-inner{
+  height:100%;display:flex;align-items:center;padding:0 .9rem;
+  font-size:.78rem;color:#fff;font-weight:500;
+  width:0;transition:width 1s cubic-bezier(.2,.6,.3,1);
+  border-radius:6px;white-space:nowrap;overflow:visible;
+}
+.bar-inner.b1,.bar-inner.b2{
+  color:rgba(245,243,237,.92);
+}
+.bar-inner.b1{background:linear-gradient(90deg, #1D4B7A 0%, #2A5A8A 100%)}
+.bar-inner.b2{background:linear-gradient(90deg, #1B4A22 0%, #2E6E38 100%)}
+.bar-inner.b3{background:linear-gradient(90deg, #3B7D44 0%, #5BA364 100%)}
+.bar-inner.b4{background:linear-gradient(90deg, #5BA364 0%, #7EC389 100%);color:var(--ink)}
+
+.reporting{background:var(--sage-50)}
+.report-card{
+  background:#fff;border:1px solid var(--border);border-radius:18px;
+  box-shadow:var(--shadow-md);overflow:hidden;
+  display:grid;grid-template-columns:1fr 1.3fr;
+}
+.report-meta{padding:2.5rem;background:var(--sage-100);display:flex;flex-direction:column;gap:1.4rem}
+.report-meta h3{
+  font-family:var(--font-display);font-weight:500;font-size:1.4rem;
+  margin:0;letter-spacing:-.01em;
+}
+.report-meta p{color:var(--muted);font-size:.92rem;margin:0;line-height:1.55}
+.report-meta ul{list-style:none;padding:0;margin:0}
+.report-meta li{
+  font-size:.86rem;color:var(--ink-4);padding-left:1.3rem;position:relative;
+  line-height:1.5;margin-bottom:.5rem;
+}
+.report-meta li::before{
+  content:"";position:absolute;left:0;top:.42rem;
+  width:10px;height:6px;border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);transform:rotate(-45deg);
+}
+.report-demo{padding:2rem;background:#fff}
+.report-head{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-bottom:1rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem;
+}
+.report-head h4{
+  font-family:var(--font-display);font-weight:500;font-size:1.15rem;margin:0;
+}
+.report-head .filter-pill{
+  font-family:var(--font-mono);font-size:.7rem;
+  padding:.3rem .7rem;background:var(--sage-100);border-radius:20px;color:var(--muted);
+}
+
+.dept-row{
+  display:grid;grid-template-columns:130px 1fr 60px 50px;
+  gap:1rem;align-items:center;padding:.7rem 0;
+  border-bottom:1px dashed var(--border);font-size:.82rem;
+}
+.dept-row:last-of-type{border-bottom:none}
+.dept-name{font-weight:500}
+.dept-bar{height:8px;background:var(--sage-100);border-radius:4px;overflow:hidden;position:relative}
+.dept-bar-fill{
+  height:100%;border-radius:4px;
+  width:0;transition:width 1.2s cubic-bezier(.2,.6,.3,1);
+}
+.dept-bar-fill.low{background:var(--emerald)}
+.dept-bar-fill.mid{background:var(--warn)}
+.dept-bar-fill.high{background:var(--danger)}
+.dept-pct{font-family:var(--font-mono);color:var(--muted);font-size:.78rem;text-align:right}
+.dept-trend{font-family:var(--font-mono);font-size:.75rem;text-align:right}
+.dept-trend.up{color:var(--emerald-deep)}
+.dept-trend.down{color:var(--danger)}
+
+.report-footer{
+  margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--border);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+}
+.kpi{text-align:center}
+.kpi-num{
+  font-family:var(--font-display);font-weight:500;font-size:1.6rem;
+  color:var(--ink);letter-spacing:-.02em;line-height:1;margin-bottom:.3rem;
+}
+.kpi-num em{font-style:italic;color:var(--forest)}
+.kpi-label{
+  font-family:var(--font-mono);font-size:.62rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+}
+
+.faq{background:var(--sage-100)}
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--border);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item[open]{border-color:var(--border-2);box-shadow:var(--shadow-sm)}
+.faq-item summary{
+  padding:1.2rem 1.5rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;font-size:.98rem;color:var(--ink);
+  list-style:none;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"";width:10px;height:10px;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);flex-shrink:0;margin-top:-4px;
+  transition:transform .2s;
+}
+.faq-item[open] summary::after{transform:rotate(-135deg);margin-top:2px}
+.faq-body{
+  padding:0 1.5rem 1.3rem;color:var(--muted);font-size:.93rem;line-height:1.6;
+}
+.faq-body p{margin:0 0 .7rem}
+.faq-body p:last-child{margin-bottom:0}
+
+.final-cta{
+  background:var(--ink);color:var(--sage-50);padding:5rem 2rem;
+  position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(91,163,100,.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(27,74,34,.12), transparent 45%);
+  pointer-events:none;
+}
+.final-cta-inner{
+  max-width:900px;margin:0 auto;text-align:center;position:relative;
+}
+.final-cta h2{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(2rem, 4vw, 3.2rem);margin:0 0 1.2rem;letter-spacing:-.02em;
+}
+.final-cta h2 em{font-style:italic;color:var(--emerald-bright)}
+.final-cta p{
+  font-size:1.1rem;color:rgba(245,243,237,.75);margin:0 0 2rem;
+  max-width:600px;margin-left:auto;margin-right:auto;
+}
+.final-cta .btn-primary{
+  background:var(--emerald);color:var(--ink);border:1px solid var(--emerald-bright);
+}
+.final-cta .btn-primary:hover{background:var(--emerald-bright)}
+.final-cta .btn-secondary{
+  color:var(--sage-50);border-color:rgba(245,243,237,.3);background:transparent;
+}
+.final-cta .btn-secondary:hover{border-color:var(--sage-50);background:rgba(245,243,237,.08)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.floating-footer{
+  position:fixed;bottom:0;left:0;right:0;z-index:90;
+  background:#0A1628;
+  border-top:1px solid rgba(255,255,255,.08);
+  transform:translateY(100%);
+  transition:transform .35s ease,visibility 0s linear .35s;
+  pointer-events:none;visibility:hidden;
+}
+.floating-footer.visible{transform:translateY(0);pointer-events:auto;visibility:visible;transition:transform .35s ease}
+.floating-footer.hidden{transform:translateY(100%);pointer-events:none}
+.ff-inner{
+  max-width:1280px;margin:0 auto;padding:.55rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+}
+.ff-brand{
+  display:inline-flex;align-items:center;gap:.5rem;
+  color:rgba(255,255,255,.85);transition:color .2s;
+}
+.ff-brand:hover{color:var(--emerald-bright)}
+.ff-brand svg.mark{width:26px;height:22px}
+.ff-brand .wordmark{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:1.05rem;line-height:1;letter-spacing:-.005em;color:inherit;
+}
+.ff-brand .wordmark .dot{
+  display:inline-block;width:.22em;height:.22em;
+  background:var(--emerald-bright);border-radius:50%;
+  vertical-align:.14em;margin-left:.08em;
+}
+.ff-action{
+  display:inline-flex;align-items:center;gap:.4rem;
+  color:rgba(255,255,255,.7);font-size:.78rem;font-weight:500;
+  padding:.4rem .8rem;border-radius:999px;
+  transition:color .2s, background .2s;
+}
+.ff-action:hover{color:var(--emerald-bright);background:rgba(255,255,255,.04)}
+.ff-action svg{width:12px;height:12px}
+
+.privacy-notice{
+  position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:95;
+  max-width:480px;margin-left:auto;
+  background:#0A1628;color:rgba(255,255,255,.85);
+  border:1px solid rgba(255,255,255,.1);border-radius:12px;
+  padding:1rem 1.15rem;box-shadow:0 10px 40px rgba(0,0,0,.4);
+  font-size:.82rem;line-height:1.55;
+  opacity:0;transform:translateY(20px);pointer-events:none;
+  transition:opacity .35s ease, transform .35s ease;
+}
+.privacy-notice.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.privacy-notice p{margin:0 0 .75rem;color:rgba(255,255,255,.82)}
+.privacy-notice a{color:var(--emerald-bright);text-decoration:underline;text-underline-offset:2px}
+.privacy-notice-actions{display:flex;gap:.5rem;align-items:center;justify-content:flex-end}
+.privacy-notice-dismiss{
+  padding:.4rem .9rem;background:var(--emerald);color:var(--ink);
+  border-radius:999px;font-size:.78rem;font-weight:600;
+  cursor:pointer;transition:background .2s;border:none;
+}
+.privacy-notice-dismiss:hover{background:var(--emerald-bright)}
+@media (max-width:560px){
+  .privacy-notice{left:.75rem;right:.75rem;bottom:.75rem;padding:.85rem 1rem;font-size:.78rem}
+}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s, transform .7s}
+.reveal.in{opacity:1;transform:translateY(0)}
+.stagger > *{opacity:0;transform:translateY(20px);transition:opacity .6s, transform .6s}
+.stagger.in > *{opacity:1;transform:translateY(0)}
+.stagger.in > *:nth-child(1){transition-delay:0s}
+.stagger.in > *:nth-child(2){transition-delay:.08s}
+.stagger.in > *:nth-child(3){transition-delay:.16s}
+.stagger.in > *:nth-child(4){transition-delay:.24s}
+.stagger.in > *:nth-child(5){transition-delay:.32s}
+
+@media (max-width:980px){
+  .hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .hero-visual{max-width:340px;justify-self:start}
+  .stat-grid,.fail-grid,.phase-grid{grid-template-columns:1fr}
+  .comp-grid{grid-template-columns:1fr}
+  .comp.full .comp-list{grid-template-columns:1fr 1fr}
+  .report-card{grid-template-columns:1fr}
+  .report-meta{padding:2rem}
+  .problem-copy{grid-template-columns:1fr;padding:2.2rem;gap:1rem}
+  .problem-copy .qmark{font-size:4rem}
+  .problem-copy p{font-size:1.15rem}
+
+
+
+  section{padding:4.5rem 1.5rem}
+  .hero{padding:7rem 1.5rem 4.5rem}
+  .dept-row{grid-template-columns:110px 1fr 50px;gap:.8rem}
+  .dept-trend{display:none}
+  .report-footer{grid-template-columns:repeat(3,1fr);gap:.8rem}
+  .kpi-num{font-size:1.35rem}
+  .bar-row{grid-template-columns:90px 1fr;gap:.8rem}
+  .nav-hamburger{display:flex}
+  .nav-links{display:none}
+  .nav-inner{padding:.75rem 1.25rem}
+}
+@media (max-width:600px){
+  .hero h1{font-size:2.1rem}
+  .section-head h2{font-size:1.75rem}
+  .comp{grid-template-columns:1fr;gap:1rem}
+  .comp-list{grid-template-columns:1fr !important}
+  .hero{padding:6rem 1.25rem 4rem}
+
+
+
+}
+
+@media (min-width:1200px){
+  .hero{padding:10rem 2rem 8rem}
+  .hero-inner{max-width:1360px;gap:5.5rem;grid-template-columns:1.25fr 1fr}
+  .hero h1{font-size:clamp(3rem, 4.4vw, 5rem)}
+  .hero-lede{max-width:620px;font-size:1.2rem}
+  .hero-visual.has-dashboard{max-width:520px}
+  .hero-visual{max-width:560px}
+  .ai-bi{padding:1.7rem 1.5rem 1.5rem}
+  .ai-bi .dash-title{font-size:1rem}
+  .ai-bi .kpi-value{font-size:1.15rem}
+  .ai-bi .chart{height:90px}
+  .ai-bi .insight{font-size:.74rem;padding:.65rem .75rem;min-height:2.6rem}
+  .ai-bi .perimeter-tag{font-size:.64rem}
+  .ai-bi .perimeter-footnote{font-size:.6rem}
+  .ai-bi .bar-labels{font-size:.54rem}
+  .ai-bi .chart-title{font-size:.64rem}
+  .ai-bi .kpi-label{font-size:.56rem}
+  .ai-bi .ai-status{font-size:.58rem;padding:.26rem .55rem}
+  .ai-bi .ai-cursor{height:100px}
+}
+
+@media (max-width:980px){
+  .hero-visual.has-dashboard{max-width:360px;justify-self:start}
+}
+@media (max-width:600px){
+  .hero-visual.has-dashboard{max-width:100%}
+  .ai-bi{padding:1.2rem 1rem 1rem}
+}
+
+.scare-strip{
+  background:var(--ink);
+  color:var(--sage-50);
+  border-radius:16px;
+  padding:2rem 1.8rem;
+  margin-bottom:3.5rem;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 20px 50px rgba(10,22,40,.12);
+}
+.scare-strip::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:2px;
+  background:linear-gradient(90deg, var(--danger) 0%, var(--danger) 18%, transparent 100%);
+}
+.scare-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1.5rem;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.scare-label{
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--danger);
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+}
+.scare-label::before{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--danger);
+  animation:scare-pulse 2s infinite;
+}
+@keyframes scare-pulse{
+  0%,100%{opacity:1}
+  50%{opacity:.3}
+}
+.scare-meta{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:rgba(245,243,237,.5);
+}
+.scare-grid{
+  display:grid;
+  grid-template-columns:repeat(5, 1fr);
+  gap:.8rem;
+}
+.scare-card{
+  background:rgba(192,64,64,.08);
+  border:1px solid rgba(192,64,64,.22);
+  border-radius:10px;
+  padding:1rem .9rem;
+  display:flex;
+  flex-direction:column;
+  gap:.45rem;
+  transition:border-color .3s, background .3s, transform .3s;
+}
+.scare-card:hover{
+  border-color:rgba(192,64,64,.5);
+  background:rgba(192,64,64,.12);
+  transform:translateY(-2px);
+}
+.scare-num{
+  font-family:var(--font-display);
+  font-size:2rem;
+  font-weight:500;
+  line-height:1;
+  letter-spacing:-.02em;
+  color:#E88070;
+}
+.scare-cap{
+  font-size:.82rem;
+  line-height:1.35;
+  color:var(--sage-50);
+}
+.scare-src{
+  font-family:var(--font-mono);
+  font-size:.58rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:rgba(245,243,237,.45);
+  margin-top:auto;
+  padding-top:.4rem;
+  border-top:1px solid rgba(245,243,237,.08);
+}
+
+.threat-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.threat-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:3.4rem 1.8rem 2rem;
+  position:relative;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+}
+.threat-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--border-2);
+}
+.threat-num{
+  position:absolute;
+  top:1.3rem;
+  left:1.8rem;
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  color:var(--danger);
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+}
+.threat-num::after{
+  content:"";
+  width:24px;
+  height:1px;
+  background:var(--danger);
+}
+.threat-card h3{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.25rem;
+  margin:0 0 .8rem;
+  letter-spacing:-.01em;
+  line-height:1.25;
+}
+.threat-card p{
+  color:var(--muted);
+  font-size:.95rem;
+  line-height:1.55;
+  margin:0;
+}
+.threat-card p em{
+  color:var(--forest);
+  font-style:italic;
+  font-weight:500;
+}
+
+@media (max-width:1100px){
+  .scare-grid{grid-template-columns:repeat(3, 1fr)}
+}
+@media (max-width:860px){
+  .scare-grid{grid-template-columns:repeat(2, 1fr)}
+  .threat-grid{grid-template-columns:1fr}
+  .scare-card:nth-child(5){grid-column:1 / -1}
+}
+@media (max-width:600px){
+  .scare-strip{padding:1.5rem 1.2rem}
+  .scare-grid{grid-template-columns:1fr;gap:.6rem}
+  .scare-card:nth-child(5){grid-column:auto}
+  .threat-card{padding:3rem 1.4rem 1.5rem}
+}
+
+.use-cases{background:var(--sage-100)}
+
+.uses-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.use-card{
+  background:#fff;
+  border:1px solid transparent;
+  border-radius:14px;
+  padding:1.6rem 1.5rem 1.4rem;
+  display:flex;
+  flex-direction:column;
+  gap:.75rem;
+  transition:background .25s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+  position:relative;
+}
+.use-card:hover{
+  background:var(--sage-50);
+  transform:translateY(-3px);
+  box-shadow:0 10px 24px rgba(10,22,40,.06), 0 1px 3px rgba(10,22,40,.04);
+  border-color:rgba(27,74,34,.12);
+}
+.use-icon{
+  width:48px;
+  height:48px;
+  background:var(--sage-100);
+  color:var(--ink);
+  border-radius:12px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  margin-bottom:.3rem;
+  transition:transform .25s var(--ease-spring), background .25s;
+}
+.use-icon svg{
+  width:26px;
+  height:26px;
+}
+.use-card:hover .use-icon{
+  transform:scale(1.06) rotate(-3deg);
+}
+.use-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.15rem;
+  letter-spacing:-.01em;
+  line-height:1.3;
+  margin:0;
+}
+.use-body{
+  color:var(--muted);
+  font-size:.9rem;
+  line-height:1.55;
+  margin:0;
+}
+.use-body em{color:var(--forest);font-style:italic;font-weight:500}
+.use-list{
+  list-style:none;
+  padding:0;
+  margin:.4rem 0 0;
+  display:grid;
+  gap:.4rem;
+}
+.use-list li{
+  position:relative;
+  padding-left:1.1rem;
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+  font-weight:500;
+}
+.use-list li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.45rem;
+  width:8px;
+  height:4px;
+  border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);
+  transform:rotate(-45deg);
+}
+
+@media (max-width:980px){
+  .uses-grid{grid-template-columns:repeat(2, 1fr)}
+}
+@media (max-width:600px){
+  .uses-grid{grid-template-columns:1fr;gap:1rem}
+  .use-card{padding:1.4rem 1.2rem 1.2rem}
+}
+
+.architecture{background:var(--sage-50)}
+
+.arch-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.4rem;
+}
+.arch-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.8rem 1.6rem;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+  position:relative;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+}
+.arch-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:rgba(27,74,34,.14);
+}
+.arch-label{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--forest);
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+}
+.arch-label::before{
+  content:"";
+  width:20px;
+  height:1px;
+  background:var(--emerald);
+}
+.arch-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.2rem;
+  margin:0;
+  letter-spacing:-.01em;
+}
+
+.arch-rec{
+  position:absolute;
+  top:1.4rem;
+  right:1.4rem;
+  background:var(--forest);
+  color:#fff;
+  padding:.25rem .55rem;
+  border-radius:4px;
+  font-family:var(--font-mono);
+  font-size:.52rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+.arch-diagram{
+  background:var(--sage-50);
+  border-radius:10px;
+  padding:1rem .8rem;
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.arch-zone{
+  border:1.5px dashed var(--emerald);
+  border-radius:8px;
+  padding:.95rem .5rem .5rem;
+  position:relative;
+  background:rgba(155,215,164,.06);
+  flex:1;
+}
+.zone-label{
+  position:absolute;
+  top:-.42rem;
+  left:.5rem;
+  background:var(--sage-50);
+  padding:0 .35rem;
+  font-family:var(--font-mono);
+  font-size:.5rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--forest);
+  white-space:nowrap;
+}
+.arch-flow{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.15rem;
+  flex-wrap:nowrap;
+}
+.arch-flow .node{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:4px;
+  padding:.18rem .32rem;
+  font-family:var(--font-mono);
+  font-size:.54rem;
+  font-weight:600;
+  color:var(--ink);
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.arch-flow .node.hl{
+  background:var(--forest);
+  color:#fff;
+  border-color:var(--forest);
+}
+.arch-flow .arrow{
+  color:var(--muted);
+  font-family:var(--font-mono);
+  font-size:.7rem;
+  padding:0 1px;
+}
+
+.arch-diagram.split{
+  padding:1rem .5rem;
+  gap:.35rem;
+}
+.arch-diagram.split .arch-zone{flex:1 1 auto}
+.arch-bridge{
+  flex:0 0 auto;
+  color:var(--forest);
+  font-size:1rem;
+  font-weight:600;
+  padding:0 .1rem;
+}
+.arch-zone.external{
+  border-color:var(--muted);
+  background:rgba(100,116,139,.04);
+}
+.arch-zone.external .zone-label{color:var(--muted)}
+
+.arch-body{
+  color:var(--muted);
+  font-size:.88rem;
+  line-height:1.55;
+  margin:0;
+}
+.arch-tech{
+  list-style:none;
+  padding:.9rem 0 0;
+  margin:0;
+  display:grid;
+  gap:.35rem;
+  border-top:1px solid var(--border);
+}
+.arch-tech li{
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.arch-tech li .label{
+  font-family:var(--font-mono);
+  font-size:.56rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-right:.45rem;
+}
+.arch-tradeoff{
+  background:rgba(27,74,34,.05);
+  border-left:2.5px solid var(--forest);
+  border-radius:0 6px 6px 0;
+  padding:.6rem .75rem;
+  margin:0;
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.arch-tradeoff strong{
+  font-family:var(--font-mono);
+  font-size:.58rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--forest);
+  display:inline-block;
+  margin-right:.35rem;
+}
+
+@media (max-width:980px){
+  .arch-grid{grid-template-columns:1fr;gap:1.2rem}
+  .arch-card{padding:1.6rem 1.4rem}
+}
+
+.governance{background:var(--sage-100)}
+
+.gov-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:.5rem 2rem;
+  box-shadow: var(--shadow-sm);
+}
+.gov-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.gov-row{
+  display:grid;
+  grid-template-columns: 56px 1.1fr 1.7fr;
+  gap: 1.6rem;
+  align-items:center;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: background .2s var(--ease);
+}
+.gov-row:last-child{border-bottom:none}
+.gov-row:hover{background: rgba(91,163,100,.03)}
+.gov-num{
+  font-family:var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing:.04em;
+  color: var(--forest);
+  line-height: 1.1;
+}
+.gov-meta{
+  display:flex;
+  flex-direction:column;
+  gap:.4rem;
+  align-items:flex-start;
+}
+.gov-title{
+  font-family:var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing:-.005em;
+  line-height: 1.3;
+  margin: 0;
+}
+.gov-tag{
+  font-family:var(--font-mono);
+  font-size: .56rem;
+  font-weight: 700;
+  letter-spacing:.12em;
+  text-transform: uppercase;
+  color: var(--forest);
+  padding:.2rem .5rem;
+  background: rgba(91,163,100,.08);
+  border:1px solid rgba(91,163,100,.2);
+  border-radius: 3px;
+}
+.gov-desc{
+  font-size: .9rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width:860px){
+  .gov-card{padding: .3rem 1.5rem}
+  .gov-row{
+    grid-template-columns: 42px 1fr;
+    gap: .8rem 1rem;
+    padding: 1.2rem 0;
+  }
+  .gov-desc{
+    grid-column: 2;
+    margin-top: .1rem;
+  }
+}
+@media (max-width:600px){
+  .gov-card{padding: .3rem 1.2rem}
+  .gov-num{font-size: 1rem}
+  .gov-title{font-size: .98rem}
+}
+
+.engage{background:var(--sage-50)}
+
+.eng-list{
+  display:grid;
+  gap:1.2rem;
+}
+.eng-row{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:1.6rem 1.8rem;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+}
+.eng-row:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:rgba(27,74,34,.14);
+}
+.eng-header{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  margin-bottom:.9rem;
+  flex-wrap:wrap;
+}
+.eng-num{
+  font-family:var(--font-mono);
+  font-size:.62rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--forest);
+  padding:.22rem .55rem;
+  background:rgba(91,163,100,.08);
+  border:1px solid rgba(91,163,100,.2);
+  border-radius:4px;
+}
+.eng-title{
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.25rem;
+  letter-spacing:-.01em;
+  margin:0;
+  flex-grow:1;
+}
+.eng-duration{
+  font-family:var(--font-mono);
+  font-size:.68rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  color:var(--muted);
+  padding:.25rem .55rem;
+  background:var(--sage-100);
+  border-radius:4px;
+  white-space:nowrap;
+}
+
+.eng-bar-outer{
+  height:6px;
+  background:var(--sage-100);
+  border-radius:3px;
+  overflow:hidden;
+  margin-bottom:1rem;
+  position:relative;
+}
+.eng-bar-inner{
+  height:100%;
+  background:linear-gradient(90deg, var(--forest) 0%, var(--emerald) 100%);
+  border-radius:3px;
+  width:0;
+  transition:width 1.2s cubic-bezier(.25,1,.3,1);
+}
+.eng-bar-inner.variable{
+  background:repeating-linear-gradient(90deg,
+    var(--forest) 0 8px,
+    var(--emerald) 8px 16px);
+}
+.eng-bar-inner.ongoing{
+  background:linear-gradient(90deg,
+    var(--forest) 0%,
+    var(--emerald) 60%,
+    rgba(126,195,137,.3) 100%);
+}
+
+.eng-desc{
+  color:var(--muted);
+  font-size:.92rem;
+  line-height:1.55;
+  margin:0 0 .8rem;
+}
+.eng-deliverables{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  gap:.35rem;
+}
+.eng-deliverables li{
+  position:relative;
+  padding-left:1.1rem;
+  font-size:.82rem;
+  line-height:1.5;
+  color:var(--ink);
+}
+.eng-deliverables li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.5rem;
+  width:8px;
+  height:4px;
+  border-left:1.5px solid var(--emerald);
+  border-bottom:1.5px solid var(--emerald);
+  transform:rotate(-45deg);
+}
+
+@media (max-width:600px){
+  .eng-row{padding:1.3rem 1.3rem}
+  .eng-title{font-size:1.1rem}
+  .eng-header{flex-wrap:wrap;gap:.5rem .75rem}
+  .eng-num{flex:0 0 auto}
+  .eng-title{flex:1 1 100%;order:3}
+  .eng-duration{order:2;margin-left:auto}
+}
+
+
+.i18n > [lang]{display:none}
+body[data-lang="en"] .i18n > [lang="en"],
+body[data-lang="sv"] .i18n > [lang="sv"],
+body[data-lang="da"] .i18n > [lang="da"]{display:inline}
+.i18n-block > [lang]{display:none}
+body[data-lang="en"] .i18n-block > [lang="en"],
+body[data-lang="sv"] .i18n-block > [lang="sv"],
+body[data-lang="da"] .i18n-block > [lang="da"]{display:block}
+
+.nav-links{position:relative}
+.nav-links > li{position:relative}
+
+.nav-links .has-deep{
+  display:inline-flex;align-items:center;gap:.25rem;
+  padding:.35rem 0;margin:-.35rem 0;
+  cursor:default;
+}
+.nav-links .has-deep > a{padding:.1rem 0}
+.nav-links .has-deep[data-deep="ai"] > a{display:inline-block;min-width:24px;text-align:right;margin-left:-10px}
+.deep-toggle{
+  width:24px;height:24px;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.5);border-radius:3px;padding:0;
+  margin:-3px -3px -3px -4px;background:transparent;border:none;cursor:pointer;
+  transition:color .2s var(--ease,cubic-bezier(.16,1,.3,1)),transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-toggle:hover,.deep-toggle:focus-visible{color:var(--emerald-bright);outline:none}
+.deep-toggle:focus-visible{outline:2px solid var(--emerald-bright);outline-offset:1px}
+.deep-toggle svg{
+  width:10px;height:10px;
+  transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.has-deep.open .deep-toggle{color:var(--emerald-bright)}
+.has-deep.open .deep-toggle svg{transform:rotate(180deg)}
+
+.deep-card{
+  position:absolute;top:calc(100% + .85rem);left:50%;
+  transform:translateX(-50%) translateY(-8px);
+  width:340px;background:#fff;
+  border:1px solid rgba(10,22,40,.1);border-radius:12px;
+  box-shadow:0 10px 24px rgba(10,22,40,.12),0 2px 6px rgba(10,22,40,.06);
+  padding:.5rem;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .22s var(--ease,cubic-bezier(.16,1,.3,1)),transform .28s var(--ease,cubic-bezier(.16,1,.3,1)),visibility .22s;
+  z-index:101;
+}
+.deep-card::before{
+  content:"";position:absolute;top:0;left:24px;right:24px;height:2px;
+  background:linear-gradient(90deg,transparent 0%,var(--emerald) 20%,var(--emerald-bright) 50%,var(--emerald) 80%,transparent 100%);
+  border-radius:0 0 2px 2px;
+}
+.deep-card::after{
+  content:"";position:absolute;top:-7px;left:50%;
+  transform:translateX(-50%) rotate(45deg);
+  width:12px;height:12px;background:#fff;
+  border-left:1px solid rgba(10,22,40,.1);border-top:1px solid rgba(10,22,40,.1);
+}
+.has-deep.open .deep-card{
+  opacity:1;visibility:visible;pointer-events:auto;
+  transform:translateX(-50%) translateY(0);
+}
+
+.deep-row{
+  display:block;padding:.85rem 1rem;border-radius:8px;
+  transition:background .18s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-row + .deep-row{margin-top:.2rem}
+.deep-row:hover,.deep-row:focus-visible{background:var(--sage-50);outline:none}
+.deep-row-label{
+  font-family:var(--f-display,'Fraunces',Georgia,serif);font-style:italic;
+  font-size:1rem;font-weight:500;color:var(--ink);
+  display:flex;align-items:center;gap:.4rem;margin-bottom:.18rem;
+}
+.deep-row-label .arrow{
+  display:inline-block;font-size:.85em;color:var(--emerald);
+  transition:transform .2s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.deep-row:hover .deep-row-label .arrow{transform:translateX(3px)}
+.deep-row-desc{
+  font-family:var(--f-body,'Plus Jakarta Sans',sans-serif);
+  font-size:.76rem;line-height:1.45;color:var(--muted);font-style:normal;
+}
+.deep-row.primary .deep-row-label::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--emerald);display:inline-block;flex-shrink:0;
+}
+
+.lang-switch{position:relative;margin-left:.5rem;display:inline-flex;align-items:center}
+.lang-pill{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:999px;padding:.35rem .72rem .35rem .8rem;
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.85);cursor:pointer;
+  transition:all .2s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-pill:hover,.lang-pill:focus-visible{
+  background:rgba(255,255,255,.1);border-color:rgba(126,195,137,.3);
+  color:#fff;outline:none;
+}
+.lang-pill .chevron{
+  width:8px;height:8px;opacity:.7;
+  transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-switch.open .lang-pill .chevron{transform:rotate(180deg)}
+.lang-pill .dot{
+  width:5px;height:5px;border-radius:50%;
+  background:var(--emerald-bright);display:inline-block;
+}
+
+.lang-pop{
+  position:absolute;top:calc(100% + .75rem);right:0;
+  min-width:220px;background:#fff;
+  border:1px solid rgba(10,22,40,.1);border-radius:12px;
+  box-shadow:0 10px 24px rgba(10,22,40,.12),0 2px 6px rgba(10,22,40,.06);
+  padding:1.2rem 1.3rem 1.1rem;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateY(-6px) scale(.97);transform-origin:top right;
+  transition:opacity .22s var(--ease,cubic-bezier(.16,1,.3,1)),transform .28s var(--ease,cubic-bezier(.16,1,.3,1)),visibility .22s;
+  z-index:101;
+}
+.lang-pop::after{
+  content:"";position:absolute;top:-7px;right:18px;
+  width:12px;height:12px;background:#fff;transform:rotate(45deg);
+  border-left:1px solid rgba(10,22,40,.1);border-top:1px solid rgba(10,22,40,.1);
+}
+.lang-switch.open .lang-pop{
+  opacity:1;visibility:visible;pointer-events:auto;
+  transform:translateY(0) scale(1);
+}
+.lang-pop-label{
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.55rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:.75rem;
+}
+.lang-pop ul{display:flex;flex-direction:column;gap:.1rem;list-style:none;padding:0;margin:0}
+.lang-pop button{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  width:100%;padding:.55rem .6rem;border-radius:6px;text-align:left;
+  background:transparent;border:none;cursor:pointer;font:inherit;
+  transition:background .18s var(--ease,cubic-bezier(.16,1,.3,1));
+}
+.lang-pop button:hover,.lang-pop button:focus-visible{background:var(--sage-50);outline:none}
+.lang-pop .native{
+  font-family:var(--f-display,'Fraunces',Georgia,serif);font-style:italic;
+  font-size:1.15rem;font-weight:400;color:var(--ink);letter-spacing:-.005em;
+}
+.lang-pop .code{
+  font-family:var(--f-mono,'JetBrains Mono',ui-monospace,monospace);
+  font-size:.62rem;font-weight:600;letter-spacing:.14em;
+  color:var(--muted);text-transform:uppercase;
+}
+.lang-pop button[aria-pressed="true"] .native{color:var(--forest)}
+.lang-pop button[aria-pressed="true"] .native::after{
+  content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:var(--emerald);margin-left:.5rem;vertical-align:middle;
+}
+.lang-pop button[aria-pressed="true"] .code{color:var(--forest)}
+
+@media (max-width:980px){
+  .lang-switch{display:none}
+  .mobile-menu .lang-switch{display:block;margin-top:1rem;position:static}
+  .mobile-menu .lang-pop{
+    position:static;opacity:1;visibility:visible;pointer-events:auto;
+    transform:none;box-shadow:none;padding:1rem 0 0;
+    background:transparent;border:none;border-top:1px solid rgba(255,255,255,.08);
+  }
+  .mobile-menu .lang-pop::after{display:none}
+  .mobile-menu .lang-pop .native{color:rgba(255,255,255,.85)}
+  .mobile-menu .lang-pop .code{color:rgba(255,255,255,.5)}
+  .mobile-menu .lang-pop-label{color:rgba(255,255,255,.62)}
+  .mobile-menu .lang-pop button:hover{background:rgba(255,255,255,.05)}
+  .mobile-menu .lang-pop button[aria-pressed="true"] .native{color:var(--emerald-glow)}
+  .mobile-menu .lang-pop button[aria-pressed="true"] .code{color:var(--emerald-bright)}
+  .mobile-menu .deep-child{
+    padding-left:1.2rem;font-size:.88rem;color:rgba(255,255,255,.6);
+    border-bottom:1px solid rgba(255,255,255,.04)!important;
+  }
+  .mobile-menu .deep-child::before{content:"→ ";color:var(--emerald-bright)}
+}
+
+
+body {
+  font-feature-settings: "onum" 1, "liga" 1, "kern" 1;
+}
+h1, h2, h3, h4,
+.stat, .stat-num, .big-number,
+.kpi-value, .reel, .scare-num,
+.threat-pct, .threat-bar,
+.phase-dur, .eng-duration, .eng-num, .gov-num,
+.m-stat-num {
+  font-feature-settings: "lnum" 1, "liga" 1, "kern" 1;
+}
+.eyebrow, .mono, .scare-label, .scare-meta,
+.nav-links .lang-pill, .lang-pop .code,
+.dash-title, .chart-title, .kpi-label,
+.eng-duration, .arch-label {
+  font-feature-settings: "lnum" 1;
+}
+
+abbr {
+  font-variant-caps: all-small-caps;
+  font-feature-settings: "smcp" 1, "c2sc" 1, "lnum" 1;
+  letter-spacing: .05em;
+  text-decoration: none;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%235BA364'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%233B7D44'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%231B4A22'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.hero .eyebrow::before,
+.rollout .eyebrow::before,
+.scare-strip .eyebrow::before,
+.dark-section .eyebrow::before,
+.problem .eyebrow::before,
+.final-cta .eyebrow::before {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%237EC389'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%239BD7A4'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%235BA364'/></svg>");
+}
+
+.section-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .9rem;
+  padding: .45rem 1.2rem;
+  background: rgba(245,243,237,.92);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 999px;
+  box-shadow: 0 0 6px rgba(10,22,40,.1), 0 0 0 1px rgba(10,22,40,.04);
+  position: relative;
+  z-index: 2;
+}
+.section-mark-wrap {
+  position: relative;
+  height: 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 3;
+}
+.section-mark-wrap .section-mark {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.section-mark::before,
+.section-mark::after {
+  content: "";
+  width: 56px;
+  max-width: 56px;
+  flex: 0 0 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(27,74,34,.3), rgba(27,74,34,.42));
+}
+.section-mark::after {
+  background: linear-gradient(90deg, rgba(27,74,34,.42), rgba(27,74,34,.3), transparent);
+}
+.section-mark .mark {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%235BA364' opacity='.55'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%233B7D44' opacity='.55'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%231B4A22' opacity='.55'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.section-mark-wrap.dark .section-mark::before,
+.section-mark-wrap.dark .section-mark::after {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), rgba(255,255,255,.14));
+}
+.section-mark-wrap.dark .section-mark::after {
+  background: linear-gradient(90deg, rgba(255,255,255,.14), rgba(255,255,255,.08), transparent);
+}
+.section-mark-wrap.dark .section-mark .mark {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M6 0.5 L11.5 6 L6 11.5 L0.5 6 Z' fill='%237EC389' opacity='.55'/><path d='M6 0.5 L11.5 6 L6 6 Z' fill='%239BD7A4' opacity='.55'/><path d='M6 6 L11.5 6 L6 11.5 Z' fill='%235BA364' opacity='.55'/></svg>");
+}
+
+.use-list li::before,
+.eng-deliverables li::before,
+.comp-list li::before,
+.report-meta li::before {
+  content: "—" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 1rem !important;
+  height: auto !important;
+  color: var(--emerald) !important;
+  font-weight: 500 !important;
+  font-family: var(--font-body, inherit) !important;
+  border: none !important;
+  background: transparent !important;
+  transform: none !important;
+}
+.use-list li,
+.eng-deliverables li,
+.comp-list li,
+.report-meta li {
+  padding-left: 1.3rem !important;
+}
+
+.final-cta::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -60px;
+  transform: translateY(-50%);
+  width: 340px;
+  height: 300px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 62'><g fill='none' stroke='%23F5F3ED' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'><path d='M34,2 L58,16 L34,30 L10,16 Z'/><path d='M34,30 L58,16 L58,44 L34,58 Z'/><path d='M34,30 L10,16 L10,44 L34,58 Z'/></g><path d='M34,16 L46,23 L34,30 L22,23 Z' fill='%23F5F3ED'/><path d='M34,30 L22,23 L22,37 L34,44 Z' fill='%23C9C3B1'/><path d='M34,30 L46,23 L46,37 L34,44 Z' fill='%23A8A290'/><circle cx='40' cy='29' fill='%231B4A22' r='1.2'/><path d='M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z' fill='%239BD7A4'/><path d='M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z' fill='%237EC389'/><path d='M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z' fill='%233B7D44'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: .05;
+  pointer-events: none;
+  z-index: 1;
+}
+.final-cta-inner {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  .final-cta::after {
+    width: 240px;
+    height: 210px;
+    right: -80px;
+    opacity: .04;
+  }
+}
+
+
+.field-note {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 1.5px solid var(--emerald);
+  max-width: 680px;
+}
+.field-note + .hero-ctas {
+  margin-top: 2.4rem;
+}
+section:has(.field-note:last-child) {
+  padding-bottom: 3rem;
+}
+.field-note-label {
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-right: .35rem;
+  display: inline;
+}
+.field-note-dash {
+  color: var(--emerald);
+  font-weight: 500;
+  margin: 0 .25rem 0 .1rem;
+  display: inline;
+}
+.field-note-body {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: .97rem;
+  line-height: 1.55;
+  color: var(--ink);
+  display: inline;
+}
+.rollout .field-note,
+.final-cta .field-note,
+.scare-strip .field-note {
+  border-left-color: var(--emerald-bright);
+}
+.rollout .field-note-label,
+.final-cta .field-note-label,
+.scare-strip .field-note-label {
+  color: var(--emerald-bright);
+}
+.rollout .field-note-dash,
+.final-cta .field-note-dash,
+.scare-strip .field-note-dash {
+  color: var(--emerald-bright);
+}
+.rollout .field-note-body,
+.final-cta .field-note-body,
+.scare-strip .field-note-body {
+  color: rgba(245,243,237,.85);
+}
+
+
+.sub-section-head {
+  font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-weight: 500;
+  font-size: 1.45rem;
+  letter-spacing: -.01em;
+  margin: 2.5rem 0 .6rem;
+  color: var(--ink);
+}
+.rollout .sub-section-head { color: var(--sage-50); }
+.sub-section-lede {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: .5rem;
+}
+.rollout .sub-section-lede { color: rgba(245,243,237,.75); }
+
+.use-num {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--forest);
+  padding: .22rem .55rem;
+  background: rgba(91,163,100,.08);
+  border: 1px solid rgba(91,163,100,.2);
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: .7rem;
+  width: fit-content;
+}
+.use-subtitle {
+  font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--forest);
+  margin: -.3rem 0 .8rem;
+  line-height: 1.4;
+}
+.use-typical {
+  font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-style: italic;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 1rem;
+  padding-top: .9rem;
+  border-top: 1px solid rgba(10,22,40,.08);
+}
+.use-note {
+  font-size: .8rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: .9rem;
+  padding: .6rem .8rem;
+  background: rgba(91,163,100,.05);
+  border-left: 2px solid var(--emerald);
+  border-radius: 0 6px 6px 0;
+  font-style: italic;
+}
+
+.target-card {
+  background: #fff;
+  border: 1px solid var(--border, rgba(10,22,40,.09));
+  border-radius: 12px;
+  padding: 1.4rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+.rollout .target-card {
+  background: rgba(255,255,255,.03);
+  border-color: rgba(255,255,255,.08);
+}
+.target-num,
+.target-label {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+.rollout .target-label { color: var(--emerald-bright); }
+.target-title {
+  font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: var(--ink);
+  margin: .1rem 0 .2rem;
+  line-height: 1.25;
+}
+.rollout .target-title { color: var(--sage-50); }
+.target-duration {
+  font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--forest);
+  margin: 0 0 .25rem;
+}
+.rollout .target-duration { color: var(--emerald-bright); }
+.target-body {
+  font-size: .88rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+.rollout .target-body { color: rgba(245,243,237,.75); }
+
+.threat-label {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--emerald-bright);
+  display: block;
+  margin-bottom: .5rem;
+}
+
+@media (max-width: 780px) {
+  .target-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .uses-grid[style*="grid-template-columns:repeat(2,1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+
+.rollout .use-card {
+  background: rgba(255,255,255,.03);
+  border-color: rgba(255,255,255,.08);
+}
+.rollout .use-title {
+  color: var(--sage-50);
+}
+.rollout .use-subtitle {
+  color: var(--emerald-bright);
+}
+.rollout .use-body {
+  color: rgba(245,243,237,.75);
+}
+.rollout .use-list li {
+  color: rgba(245,243,237,.75);
+}
+.rollout .use-typical {
+  color: rgba(245,243,237,.6);
+  border-top-color: rgba(255,255,255,.1);
+}
+.rollout .use-note {
+  color: rgba(245,243,237,.7);
+  background: rgba(126,195,137,.08);
+  border-left-color: var(--emerald-bright);
+}
+.rollout .use-num {
+  color: var(--emerald-bright);
+  background: rgba(126,195,137,.1);
+  border-color: rgba(126,195,137,.25);
+}
+.rollout .section-lede {
+  color: rgba(245,243,237,.78);
+}
+
+.problem .threat-label {
+  color: var(--forest);
+}
+.problem .threat-body {
+  color: var(--ink);
+}
+
+
+section.uses {
+  background: var(--sage-50) !important;
+  color: var(--ink) !important;
+}
+section.uses .section-inner,
+section.uses h2,
+section.uses h3,
+section.uses h4,
+section.uses p {
+  color: var(--ink);
+}
+section.uses h2,
+section.uses .display {
+  color: var(--ink) !important;
+}
+section.uses h2 em,
+section.uses .display em {
+  color: var(--forest) !important;
+}
+section.uses .section-lede,
+section.uses .sub-section-lede {
+  color: var(--muted) !important;
+}
+section.uses .sub-section-head {
+  color: var(--ink) !important;
+}
+section.uses .eyebrow {
+  color: var(--forest) !important;
+}
+section.uses .field-note-body {
+  color: var(--ink) !important;
+}
+
+
+
+
+.hero-map-wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.hm-journey-map { width: 100%; height: 100%; overflow: visible; }
+
+.hm-border-frame { fill: none; stroke: rgba(27, 74, 34, .35); stroke-width: 1.2; }
+.hm-border-frame-inner { fill: none; stroke: rgba(27, 74, 34, .18); stroke-width: .6; }
+.hm-corner-flourish { fill: none; stroke: rgba(27, 74, 34, .35); stroke-width: .8; stroke-linecap: round; }
+
+.hm-contour { fill: none; stroke: rgba(10, 22, 40, .09); stroke-width: .7; stroke-linejoin: round; stroke-linecap: round; }
+.hm-contour.hm-heavier { stroke: rgba(10, 22, 40, .14); stroke-width: .9; }
+.hm-contour.hm-lightest { stroke: rgba(10, 22, 40, .055); stroke-width: .6; }
+.hm-cliff { fill: none; stroke: rgba(27, 74, 34, .3); stroke-width: .6; stroke-linecap: round; }
+.hm-river { fill: none; stroke: rgba(85, 106, 130, .32); stroke-width: 1.5; stroke-linecap: round; }
+.hm-river-glint { fill: none; stroke: rgba(91, 163, 100, .18); stroke-width: .8; stroke-linecap: round; }
+.hm-creek { fill: none; stroke: rgba(85, 106, 130, .22); stroke-width: 1; stroke-linecap: round; }
+.hm-water { fill: rgba(85, 106, 130, .1); stroke: rgba(85, 106, 130, .25); stroke-width: 1; }
+.hm-water-wave { fill: none; stroke: rgba(85, 106, 130, .22); stroke-width: .7; }
+.hm-lake { fill: rgba(85, 106, 130, .14); stroke: rgba(85, 106, 130, .3); stroke-width: .9; }
+.hm-mountain { fill: rgba(27, 74, 34, .08); stroke: rgba(27, 74, 34, .4); stroke-width: .9; stroke-linejoin: round; }
+.hm-mountain-hatch { stroke: rgba(27, 74, 34, .35); stroke-width: .5; }
+.hm-tree { fill: rgba(27, 74, 34, .35); }
+.hm-tree-alt { fill: rgba(27, 74, 34, .28); }
+.hm-grass { stroke: rgba(27, 74, 34, .35); stroke-width: .5; stroke-linecap: round; fill: none; }
+.hm-rock { fill: rgba(27, 74, 34, .18); stroke: rgba(27, 74, 34, .4); stroke-width: .5; }
+.hm-old-track { fill: none; stroke: rgba(85, 106, 130, .25); stroke-width: .8; stroke-linecap: round; stroke-dasharray: 1 4; }
+.hm-region { fill: rgba(91, 163, 100, .05); stroke: rgba(27, 74, 34, .14); stroke-width: 1; stroke-dasharray: 2 3; }
+.hm-region.hm-primary { fill: rgba(91, 163, 100, .1); stroke: rgba(27, 74, 34, .22); stroke-dasharray: none; stroke-width: 1; }
+
+.hm-bird { fill: none; stroke: rgba(27, 74, 34, .45); stroke-width: .7; stroke-linecap: round; stroke-linejoin: round; }
+.hm-ship-hull { fill: rgba(27, 74, 34, .4); stroke: rgba(27, 74, 34, .6); stroke-width: .6; }
+.hm-ship-sail { fill: rgba(245, 243, 237, .7); stroke: rgba(27, 74, 34, .5); stroke-width: .5; }
+.hm-ship-mast { stroke: rgba(27, 74, 34, .6); stroke-width: .6; }
+.hm-stone { fill: rgba(27, 74, 34, .4); stroke: rgba(10, 22, 40, .3); stroke-width: .4; }
+.hm-bridge { stroke: rgba(94, 74, 44, .6); stroke-width: 1.4; stroke-linecap: round; }
+.hm-bridge-rail { stroke: rgba(94, 74, 44, .4); stroke-width: .5; }
+
+.hm-cottage { fill: rgba(245, 243, 237, .7); stroke: rgba(27, 74, 34, .5); stroke-width: .7; }
+.hm-cottage-roof { fill: rgba(107, 85, 53, .5); stroke: rgba(27, 74, 34, .5); stroke-width: .7; stroke-linejoin: round; }
+.hm-cottage-smoke { fill: none; stroke: rgba(85, 106, 130, .3); stroke-width: .8; stroke-linecap: round; }
+.hm-tower { fill: rgba(245, 243, 237, .6); stroke: rgba(27, 74, 34, .55); stroke-width: .7; stroke-linejoin: round; }
+
+.hm-journey-path { fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 6 5; opacity: .6; }
+.hm-detour-path { fill: none; stroke: rgba(85, 106, 130, .3); stroke-width: 1.2; stroke-linecap: round; stroke-dasharray: 3 4; }
+
+.hm-journey-trail {
+  fill: none;
+  stroke: var(--emerald);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  opacity: .75;
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 0;
+}
+
+
+.hm-marker {
+  fill: none;
+  stroke: var(--forest);
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.hm-marker-fill {
+  fill: rgba(27, 74, 34, .12);
+  stroke: var(--forest);
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+}
+.hm-marker-primary {
+  fill: none;
+  stroke: var(--forest);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.hm-marker-primary-fill {
+  fill: rgba(91, 163, 100, .15);
+  stroke: var(--forest);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.hm-emerald-accent { fill: var(--emerald); }
+
+.hm-connector {
+  fill: none;
+  stroke: rgba(27, 74, 34, .5);
+  stroke-width: .7;
+  stroke-linecap: round;
+}
+.hm-connector-primary {
+  fill: none;
+  stroke: rgba(27, 74, 34, .65);
+  stroke-width: .9;
+  stroke-linecap: round;
+}
+.hm-connector-end { fill: var(--forest); }
+
+.hm-label-primary {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 14px;
+  fill: var(--forest);
+  letter-spacing: -.005em;
+}
+.hm-label-primary-sub {
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  fill: var(--forest);
+  opacity: .7;
+}
+.hm-label-waypoint {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 11.5px;
+  fill: var(--muted);
+  letter-spacing: -.005em;
+}
+
+.hm-label-road { font-family: var(--font-display); font-style: italic; font-size: 11.5px; fill: var(--muted); opacity: .75; letter-spacing: .04em; }
+.hm-label-decorative { font-family: var(--font-display); font-style: italic; font-size: 9.5px; fill: rgba(85, 106, 130, .45); letter-spacing: .06em; }
+.hm-label-region { font-family: var(--font-display); font-style: italic; font-size: 9.5px; fill: rgba(27, 74, 34, .4); letter-spacing: .22em; text-transform: uppercase; }
+
+.hm-compass-ring { fill: rgba(245, 243, 237, .7); stroke: rgba(27, 74, 34, .4); stroke-width: .9; }
+.hm-compass-needle-n { fill: var(--forest); }
+.hm-compass-needle-s { fill: rgba(27, 74, 34, .3); }
+.hm-compass-letter { font-family: var(--font-mono); font-size: 9px; font-weight: 700; fill: var(--forest); }
+.hm-scale-bar { fill: none; stroke: var(--forest); stroke-width: 1; }
+.hm-scale-fill { fill: var(--forest); }
+.hm-scale-label { font-family: var(--font-mono); font-size: 8px; font-weight: 700; fill: var(--forest); letter-spacing: .08em; text-transform: uppercase; }
+
+.hm-primary-pulse { fill: none; stroke: var(--emerald-bright); stroke-width: 1.5; opacity: 0; transform-origin: center; }
+.hm-diamond-glow { fill: var(--emerald-glow); opacity: .55; }
+.hm-destination-halo { fill: var(--emerald-glow); opacity: 0; }
+
+@media (max-width: 540px) {
+  .map-wrap { max-width: 380px; }
+  .hm-label-primary { font-size: 11.5px; }
+  .hm-label-primary-sub { font-size: 6.5px; }
+  .hm-label-waypoint { font-size: 10px; }
+  .hm-label-road { font-size: 10px; }
+  .hm-label-decorative { font-size: 8px; }
+  .hm-label-region { font-size: 8px; }
+}
+
+
+html{overflow-x:clip}
+
+nav.site-nav{height:58px;box-sizing:border-box;background:#0A1628;border-bottom:1px solid rgba(255,255,255,.08)}
+nav.site-nav .nav-inner{max-width:none;height:100%;margin:0;padding:0 22px;gap:16px}
+nav.site-nav .sb-brand{display:flex;align-items:center;gap:11px;color:var(--sage-50);text-decoration:none;line-height:1.5}
+nav.site-nav .sb-brand svg{width:35px;height:35px;flex:none}
+nav.site-nav .sb-brand .brand-wm{display:flex;align-items:baseline;gap:9px}
+nav.site-nav .sb-brand .wordmark{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500;font-size:21px;letter-spacing:-.01em;color:var(--sage-50);line-height:1}
+nav.site-nav .sb-brand .wordmark .dot{display:inline-block;width:.2em;height:.2em;background:var(--emerald-bright);border-radius:50%;vertical-align:.12em;margin-left:.06em}
+nav.site-nav .sb-brand .tag{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.42);padding-bottom:1px}
+nav.site-nav .nav-links{gap:30px;margin-left:auto}
+nav.site-nav .nav-links a{color:var(--sage-200);font-size:.93rem;font-weight:400;letter-spacing:0}
+nav.site-nav .nav-links a:hover{color:var(--emerald-bright)}
+nav.site-nav .deep-toggle{color:var(--sage-200)}
+nav.site-nav .nav-links a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important}
+nav.site-nav .nav-links > li:last-child{margin-left:-14px}
+nav.site-nav .lang-switch{margin-left:0}
+nav.site-nav .lang-pill{gap:7px;height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:var(--sage-50);font:600 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em}
+nav.site-nav .lang-pill:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.16)}
+nav.site-nav .lang-pill .dot{width:7px;height:7px}
+nav.site-nav .lang-pill .chevron{display:none}
+nav.site-nav .acct-slot{width:34px;height:34px;flex:none;margin-left:14px}
+.mobile-menu{top:58px}
+@media (max-width:960px){
+  nav.site-nav .nav-inner{padding:0 22px}
+  nav.site-nav .acct-slot{display:none}
+}
+body{background:#EDEAE2}
+.problem,.uses{background:#EDEAE2}
+
+</style>
+<style id="nav-2026-10">
+nav.site-nav .nav-inner{position:relative}
+nav.site-nav .nav-links > li:last-child{margin-left:0}
+nav.site-nav .nav-actions{margin:0 0 0 auto;display:flex;align-items:center;gap:14px;list-style:none;padding:0}
+nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;font-size:.93rem;font-weight:600;color:var(--ink)!important;text-decoration:none}
+@media (min-width:1180px){nav.site-nav .nav-links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0!important}}
+@media (max-width:980px){nav.site-nav .nav-actions{display:none}}
+.deep-card.deep-wide{width:380px}
+.soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
+</style>
+<link href="/shell.css" rel="stylesheet"/>
+<link href="/motion.css" rel="stylesheet"/>
+</head>
+<body data-lang="sv">
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="logo-vault" viewbox="0 0 72 62">
+<g fill="none" opacity=".3" stroke="#0A1628" stroke-dasharray="1.2 1.4" stroke-width=".5">
+<line x1="34" x2="34" y1="2" y2="30"></line>
+<line x1="58" x2="34" y1="44" y2="30"></line>
+<line x1="10" x2="34" y1="44" y2="30"></line>
+</g>
+<g fill="none" stroke="#0A1628" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<path d="M34,2 L58,16 L34,30 L10,16 Z"></path>
+<path d="M34,30 L58,16 L58,44 L34,58 Z"></path>
+<path d="M34,30 L10,16 L10,44 L34,58 Z"></path>
+</g>
+<path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#2A4A6A"></path>
+<path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#16304A"></path>
+<path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#0A1628"></path>
+<circle cx="40" cy="29" fill="#7EC389" r="1.2"></circle>
+<rect fill="#7EC389" height="2.5" rx=".3" width="1" x="39.5" y="29.5"></rect>
+<path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"></path>
+<path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"></path>
+<path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"></path>
+<line opacity=".6" stroke="#7EC389" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"></line>
+</symbol>
+<symbol id="logo-vault-dark" viewbox="0 0 72 62">
+<g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5">
+<line x1="34" x2="34" y1="2" y2="30"></line>
+<line x1="58" x2="34" y1="44" y2="30"></line>
+<line x1="10" x2="34" y1="44" y2="30"></line>
+</g>
+<g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<path d="M34,2 L58,16 L34,30 L10,16 Z"></path>
+<path d="M34,30 L58,16 L58,44 L34,58 Z"></path>
+<path d="M34,30 L10,16 L10,44 L34,58 Z"></path>
+</g>
+<path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"></path>
+<path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"></path>
+<path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"></path>
+<circle cx="40" cy="29" fill="#1B4A22" r="1.2"></circle>
+<rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"></rect>
+<path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"></path>
+<path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"></path>
+<path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"></path>
+<line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"></line>
+</symbol>
+<symbol id="use-rag" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="7" y1="8" x2="15" y2="8" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="11.5" x2="15" y2="11.5" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="15" x2="12" y2="15" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="18.5" cy="18.5" r="3" fill="#1B4A22"></circle>
+<circle cx="18.5" cy="18.5" r="1.1" fill="#7EC389"></circle>
+<line x1="20.6" y1="20.6" x2="22" y2="22" stroke="#1B4A22" stroke-width="1.5" stroke-linecap="round"></line>
+</symbol>
+<symbol id="use-capa" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<path d="M8 3 H14 V5 H8 Z" fill="currentColor" opacity=".15"></path>
+<line x1="7" y1="11" x2="15" y2="11" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="14" x2="15" y2="14" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="17" x2="12" y2="17" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="17" cy="7" r="2.8" fill="#1B4A22"></circle>
+<path d="M15.7 7 L16.7 8 L18.4 6.2" fill="none" stroke="#7EC389" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+<symbol id="use-regintel" viewbox="0 0 24 24">
+<circle cx="11" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<path d="M3 12 Q11 4 19 12" fill="none" opacity=".4" stroke="currentColor" stroke-width="1"></path>
+<path d="M3 12 Q11 20 19 12" fill="none" opacity=".4" stroke="currentColor" stroke-width="1"></path>
+<line x1="11" y1="4" x2="11" y2="20" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<circle cx="19.5" cy="6" r="2.5" fill="#1B4A22"></circle>
+<circle cx="19.5" cy="6" r="1" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-validated" viewbox="0 0 24 24">
+<path d="M12 3 L4 6 V11 C4 16 8 19 12 21 C16 19 20 16 20 11 V6 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<circle cx="12" cy="11" r="3.5" fill="#1B4A22"></circle>
+<path d="M10.3 11 L11.6 12.3 L13.9 9.8" fill="none" stroke="#7EC389" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+<symbol id="use-finance" viewbox="0 0 24 24">
+<rect x="3" y="4" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="5.5" y1="15" x2="18.5" y2="15" opacity=".35" stroke="currentColor" stroke-width="1"></line>
+<rect x="6" y="12" width="2" height="3" fill="currentColor" opacity=".55"></rect>
+<rect x="9.5" y="10" width="2" height="5" fill="currentColor" opacity=".55"></rect>
+<rect x="13" y="11" width="2" height="4" fill="currentColor" opacity=".55"></rect>
+<rect x="16.5" y="7.5" width="2" height="7.5" fill="#1B4A22"></rect>
+<circle cx="19" cy="6" r="2" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-pv" viewbox="0 0 24 24">
+<rect x="4" y="3" width="14" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<path d="M11 7 V11 M9 9 H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+<line x1="7" y1="14" x2="15" y2="14" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="7" y1="17" x2="13" y2="17" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="18.5" cy="18.5" r="2.8" fill="#1B4A22"></circle>
+<circle cx="18.5" cy="18.5" r="1" fill="#7EC389"></circle>
+</symbol>
+<symbol id="use-sop" viewbox="0 0 24 24">
+<path d="M5 4 H15 L19 8 V20 H5 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<path d="M15 4 V8 H19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+<line x1="8" y1="12" x2="16" y2="12" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<line x1="8" y1="15" x2="13" y2="15" opacity=".4" stroke="currentColor" stroke-width="1"></line>
+<path d="M10 19 L15 14 L17 16 L12 21 Z" fill="#1B4A22" stroke="#1B4A22" stroke-linejoin="round" stroke-width=".8"></path>
+<path d="M15 14 L17 16" stroke="#7EC389" stroke-width="1" stroke-linecap="round"></path>
+</symbol>
+<symbol id="use-supplier" viewbox="0 0 24 24">
+<circle cx="6" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<circle cx="12" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<circle cx="6" cy="17" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<line x1="7.4" y1="8.4" x2="10.6" y2="15.6" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<line x1="7.6" y1="7.8" x2="16" y2="7.2" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<line x1="6" y1="9" x2="6" y2="15.4" opacity=".45" stroke="currentColor" stroke-width="1"></line>
+<circle cx="18" cy="7" r="2.8" fill="#1B4A22"></circle>
+<path d="M18 5.6 V8 M18 8.8 V9.4" stroke="#7EC389" stroke-width="1.4" stroke-linecap="round"></path>
+</symbol>
+<symbol id="use-clinops" viewbox="0 0 24 24">
+<circle cx="8" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+<path d="M3 19 C3 15.5 5 13.5 8 13.5 C11 13.5 13 15.5 13 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+<rect x="14" y="4" width="7" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></rect>
+<line x1="16" y1="7" x2="19" y2="7" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<line x1="16" y1="10" x2="19" y2="10" opacity=".45" stroke="currentColor" stroke-width="1" stroke-linecap="round"></line>
+<circle cx="17.5" cy="18" r="2.6" fill="#1B4A22"></circle>
+<path d="M16.3 18 L17.2 18.9 L18.8 17.1" fill="none" stroke="#7EC389" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+</symbol>
+
+<symbol id="chevron-down" viewBox="0 0 10 10">
+<path d="M1.5 3.5 L5 7 L8.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+</defs>
+</svg>
+<nav class="site-nav" id="siteNav">
+<div class="nav-inner">
+<a aria-label="MSET — tillbaka till huvudsidan" data-i18n-aria="aria.main-site" class="sb-brand" href="/sv/">
+<svg viewBox="0 0 128 120" fill="none"><path d="M52 62 52 18M52 62 90.1 84M52 62 13.9 84" stroke="#ECE8DB" stroke-width="2" stroke-dasharray="3 4.5" stroke-linecap="round" opacity=".4"/><g stroke="#ECE8DB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><polygon points="52,18 90.1,40 90.1,84 52,106 13.9,84 13.9,40"/><path d="M52 62 90.1 40M52 62 52 106M52 62 13.9 40"/></g><polygon points="52,40 71,51 52,62 33,51" fill="#F5F3ED"/><polygon points="33,51 52,62 52,84 33,73" fill="#E7E1CE"/><polygon points="52,62 71,51 71,73 52,84" fill="#D6CFB8"/><circle cx="61.5" cy="64.5" r="2.6" fill="#1B4A22"/><g stroke-linejoin="round"><polygon points="108,21 115.8,25.5 108,30 100.2,25.5" fill="#9BD7A4"/><polygon points="100.2,25.5 108,30 108,39 100.2,34.5" fill="#5BA364"/><polygon points="108,30 115.8,25.5 115.8,34.5 108,39" fill="#3B7D44"/></g></svg>
+<span class="brand-wm"><span class="wordmark">MSET<span class="dot"></span></span><span class="tag" aria-hidden="true">&#8203;</span></span>
+</a>
+<ul class="nav-links">
+<li class="has-deep" data-deep="gxp">
+<a data-i18n="nav.gxp" href="/sv/#services">GxP</a>
+<button class="deep-toggle" type="button" aria-label="GxP — visa mer" data-i18n-aria="aria.gxp-more" aria-expanded="false" aria-controls="deep-gxp">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-gxp" role="menu">
+<a class="deep-row" href="/sv/#services" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.overview">Översikt</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.desc">De 4 tjänstekorten på startsidan.</div>
+</a>
+<a class="deep-row primary" href="/sv/gxp" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.gxp.deep">Djupdyk</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.deep-desc">Hela GxP-sidan: vad en inspektör frågar efter, stegen från krav till godkännande, Part 11 och Annex 11.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="ai">
+<a data-i18n="nav.ai" href="/sv/#ai">AI</a>
+<button class="deep-toggle" type="button" aria-label="AI — visa mer" data-i18n-aria="aria.ai-more" aria-expanded="false" aria-controls="deep-ai">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-ai" role="menu">
+<a class="deep-row" href="/sv/#ai" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.overview">Översikt</span></div>
+<div class="deep-row-desc" data-i18n="nav.ai.desc">De 4 tjänstekorten på startsidan.</div>
+</a>
+<a class="deep-row primary" href="/sv/ai" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.deep">Djupdyk</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.ai.deep-desc">Hela AI-konsultsidan — 9 användningsfall, 3 arkitekturmönster, 7 styrningsdokument.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="security">
+<a data-i18n="nav.security" href="/sv/#security">Säkerhet</a>
+<button class="deep-toggle" type="button" aria-label="Säkerhet — visa mer" data-i18n-aria="aria.sec-more" aria-expanded="false" aria-controls="deep-security">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-security" role="menu"><a class="deep-row" href="/sv/#security" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.security.overview">Översikt</span></div>
+<div class="deep-row-desc" data-i18n="nav.security.desc">Säkerhetstjänstekorten på startsidan.</div>
+</a>
+<a class="deep-row primary" href="/sv/sat" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.security.deep">Djupdyk</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.security.deep-desc">Hela Security Awareness Training-sidan — phishing-simuleringar, utbildningsprogram.</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="strategy">
+<a data-i18n="nav.strategy" href="/sv/#strategy">Strategi</a>
+<button class="deep-toggle" type="button" aria-label="Strategi — visa mer" data-i18n-aria="aria.str-more" aria-expanded="false" aria-controls="deep-strategy">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-strategy" role="menu">
+<a class="deep-row" href="/sv/#strategy" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.strategy.overview">Översikt</span></div>
+<div class="deep-row-desc" data-i18n="nav.strategy.desc">IT-strategikortet på startsidan.</div>
+</a>
+<a class="deep-row primary" href="/sv/strategy" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.strategy.deep">Djupdyk</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.strategy.deep-desc">Hela strategisidan — tre steg (Bedömning, Strategi &amp; Roadmap, Interim IT-chef).</div>
+</a>
+</div>
+</li>
+<li class="has-deep" data-deep="products">
+<a data-i18n="nav.products" href="/sv/products">Produkter</a>
+<button class="deep-toggle" type="button" aria-label="Produkter — visa mer" data-i18n-aria="aria.prod-more" aria-expanded="false" aria-controls="deep-products">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card deep-wide" id="deep-products" role="menu">
+<a class="deep-row" data-goatcounter-click="to-products-sign" data-goatcounter-title="To the sign product" href="/sv/products#sign" role="menuitem">
+<div class="deep-row-label"><span>MSET Sign</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.sign-desc">Elektroniska underskrifter för reglerad verksamhet – SES, eID, QES och 21 CFR Part 11.</div>
+</a>
+<a class="deep-row" data-goatcounter-click="to-products-trust" data-goatcounter-title="To the trust product" href="/sv/products#trust" role="menuitem">
+<div class="deep-row-label"><span>MSET Trust</span> <span class="soon" data-i18n="nav.soon">Kommer snart</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.trust-desc">Ett trust center: er regelefterlevnad på webben, enkel åtkomst för revisorer.</div>
+</a>
+<a class="deep-row" data-goatcounter-click="to-products-transcribe" data-goatcounter-title="To the transcribe product" href="/sv/products#transcribe" role="menuitem">
+<div class="deep-row-label"><span>MSET Transcribe</span> <span class="soon" data-i18n="nav.soon">Kommer snart</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.transcribe-desc">Transkribering av möten, med sammanfattningar och åtgärder att dela.</div>
+</a>
+<a class="deep-row primary" href="/sv/products" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.products.all">Alla produkter</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.all-desc">Vad varje produkt gör, och när den släpps.</div>
+</a>
+</div>
+</li>
+<li><a data-i18n="nav.about" href="/sv/#about">Om oss</a></li>
+</ul>
+<ul class="nav-actions">
+<li><a class="nav-cta" data-i18n="nav.cta" href="/sv/#contact">Boka ett samtal</a></li>
+<li>
+<div class="lang-switch" id="langSwitch">
+<button class="lang-pill" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop">
+<span class="dot" aria-hidden="true"></span>
+<span class="current-code">EN</span>
+<svg class="chevron" aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="lang-pop" id="langPop" role="menu">
+<div class="lang-pop-label" data-i18n="nav.lang-label">Språk</div>
+<ul>
+<li><button type="button" data-lang="en" aria-pressed="true" role="menuitemradio"><span class="native">English</span><span class="code">EN</span></button></li>
+<li><button type="button" data-lang="sv" aria-pressed="false" role="menuitemradio"><span class="native">Svenska</span><span class="code">SV</span></button></li>
+<li><button type="button" data-lang="da" aria-pressed="false" role="menuitemradio"><span class="native">Dansk</span><span class="code">DA</span></button></li>
+</ul>
+</div>
+</div>
+</li>
+</ul>
+<span class="acct-slot" aria-hidden="true"></span>
+<button aria-label="Meny" data-i18n-aria="aria.menu" class="nav-hamburger" id="hamburger">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+<a data-i18n="nav.gxp" href="/sv/#services">GxP</a>
+<a data-i18n="nav.gxp.deep" class="deep-child" href="/sv/gxp">Djupdyk</a>
+<a data-i18n="nav.ai" href="/sv/#ai">AI</a>
+<a data-i18n="nav.ai.deep" class="deep-child" href="/sv/ai">Djupdyk</a>
+<a data-i18n="nav.security" href="/sv/#security">Säkerhet</a>
+<a data-i18n="nav.security.deep" class="deep-child" href="/sv/sat">Djupdyk</a>
+<a data-i18n="nav.strategy" href="/sv/#strategy">Strategi</a>
+<a data-i18n="nav.strategy.deep" class="deep-child" href="/sv/strategy">Djupdyk</a>
+<a data-i18n="nav.products" href="/sv/products">Produkter</a>
+<a data-i18n="nav.about" href="/sv/#about">Om oss</a>
+<a class="nav-cta" data-i18n="nav.cta" href="/sv/#contact">Boka ett samtal</a>
+
+<div class="lang-switch" role="group" aria-label="Språk" data-i18n-aria="aria.language">
+<div class="lang-pop" id="langPopMobile">
+<div class="lang-pop-label" data-i18n="nav.lang-label">Språk</div>
+<ul>
+<li><button type="button" data-lang="en" aria-pressed="true"><span class="native">English</span><span class="code">EN</span></button></li>
+<li><button type="button" data-lang="sv" aria-pressed="false"><span class="native">Svenska</span><span class="code">SV</span></button></li>
+<li><button type="button" data-lang="da" aria-pressed="false"><span class="native">Dansk</span><span class="code">DA</span></button></li>
+</ul>
+</div>
+</div>
+</div>
+<main id="main">
+<section class="hero" id="top">
+<div class="hero-inner">
+<div class="reveal">
+<div class="hero-eyebrow">
+<span class="eyebrow" data-i18n="str.hero.eyebrow">IT-strategi &amp; ledarskap</span>
+</div>
+<h1 class="display"><span data-i18n="str.hero.h1.1">Från där du är,</span><br/><em data-i18n="str.hero.h1.2">till där du behöver vara.</em></h1>
+<p class="hero-lede" data-i18n="str.hero.lede">IT utvecklas organiskt — system läggs till, team växer, data ackumuleras, beslut skjuts upp. Efter några år har ingen den fulla bilden. Börja med en oberoende bedömning av din teknik, din data och ditt team. Planera vad som behöver förändras. Ta in seniort ledarskap som levererar det när du behöver det. Du väljer var du börjar.</p>
+<div class="hero-ctas">
+<a class="btn-primary" data-i18n="str.hero.cta1" href="#contact">Börja med en bedömning<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</a>
+<a class="btn-secondary" data-i18n="str.hero.cta2" href="#how-used">Se hur vi arbetar</a>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-map-wrap" id="journeyFilm" data-film-loop="31" data-film-own role="group" aria-label="Animation: ett team lämnar en stad i oordning, slår läger, planerar vägen från en ås, går över en flod på en ny bro och når hamnen. Landskapet får sin färg när de passerar." data-i18n-aria="aria.world">
+<canvas id="worldScene" aria-hidden="true"></canvas>
+<div class="world-stops" aria-hidden="true"><span class="world-stop" data-stop="base"><small data-i18n="map.s1">STEG 01 · BEDÖMNING</small><b data-i18n="map.base">Nulägets basläger</b></span><span class="world-stop" data-stop="ridge"><small data-i18n="map.s2">STEG 02 · STRATEGI</small><b data-i18n="map.ridge">Roadmap-åsen</b></span><span class="world-stop" data-stop="swamp"><b data-i18n="map.swamp">Integrationsträsket</b></span><span class="world-stop" data-stop="valley"><small data-i18n="map.s3">STEG 03 · INTERIM</small><b data-i18n="map.valley">Leveransdalen</b></span><span class="world-stop" data-stop="sea"><b data-i18n="map.sea">Lättnadens hav</b></span></div>
+<svg class="hm-journey-map" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img"
+       aria-label="Resekarta där MSET-diamanten färdas genom symboliska mål" data-i18n-aria="aria.journey-map">
+
+    <rect x="0" y="0" width="500" height="500" fill="rgba(236, 232, 219, .25)"/>
+
+    <rect class="hm-border-frame" x="8" y="8" width="484" height="484" rx="4"/>
+    <rect class="hm-border-frame-inner" x="14" y="14" width="472" height="472" rx="2"/>
+    <g class="hm-corner-flourish">
+      <path d="M 18 30 Q 24 24 30 18"/>
+      <circle cx="24" cy="24" r="1.5" fill="rgba(27,74,34,.35)" stroke="none"/>
+      <path d="M 470 18 Q 476 24 482 30"/>
+      <circle cx="476" cy="24" r="1.5" fill="rgba(27,74,34,.35)" stroke="none"/>
+      <path d="M 18 470 Q 24 476 30 482"/>
+      <circle cx="24" cy="476" r="1.5" fill="rgba(27,74,34,.35)" stroke="none"/>
+      <path d="M 470 482 Q 476 476 482 470"/>
+      <circle cx="476" cy="476" r="1.5" fill="rgba(27,74,34,.35)" stroke="none"/>
+    </g>
+
+    <path class="hm-contour hm-lightest" d="M 20 75 Q 90 70 160 75 Q 230 80 290 77"/>
+    <path class="hm-contour hm-lightest" d="M 20 95 Q 100 90 170 92 Q 240 95 290 93"/>
+    <path class="hm-contour" d="M 20 115 Q 100 110 175 113 Q 250 117 300 113"/>
+    <path class="hm-contour hm-lightest" d="M 20 135 Q 100 130 180 132 Q 250 135 310 132"/>
+
+    <path class="hm-contour" d="M 95 215 Q 145 190 195 215 Q 175 242 145 247 Q 105 237 95 215 Z"/>
+    <path class="hm-contour hm-heavier" d="M 105 215 Q 145 198 185 215 Q 170 235 145 240 Q 115 232 105 215 Z"/>
+    <path class="hm-contour" d="M 115 215 Q 145 203 175 215 Q 165 230 145 233 Q 125 228 115 215 Z"/>
+
+    <path class="hm-contour hm-lightest" d="M 175 260 Q 235 250 300 265 Q 340 275 365 290"/>
+    <path class="hm-contour hm-lightest" d="M 170 280 Q 230 270 295 285 Q 335 295 360 310"/>
+    <path class="hm-contour" d="M 165 300 Q 225 290 290 305 Q 330 315 355 325"/>
+
+    <path class="hm-contour hm-heavier" d="M 310 225 Q 375 200 440 225 Q 475 258 465 300 Q 430 325 385 320 Q 320 295 310 225 Z"/>
+    <path class="hm-contour" d="M 325 240 Q 380 220 430 243 Q 460 272 450 298 Q 420 315 385 310 Q 335 287 325 240 Z"/>
+    <path class="hm-contour" d="M 340 255 Q 385 240 425 258 Q 445 280 440 296 Q 415 308 385 303 Q 355 282 340 255 Z"/>
+    <path class="hm-contour hm-heavier" d="M 355 270 Q 390 260 420 272 Q 435 285 430 294 Q 410 303 390 298 Q 365 290 355 270 Z"/>
+
+    <path class="hm-contour" d="M 240 375 Q 280 360 335 375 Q 360 390 350 418 Q 310 428 265 420 Q 245 405 240 375 Z"/>
+    <path class="hm-contour hm-lightest" d="M 250 380 Q 285 368 330 380 Q 350 392 345 412 Q 310 420 275 414 Q 255 402 250 380 Z"/>
+
+    <path class="hm-contour hm-heavier" d="M 45 380 Q 115 365 185 380 Q 215 410 200 445 Q 135 458 80 448 Q 40 425 45 380 Z"/>
+    <path class="hm-contour" d="M 60 390 Q 120 378 175 390 Q 200 415 190 440 Q 135 452 90 444 Q 57 422 60 390 Z"/>
+
+    <path class="hm-water-wave" d="M 340 425 Q 360 423 380 425 Q 400 427 420 425"/>
+    <path class="hm-water-wave" d="M 335 445 Q 360 443 390 445 Q 420 447 440 445"/>
+    <path class="hm-water-wave" d="M 330 465 Q 360 463 395 465 Q 425 467 450 465"/>
+
+    <g class="hm-cliff">
+      <line x1="470" y1="245" x2="473" y2="241"/>
+      <line x1="472" y1="260" x2="477" y2="257"/>
+      <line x1="473" y1="275" x2="478" y2="272"/>
+      <line x1="471" y1="290" x2="477" y2="287"/>
+      <line x1="468" y1="305" x2="474" y2="303"/>
+    </g>
+
+    <ellipse class="hm-region" cx="55" cy="100" rx="55" ry="32"/>
+    <ellipse class="hm-region" cx="195" cy="60" rx="50" ry="22"/>
+    <circle class="hm-region hm-primary" cx="145" cy="215" r="35"/>
+    <path class="hm-region hm-primary" d="M 315 225 Q 380 205 435 228 Q 470 265 460 300 Q 425 325 385 320 Q 320 293 315 225 Z"/>
+    <path class="hm-water" d="M 240 370 Q 285 355 330 370 Q 355 395 345 415 Q 305 428 270 418 Q 238 405 240 370 Z"/>
+    <path class="hm-region hm-primary" d="M 55 385 Q 115 370 185 385 Q 210 415 195 445 Q 135 458 85 448 Q 53 422 55 385 Z"/>
+    <path class="hm-water" d="M 320 415 Q 385 400 455 413 Q 485 435 482 475 Q 410 487 360 482 Q 315 467 320 415 Z"/>
+
+    <ellipse class="hm-lake" cx="255" cy="450" rx="22" ry="10"/>
+    <path class="hm-water-wave" d="M 240 450 Q 250 449 262 450 Q 270 451 272 452"/>
+
+    
+
+    <g transform="translate(335 215)"><polygon class="hm-mountain" points="0,0 -7,11 7,11"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-3" y2="9"/></g>
+    <g transform="translate(355 223)"><polygon class="hm-mountain" points="0,0 -8,12 8,12"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-4" y2="10"/><line class="hm-mountain-hatch" x1="0" y1="4" x2="-2" y2="10"/></g>
+    <g transform="translate(375 213)"><polygon class="hm-mountain" points="0,0 -10,14 10,14"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-5" y2="12"/><line class="hm-mountain-hatch" x1="0" y1="5" x2="-2" y2="12"/><line class="hm-mountain-hatch" x1="0" y1="5" x2="2" y2="12"/></g>
+    <g transform="translate(395 220)"><polygon class="hm-mountain" points="0,0 -8,12 8,12"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-4" y2="10"/></g>
+    <g transform="translate(417 208)"><polygon class="hm-mountain" points="0,0 -9,13 9,13"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-4" y2="11"/><line class="hm-mountain-hatch" x1="0" y1="4" x2="2" y2="11"/></g>
+    <g transform="translate(437 220)"><polygon class="hm-mountain" points="0,0 -7,11 7,11"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-3" y2="9"/></g>
+    <g transform="translate(455 240)"><polygon class="hm-mountain" points="0,0 -8,12 8,12"/><line class="hm-mountain-hatch" x1="0" y1="2" x2="-4" y2="10"/></g>
+    <g transform="translate(225 218)"><polygon class="hm-mountain" points="0,0 -5,8 5,8"/></g>
+    <g transform="translate(242 232)"><polygon class="hm-mountain" points="0,0 -6,9 6,9"/></g>
+    <g transform="translate(260 222)"><polygon class="hm-mountain" points="0,0 -5,8 5,8"/></g>
+    <g transform="translate(315 200)"><polygon class="hm-mountain" points="0,0 -6,9 6,9"/></g>
+
+    <g class="hm-tree">
+      <circle cx="225" cy="290" r="2"/><circle cx="235" cy="288" r="2"/><circle cx="233" cy="298" r="2"/>
+      <circle cx="245" cy="295" r="2"/><circle cx="223" cy="305" r="2"/><circle cx="240" cy="308" r="2"/>
+      <circle cx="255" cy="300" r="2"/>
+    </g>
+    <g class="hm-tree">
+      <circle cx="230" cy="395" r="2"/><circle cx="243" cy="393" r="2"/><circle cx="238" cy="405" r="2"/>
+      <circle cx="250" cy="407" r="2"/><circle cx="220" cy="405" r="2"/>
+    </g>
+    <g class="hm-tree-alt">
+      <circle cx="455" cy="145" r="1.8"/><circle cx="465" cy="150" r="1.8"/><circle cx="460" cy="158" r="1.8"/>
+      <circle cx="470" cy="162" r="1.8"/><circle cx="450" cy="162" r="1.8"/>
+      <circle cx="445" cy="150" r="1.8"/>
+    </g>
+    <g class="hm-tree-alt">
+      <circle cx="408" cy="52" r="1.8"/><circle cx="420" cy="56" r="1.8"/><circle cx="413" cy="66" r="1.8"/>
+      <circle cx="428" cy="66" r="1.8"/>
+    </g>
+
+
+    <g transform="translate(30 115)">
+      <polygon class="hm-stone" points="-2,-6 2,-6 3,4 -3,4"/>
+      <polygon class="hm-stone" points="5,-4 8,-4 9,3 4,3" opacity=".75"/>
+      <polygon class="hm-stone" points="-6,-2 -3,-3 -2,3 -7,3" opacity=".6"/>
+    </g>
+
+    <g class="hm-bird" id="jmBirds">
+      <path d="M 330 130 Q 333 127 336 130 Q 339 127 342 130"/>
+      <path d="M 345 140 Q 347 138 349 140 Q 351 138 353 140"/>
+      <path d="M 360 123 Q 362 121 364 123 Q 366 121 368 123"/>
+    </g>
+
+    <g id="jmShip" transform="translate(430 448)">
+      <path class="hm-ship-hull" d="M -8 0 L 8 0 L 6 4 L -6 4 Z"/>
+      <line class="hm-ship-mast" x1="0" y1="0" x2="0" y2="-10"/>
+      <path class="hm-ship-sail" d="M 0 -10 L 0 -2 L 6 -2 Z"/>
+      <path stroke="var(--emerald)" stroke-width=".7" fill="var(--emerald)" d="M 0 -10 L 3 -9 L 0 -8"/>
+    </g>
+
+    <g transform="translate(382 345)">
+      <line class="hm-bridge" x1="-7" y1="0" x2="7" y2="0"/>
+      <line class="hm-bridge-rail" x1="-7" y1="-2" x2="7" y2="-2"/>
+      <line class="hm-bridge-rail" x1="-7" y1="2" x2="7" y2="2"/>
+    </g>
+
+    <g transform="translate(290 306)">
+      <rect class="hm-tower" x="-3" y="-10" width="6" height="10"/>
+      <polygon class="hm-tower" points="-4,-10 4,-10 0,-14"/>
+      <rect x="-1" y="-6" width="2" height="2" fill="rgba(27,74,34,.6)"/>
+    </g>
+
+    <g class="hm-grass">
+      <path d="M 255 390 l 0 -4 M 258 390 l 1 -5 M 261 391 l 0 -4"/>
+      <path d="M 285 400 l 0 -4 M 288 400 l 1 -5 M 291 401 l 0 -4"/>
+      <path d="M 310 390 l 0 -4 M 313 390 l 1 -5"/>
+      <path d="M 325 408 l 0 -4 M 328 408 l 1 -5 M 331 409 l 0 -4"/>
+      <path d="M 270 410 l 0 -4 M 273 410 l 1 -5"/>
+    </g>
+
+    <circle class="hm-rock" cx="305" cy="215" r="2"/>
+    <circle class="hm-rock" cx="312" cy="220" r="1.5"/>
+    <ellipse class="hm-rock" cx="435" cy="260" rx="2.2" ry="1.8"/>
+    <ellipse class="hm-rock" cx="225" cy="370" rx="2" ry="1.5"/>
+    <ellipse class="hm-rock" cx="370" cy="375" rx="1.8" ry="1.5"/>
+    <ellipse class="hm-rock" cx="200" cy="360" rx="2" ry="1.5"/>
+
+    <path class="hm-old-track" d="M 80 55 Q 140 40 220 45 Q 260 48 285 60"/>
+    <path class="hm-old-track" d="M 20 145 Q 70 160 130 165 Q 175 168 200 175"/>
+
+    <path class="hm-river" d="M 395 295 Q 385 330 375 360 Q 375 385 380 410 Q 395 430 415 438"/>
+    <path class="hm-river-glint" d="M 397 297 Q 387 332 377 362"/>
+    <path class="hm-creek" d="M 255 295 Q 280 315 310 340 Q 335 360 355 375"/>
+
+    <g transform="translate(175 362)">
+      <rect class="hm-cottage" x="-5" y="-4" width="10" height="7"/>
+      <polygon class="hm-cottage-roof" points="-6,-4 6,-4 0,-10"/>
+      <rect x="-1" y="-1" width="2" height="4" fill="rgba(27,74,34,.5)"/>
+      <path class="hm-cottage-smoke" d="M 3 -10 Q 4 -14 2 -16 Q 0 -18 2 -21"/>
+    </g>
+
+    <g transform="translate(155 370)">
+      <rect class="hm-cottage" x="-3" y="-2" width="6" height="5"/>
+      <polygon class="hm-cottage-roof" points="-4,-2 4,-2 0,-6"/>
+    </g>
+
+    
+    <g transform="translate(205 145)">
+      <rect class="hm-cottage" x="-4" y="-3" width="8" height="6"/>
+      <polygon class="hm-cottage-roof" points="-5,-3 5,-3 0,-8"/>
+      <rect x="-.8" y="-1" width="1.5" height="3" fill="rgba(27,74,34,.5)"/>
+      <path class="hm-cottage-smoke" d="M 2.5 -8 Q 3 -11 2 -13"/>
+    </g>
+    <g transform="translate(220 152)">
+      <rect class="hm-cottage" x="-3" y="-2" width="6" height="5"/>
+      <polygon class="hm-cottage-roof" points="-4,-2 4,-2 0,-6"/>
+    </g>
+
+    <g transform="translate(232 432)">
+      <rect class="hm-cottage" x="-4" y="-3" width="8" height="6"/>
+      <polygon class="hm-cottage-roof" points="-5,-3 5,-3 0,-8"/>
+      <rect x="-.8" y="-1" width="1.5" height="3" fill="rgba(27,74,34,.5)"/>
+      <path class="hm-cottage-smoke" d="M 2.5 -8 Q 3 -11 2 -13"/>
+    </g>
+    <g transform="translate(218 438)">
+      <rect class="hm-cottage" x="-3" y="-2" width="6" height="5"/>
+      <polygon class="hm-cottage-roof" points="-4,-2 4,-2 0,-6"/>
+    </g>
+
+    <g class="hm-bird">
+      <path d="M 388 425 Q 390 423 392 425 Q 394 423 396 425"/>
+      <path d="M 370 440 Q 372 438 374 440 Q 376 438 378 440"/>
+    </g>
+
+    <g transform="translate(358 458)">
+      <path class="hm-ship-hull" d="M -5 0 L 5 0 L 4 2.5 L -4 2.5 Z"/>
+      <line stroke="rgba(27, 74, 34, .55)" stroke-width=".5" x1="-2" y1="-1" x2="-6" y2="-3"/>
+    </g>
+
+    <path d="M 162 385 Q 195 400 218 430" fill="none" stroke="rgba(85, 106, 130, .22)" stroke-width=".6" stroke-linecap="round" stroke-dasharray="1 3"/>
+
+    <g transform="translate(90 135)">
+      <rect class="hm-stone" x="-4" y="-2" width="3" height="4"/>
+      <rect class="hm-stone" x="1" y="-1" width="4" height="3"/>
+      <path class="hm-stone" d="M -2 -2 L -1 -3 L 0 -2 M 2 -1 L 3 -2 L 4 -1" opacity=".5" stroke-width=".3"/>
+    </g>
+
+    <g transform="translate(155 290)">
+      <circle fill="rgba(27, 74, 34, .4)" r="2.5"/>
+      <line x1="0" y1="2.5" x2="0" y2="4.5" stroke="rgba(27, 74, 34, .5)" stroke-width=".5"/>
+    </g>
+    
+
+    <text class="hm-label-decorative" x="460" y="100" text-anchor="end" opacity=".45">— terra incognita —</text>
+    <text class="hm-label-decorative" x="40" y="460" opacity=".45">— hic sunt roadmaps —</text>
+
+    <path id="hm-journey-path-ref" class="hm-journey-path"
+          d="M 55 100
+             Q 100 140 145 215
+             Q 220 230 285 210
+             Q 345 240 405 275
+             Q 360 335 295 385
+             Q 210 410 125 410
+             Q 260 435 410 450"/>
+
+    <path class="hm-detour-path" d="M 110 90 Q 145 70 185 62"/>
+
+    <path class="hm-journey-trail" id="jmTrail" pathLength="1000"
+          d="M 55 100
+             Q 100 140 145 215
+             Q 220 230 285 210
+             Q 345 240 405 275
+             Q 360 335 295 385
+             Q 210 410 125 410
+             Q 260 435 410 450"/>
+
+    <path id="hm-road-label-path" d="M 175 165 Q 265 175 360 195" fill="none"/>
+    <text class="hm-label-road">
+      <textPath href="#hm-road-label-path" startOffset="10%" data-i18n="map.road">Beslutens väg</textPath>
+    </text>
+
+    <circle class="hm-primary-pulse hm-pulse-basecamp" cx="145" cy="215" r="8"/>
+    <circle class="hm-primary-pulse hm-pulse-ridge" cx="405" cy="275" r="8"/>
+    <circle class="hm-primary-pulse hm-pulse-valley" cx="125" cy="410" r="8"/>
+
+    <circle class="hm-destination-halo" id="jmHalo" cx="410" cy="450" r="14"/>
+
+
+    <g class="hm-stop">
+      <g transform="translate(55 100)">
+        <line class="hm-marker" x1="0" y1="-10" x2="0" y2="2"/>
+        <line class="hm-marker" x1="-5" y1="-12" x2="3" y2="-7"/>
+        <line class="hm-marker" x1="-3" y1="-5" x2="4" y2="-2"/>
+        <circle class="hm-marker-fill" cx="0" cy="2" r="2"/>
+      </g>
+      <path class="hm-connector" d="M 62 96 Q 80 50 115 42"/>
+      <circle class="hm-connector-end" cx="62" cy="96" r="1.2"/>
+      <text class="hm-label-waypoint" x="118" y="45" data-i18n="map.plains">Smärtans slätt</text>
+    </g>
+
+    <g class="hm-stop">
+      <g transform="translate(195 60)">
+        <circle class="hm-marker-fill" r="3.5"/>
+        <circle class="hm-marker" r="6"/>
+      </g>
+      <path class="hm-connector" d="M 203 58 L 230 42"/>
+      <circle class="hm-connector-end" cx="203" cy="58" r="1.2"/>
+      <text class="hm-label-waypoint" x="232" y="45" data-i18n="map.flats">Förnekelsens hed</text>
+    </g>
+
+    <g class="hm-stop" id="jmBase">
+      <g transform="translate(145 215)">
+        <polygon class="hm-marker-primary-fill" points="-9,4 9,4 0,-8"/>
+        <line class="hm-marker-primary" x1="0" y1="-8" x2="0" y2="4"/>
+        <circle class="hm-emerald-accent" cx="0" cy="-10" r="2"/>
+      </g>
+      <path class="hm-connector-primary" d="M 141 224 Q 128 240 104 250"/>
+      <circle class="hm-connector-end" cx="141" cy="224" r="1.4"/>
+      <text class="hm-label-primary-sub" x="24" y="264" text-anchor="start" data-i18n="map.s1">STEG 01 · BEDÖMNING</text>
+      <text class="hm-label-primary" x="24" y="281" text-anchor="start" data-i18n="map.base">Nulägets basläger</text>
+    </g>
+
+    <g class="hm-stop" id="jmPass">
+      <g transform="translate(285 210)">
+        <line class="hm-marker" x1="-5" y1="4" x2="-5" y2="-4"/>
+        <line class="hm-marker" x1="5" y1="4" x2="5" y2="-4"/>
+        <path class="hm-marker" d="M -5 -4 Q 0 -8 5 -4"/>
+        <circle class="hm-marker-fill" cx="0" cy="-8" r="2"/>
+      </g>
+      <path class="hm-connector" d="M 281 217 Q 272 230 264 243"/>
+      <circle class="hm-connector-end" cx="281" cy="217" r="1.2"/>
+      <text class="hm-label-waypoint" x="262" y="257" text-anchor="middle" data-i18n="map.pass">Budgetpasset</text>
+    </g>
+
+    <g class="hm-stop" id="jmRidge">
+      <g transform="translate(405 275)">
+        <polygon class="hm-marker-primary-fill" points="-8,6 8,6 0,-10"/>
+        <line class="hm-marker-primary" x1="0" y1="-10" x2="0" y2="-18"/>
+        <polygon class="hm-emerald-accent" points="0,-18 8,-16 0,-13"/>
+      </g>
+      <path class="hm-connector-primary" d="M 408 264 Q 430 230 455 190"/>
+      <circle class="hm-connector-end" cx="408" cy="264" r="1.4"/>
+      <text class="hm-label-primary-sub" x="455" y="172" text-anchor="end" data-i18n="map.s2">STEG 02 · STRATEGI</text>
+      <text class="hm-label-primary" x="455" y="188" text-anchor="end" data-i18n="map.ridge">Roadmap-åsen</text>
+    </g>
+
+    <g class="hm-stop" id="jmSwamp">
+      <g transform="translate(295 385)">
+        <path class="hm-marker-fill" d="M 0 0 Q 4 -4 0 -6 Q -5 -6 -5 0 Q -5 5 1 5 Q 7 5 7 -1"/>
+      </g>
+      <path class="hm-connector" d="M 290 378 Q 282 370 272 360"/>
+      <circle class="hm-connector-end" cx="290" cy="378" r="1.2"/>
+      <text class="hm-label-waypoint" x="308" y="354" text-anchor="end" data-i18n="map.swamp">Integrationsträsket</text>
+    </g>
+
+    <g class="hm-stop" id="jmValley">
+      <g transform="translate(125 410)">
+        <rect class="hm-marker-primary-fill" x="-7" y="-3" width="14" height="8"/>
+        <polygon class="hm-marker-primary-fill" points="-8,-3 8,-3 0,-11"/>
+        <rect fill="var(--forest)" x="-1.5" y="-1" width="3" height="6"/>
+        <path class="hm-marker-primary" d="M 5 -11 Q 6 -15 4 -17"/>
+        <circle class="hm-emerald-accent" cx="0" cy="-14" r="1.5"/>
+      </g>
+      <path class="hm-connector-primary" d="M 120 402 Q 95 380 90 348"/>
+      <circle class="hm-connector-end" cx="120" cy="402" r="1.4"/>
+      <text class="hm-label-primary-sub" x="22" y="330" text-anchor="start" data-i18n="map.s3">STEG 03 · INTERIM</text>
+      <text class="hm-label-primary" x="22" y="346" text-anchor="start" data-i18n="map.valley">Leveransdalen</text>
+    </g>
+
+    <g class="hm-stop" id="jmSea">
+      <g transform="translate(410 450)">
+        <line class="hm-marker" x1="0" y1="-7" x2="0" y2="7"/>
+        <path class="hm-marker" d="M -5 7 Q 0 9 5 7"/>
+        <line class="hm-marker" x1="-4" y1="-3" x2="4" y2="-3"/>
+        <circle class="hm-marker-fill" cx="0" cy="-8" r="1.8"/>
+      </g>
+      <path class="hm-connector" d="M 420 445 Q 420 420 415 400"/>
+      <circle class="hm-connector-end" cx="420" cy="445" r="1.2"/>
+      <text class="hm-label-waypoint" x="415" y="398" text-anchor="middle" data-i18n="map.sea">Lättnadens hav</text>
+    </g>
+
+    <g transform="translate(460 55)">
+      <circle class="hm-compass-ring" r="16"/>
+      <polygon class="hm-compass-needle-n" points="0,-13 -3,0 3,0"/>
+      <polygon class="hm-compass-needle-s" points="0,13 -3,0 3,0"/>
+      <line x1="-13" y1="0" x2="-10" y2="0" stroke="rgba(27,74,34,.3)" stroke-width="1"/>
+      <line x1="13" y1="0" x2="10" y2="0" stroke="rgba(27,74,34,.3)" stroke-width="1"/>
+      <text class="hm-compass-letter" x="0" y="-20" text-anchor="middle">N</text>
+    </g>
+
+    <g transform="translate(30 478)">
+      <rect class="hm-scale-fill" x="0" y="0" width="20" height="4"/>
+      <rect class="hm-scale-bar" x="20" y="0" width="20" height="4"/>
+      <rect class="hm-scale-fill" x="40" y="0" width="20" height="4"/>
+      <text class="hm-scale-label" x="0" y="-5">0</text>
+      <text class="hm-scale-label" x="56" y="-5" data-i18n="map.months">12 MÅNADER</text>
+    </g>
+
+    <g class="hm-diamond-group" id="jmGem" transform="translate(410 450)">
+      <circle class="hm-diamond-glow" cx="0" cy="0" r="10"/>
+      <ellipse cx="0" cy="7" rx="4" ry="1" fill="rgba(10,22,40,.2)"/>
+      <polygon points="0,-6 6,0 0,6 -6,0" fill="var(--emerald)" stroke="var(--forest)" stroke-width="1" stroke-linejoin="round"/>
+      <polygon points="0,-4 2.5,0 0,1.5 -2.5,0" fill="var(--emerald-bright)" opacity=".7"/>
+    </g>
+
+  </svg>
+<button type="button" class="film-button" aria-label="Pausa animationen" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+<div class="world-steps"><button type="button"><i>1</i><span data-i18n="world.s1">Bedömning</span></button><button type="button"><i>2</i><span data-i18n="world.s2">Strategi</span></button><button type="button"><i>3</i><span data-i18n="world.s3">Interim</span></button><button type="button"><i>4</i><span data-i18n="world.s4">I ordning</span></button></div>
+</div>
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="problem">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.why.eyebrow">När samtalet börjar</span>
+<h2 class="display"><span data-i18n="str.why.h2.1">Anledningen är sällan en kris.</span> <em data-i18n="str.why.h2.2">Det är ackumulerad osäkerhet.</em></h2>
+<p class="section-lede" data-i18n="str.why.lede">De flesta företag som anlitar oss behöver inte brandsläckning. De har ett tystare problem: IT växte fram för att matcha verksamheten som den var, och ingen har tagit ett steg tillbaka för att kontrollera om den fortfarande passar dit verksamheten är på väg.</p>
+
+<div class="threat-grid" style="margin-top:3rem">
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t1.label">Startpunkt 01 · Styrelsen frågar</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t1.body">Du får frågor som IT inte kan besvara fullt ut. "Är vi tillräckligt säkra?" "Vad är vår molnstrategi?" "Varför lägger vi X?" — utan en oberoende syn låter svaren defensiva.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t2.label">Startpunkt 02 · Organisk drift</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t2.body">System har lagts till över åren, varje av goda skäl. Nu har ingen den fullständiga kartan. Integrationer är ojämna, ägarskapet är oklart och teamet drivs på institutionellt minne.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t3.label">Startpunkt 03 · Succession eller glapp</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t3.body">Er IT-chef slutar, går på tjänstledighet, byter roll eller så har ni varit utan en sådan. Sex månader utan seniort IT-ledarskap får snabba konsekvenser.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t4.label">Startpunkt 04 · Tillväxt som sprungit ifrån setupen</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t4.body">Ni har växt ifrån den IT ni byggde för ett tidigare skede. Det som fungerade med 50 personer fungerar inte med 200. System, team och styrning behöver alla komma ikapp.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t5.label">Startpunkt 05 · Revision eller regelverkshändelse</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t5.body">Något har avslöjat luckor. Eller så är ni på väg in i en revision, certifiering eller investerargranskning och inser att huset inte riktigt är i ordning.</p>
+</div>
+
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="uses" id="assessment">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.a.eyebrow">Steg 01 · Oberoende IT-bedömning</span>
+<h2 class="display"><span data-i18n="str.a.h2.1">Den verkliga utgångspunkten.</span> <em data-i18n="str.a.h2.2">En tydlig bild av var ni står.</em></h2>
+<p class="section-lede" data-i18n="str.a.lede">De flesta IT-bedömningar stannar vid tekniken. Vår tittar på tre dimensioner samtidigt — systemen ni driver, hur er data och organisation är strukturerad, och om teamet ni har kan driva den framtid ni behöver. Utfallet är inget protokoll. Det är en karta från där ni är till där ni behöver vara, med gapet mellan dem tydligt uttalat.</p>
+
+<h3 class="sub-section-head" data-i18n="str.a.dim.head">De tre dimensionerna</h3>
+<p class="sub-section-lede" data-i18n="str.a.dim.lede">Varje dimension får samma behandling: vi fastställer nuläget, definierar målbilden baserat på er affärstrajektoria, och identifierar sedan gapet och vad som krävs för att stänga det.</p>
+
+<div class="uses-grid stagger" style="margin-top:2rem">
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.a.d1.num">01</div>
+<h3 class="use-title" data-i18n="str.a.d1.title">Teknik</h3>
+<p class="use-subtitle" data-i18n="str.a.d1.subtitle">Vad ni kör, och hur bra det funkar.</p>
+<p class="use-body" data-i18n="str.a.d1.body">Systemen, infrastrukturen och säkerhetsställningen som driver er verksamhet idag. Inklusive de delar ingen pratar om — utgående servrar, integrationer som hålls ihop av skript, leverantörsavtal som ingen har omförhandlat på tre år.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.a.d1.b1">Infrastruktur och molnställning — vad som körs var, och varför</li>
+<li data-i18n="str.a.d1.b2">Applikationslandskap och teknisk skuld</li>
+<li data-i18n="str.a.d1.b3">Integrationsarkitektur och dataflöden mellan system</li>
+<li data-i18n="str.a.d1.b4">Säkerhetsställning och kända sårbarheter</li>
+<li data-i18n="str.a.d1.b5">Leverantörsstack, avtal och förnyelseexponering</li>
+<li data-i18n="str.a.d1.b6">Utgående system och uppgraderingsvägar</li>
+<li data-i18n="str.a.d1.b7">Katastrofåterställning och beredskap för verksamhetskontinuitet</li>
+</ul>
+<p class="use-typical" data-i18n="str.a.d1.typical">Typiska slutsatser: två till fyra system som ingen granskat på åratal, en leverantörsinlåsning man glömt bort, och en säkerhetslucka som stått på "det där borde vi fixa"-listan sedan någon slutade för tre år sedan.</p>
+</details>
+</div>
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.a.d2.num">02</div>
+<h3 class="use-title" data-i18n="str.a.d2.title">Data &amp; organisation</h3>
+<p class="use-subtitle" data-i18n="str.a.d2.subtitle">Hur information rör sig, och var den bor.</p>
+<p class="use-body" data-i18n="str.a.d2.body">Var er information faktiskt bor, hur den rör sig mellan system, och om den strukturen fortfarande passar hur er verksamhet fungerar idag. Den svåraste dimensionen att se inifrån, eftersom de som står närmast den också byggde den.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.a.d2.b1">Systems of record — är det tydligt var den kanoniska datan finns?</li>
+<li data-i18n="str.a.d2.b2">Dataflöde och integrationsmönster mellan system</li>
+<li data-i18n="str.a.d2.b3">Duplikation, inkonsekvens och manuell avstämning</li>
+<li data-i18n="str.a.d2.b4">Master data-hantering och styrning</li>
+<li data-i18n="str.a.d2.b5">Process- och datasamstämmighet — matchar strukturen hur arbetet faktiskt utförs?</li>
+<li data-i18n="str.a.d2.b6">Rapporteringstillförlitlighet och tydlighet kring source-of-truth</li>
+<li data-i18n="str.a.d2.b7">Dataägarskap, åtkomst och regelefterlevnad</li>
+</ul>
+<p class="use-typical" data-i18n="str.a.d2.typical">Typiska slutsatser: tre kopior av kundlistan, två systems of record som konkurrerar om samma data, och en rapporteringspipeline som tyst går sönder när någon byter namn på ett fält. Datan är sällan fel. Den är bara inte organiserad för hur verksamheten fungerar nu.</p>
+</details>
+</div>
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.a.d3.num">03</div>
+<h3 class="use-title" data-i18n="str.a.d3.title">Team &amp; kompetens</h3>
+<p class="use-subtitle" data-i18n="str.a.d3.subtitle">Om teamet kan köra vidare med det ni har, och det ni kommer att behöva framöver.</p>
+<p class="use-body" data-i18n="str.a.d3.body">Roller och kompetenser — inte prestationsbedömningar. Kan teamet ni har driva nuvarande setup väl? Viktigare: kan det driva det ni är på väg mot? Luckor här tar vanligtvis längre tid att stänga än tekniska luckor, vilket är varför vi lyfter fram dem tidigt.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.a.d3.b1">Nuvarande roller, ansvar och rapporteringsstruktur</li>
+<li data-i18n="str.a.d3.b2">Kompetenstäckning mot nulägets krav</li>
+<li data-i18n="str.a.d3.b3">Kompetenstäckning mot framtidens krav</li>
+<li data-i18n="str.a.d3.b4">Underkapacitet, övertilltro till enskilda individer och nyckelpersonsrisk</li>
+<li data-i18n="str.a.d3.b5">Outsourcingbalans — vad som är externt som borde vara internt, och tvärtom</li>
+<li data-i18n="str.a.d3.b6">Rekryteringsbehov och realistisk tillsättningstid</li>
+<li data-i18n="str.a.d3.b7">Utbildning, kompetensutveckling och möjligheter för ledarskapsutveckling</li>
+</ul>
+<p class="use-note" data-i18n="str.a.d3.note">Vi talar om roller och kompetenser, aldrig om individuell prestation. Bedömningsrapporten pekar ut luckor i organisationsstrukturen, inte namn i teamet.</p>
+<p class="use-typical" data-i18n="str.a.d3.typical">Typiska slutsatser: två saknade roller som borde finnas, en roll som är för bred för en person, och en successionsrisk ingen har planerat för. Målbilden kräver vanligtvis en eller två seniora rekryteringar som företaget inte har budgeterat för än.</p>
+</details>
+</div>
+
+</div>
+
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.a.target.head">Hur vi fastställer "där ni behöver vara"</summary>
+<p class="sub-section-lede" data-i18n="str.a.target.lede">"Där ni behöver vara" är ingen teoretisk mognadsmodell. Den härleds från tre specifika ingångar:</p>
+
+<div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
+<div class="target-card">
+<div class="target-num" data-i18n="str.a.t1.num">01</div>
+<h4 class="target-title" data-i18n="str.a.t1.title">Er affärstrajektoria</h4>
+<p class="target-body" data-i18n="str.a.t1.body">Tillväxtplaner, regulatoriska krav, M&amp;A-aktivitet, inträde på nya marknader. Vad verksamheten kommer att kräva av IT om 2–3 år.</p>
+</div>
+<div class="target-card">
+<div class="target-num" data-i18n="str.a.t2.num">02</div>
+<h4 class="target-title" data-i18n="str.a.t2.title">Branschriktmärken, selektivt</h4>
+<p class="target-body" data-i18n="str.a.t2.body">Vad jämförbara företag i ert skede vanligtvis har funnit nödvändigt. Används där det är användbart, ignoreras där det inte är det.</p>
+</div>
+<div class="target-card">
+<div class="target-num" data-i18n="str.a.t3.num">03</div>
+<h4 class="target-title" data-i18n="str.a.t3.title">Det bedömningen lyfter fram</h4>
+<p class="target-body" data-i18n="str.a.t3.body">Utmaningar och risker som bara blir synliga under själva uppdraget — de som ingen flaggade eftersom ingen tagit ett steg tillbaka för att se efter.</p>
+</div>
+</div>
+</details>
+<details class="more sub"><summary data-i18n="str.a.shape.head">Uppdragets form</summary>
+<p class="sub-section-lede" data-i18n="str.a.shape.lede">Längden beror på komplexitet, inte på en fast mall. Vi scopar efter ett första samtal — nedan är typiska intervall:</p>
+
+<div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
+<div class="target-card">
+<div class="target-label" data-i18n="str.a.s1.label">Fokuserad</div>
+<p class="target-duration" data-i18n="str.a.s1.duration">3–5 dagar</p>
+<p class="target-body" data-i18n="str.a.s1.body">Företag ~20–50 personer, en enhet, enkelt IT-landskap. Leverans: komprimerad slutrapport, prioriterad lucklista, sammanfattning för ledning.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.a.s2.label">Standard</div>
+<p class="target-duration" data-i18n="str.a.s2.duration">1–2 veckor</p>
+<p class="target-body" data-i18n="str.a.s2.body">Företag ~50–200 personer, måttlig komplexitet, vissa reglerade processer. Leverans: full tredimensionsrapport, målbildsprofil, prioriterad Roadmap, presentation redo för styrelsen.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.a.s3.label">Komplex</div>
+<p class="target-duration" data-i18n="str.a.s3.duration">3–4 veckor</p>
+<p class="target-body" data-i18n="str.a.s3.body">Företag 200+, flera enheter, reglerade eller flerbolagsmiljöer. Leverans: full tredimensionsrapport, detaljerad gapanalys, investeringsram, ledningsmässiga och operativa leveranser.</p>
+</div>
+</div>
+</details>
+<details class="more sub"><summary data-i18n="str.a.deliv.head">Vad ni får med er</summary>
+<ul class="use-list" style="max-width:680px;margin-top:1rem">
+<li data-i18n="str.a.deliv.b1">Nulägesbild över alla tre dimensioner</li>
+<li data-i18n="str.a.deliv.b2">Målbildsdefinition baserad på er affärstrajektoria</li>
+<li data-i18n="str.a.deliv.b3">Gapanalys, prioriterad efter genomslag och genomförbarhet</li>
+<li data-i18n="str.a.deliv.b4">Riskregister — vad som är mest exponerat, vad som behöver uppmärksamhet först</li>
+<li data-i18n="str.a.deliv.b5">Slutrapport för ledning — skriven för en styrelse</li>
+<li data-i18n="str.a.deliv.b6">Valfritt: styrelsepresentation levererad av oss, om det är användbart</li>
+</ul>
+</details>
+<details class="more sub"><summary data-i18n="str.a.next.head">Vad som händer sen</summary>
+<p class="section-lede" data-i18n="str.a.next.body">Ungefär hälften av våra bedömningskunder tar slutsatserna och genomför internt. Ungefär en tredjedel går vidare till ett Strategi &amp; Roadmap-uppdrag för att planera förändringarna på djupet. En mindre grupp tar in oss direkt som Interim IT-chef för att leverera. Det finns ingen merförsäljning inbyggd i processen.</p>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.assess">Det svåraste samtalet i en bedömning handlar nästan alltid om teamet, inte tekniken. System kan bytas ut; organisationsstrukturer kan inte, åtminstone inte snabbt. Vi lyfter fram kompetensluckor tidigt i uppdraget — inte vid slutrapporteringen — så att ledningen har tid att tänka innan rapporten landar.</span></div>
+
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="uses" id="strategy-roadmap">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.s.eyebrow">Steg 02 · IT-strategi &amp; Roadmap</span>
+<h2 class="display"><span data-i18n="str.s.h2.1">Planen som överlever</span> <em data-i18n="str.s.h2.2">kontakt med verkligheten.</em></h2>
+<p class="section-lede" data-i18n="str.s.lede">De flesta IT-strategidokument är presentationer som nickas åt en gång och ställs undan. En användbar strategi är annorlunda: specifik om vad som ändras och när, tydlig med vad det kostar och vem som gör det, och strukturerad så att en ny CFO eller IT-chef kan plocka upp den efter två år och fortfarande genomföra den. Byggd för att överleva den som beställde den.</p>
+
+<h3 class="sub-section-head" data-i18n="str.s.blocks.head">Vad strategin täcker</h3>
+<p class="sub-section-lede" data-i18n="str.s.blocks.lede">Samma disciplin som Bedömningen: tre likvärdiga dimensioner. Själva planen. Personerna som ska leverera den. Investeringsunderlaget som gör den genomförbar.</p>
+
+<div class="uses-grid stagger" style="margin-top:2rem">
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.s.b1.num">01</div>
+<h3 class="use-title" data-i18n="str.s.b1.title">Planen</h3>
+<p class="use-subtitle" data-i18n="str.s.b1.subtitle">Vad som ändras, i vilken ordning, och varför.</p>
+<p class="use-body" data-i18n="str.s.b1.body">Konkret teknisk och arkitektonisk riktning. Inte "vi borde modernisera vår infrastruktur" — specifikt vilka system som ändras, vilka som stannar, vad som ersätter vad, och i vilken ordning.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.s.b1.l1">Target operating model för IT — hur funktionen bör vara strukturerad om 2–3 år</li>
+<li data-i18n="str.s.b1.l2">System- och applikationsstrategi — vad som stannar, vad som ändras, vad som ersätts, och när</li>
+<li data-i18n="str.s.b1.l3">Datastrategi — informationsarkitektur, master data, integrationsmönster</li>
+<li data-i18n="str.s.b1.l4">Infrastruktur och molnställning — datalagringsplats, katastrofåterställning, nätverkstrategi</li>
+<li data-i18n="str.s.b1.l5">Säkerhets- och regelefterlevnadsbana — var läget behöver vara, när, mot vilket ramverk</li>
+<li data-i18n="str.s.b1.l6">Sekvensering och beroenden — vilka förändringar som låser upp andra, vilka som inte kan ske förrän något annat är klart</li>
+</ul>
+<p class="use-typical" data-i18n="str.s.b1.typical">En riktig Roadmap säger vad du ska göra i Q1, Q2, Q3, och varför. En användbar säger också vad du ska sluta göra — projekten och avtalen som var försvarbara för fem år sedan men inte längre är det.</p>
+</details>
+</div>
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.s.b2.num">02</div>
+<h3 class="use-title" data-i18n="str.s.b2.title">Personerna</h3>
+<p class="use-subtitle" data-i18n="str.s.b2.subtitle">Vem som levererar, och hur de formas för att göra det.</p>
+<p class="use-body" data-i18n="str.s.b2.body">Varje strategi behöver människor som genomför den. De flesta strategidokument viftar bara bort detta. Vår är uttalad: vilka kompetenser ni behöver, när, om de ska rekryteras, utbildas eller outsourcas, och hur organisationsstrukturen ser ut vid varje steg i planen.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.s.b2.l1">Kompetens-Roadmap — vilka färdigheter och roller som behövs, och när</li>
+<li data-i18n="str.s.b2.l2">Rekryteringsordning — vilka roller som ska tillsättas först, vilken senioritet, realistisk tillsättningstid</li>
+<li data-i18n="str.s.b2.l3">Utbildning och kompetensutveckling — där intern utveckling stänger luckor snabbare än rekrytering</li>
+<li data-i18n="str.s.b2.l4">Outsourcingstrategi — vad som förblir externt, vad som tas in internt, och varför</li>
+<li data-i18n="str.s.b2.l5">Organisationsutveckling — hur IT-funktionen omformas över den fleråriga planen</li>
+<li data-i18n="str.s.b2.l6">Ledarskapssuccession — kontinuitetsplanering för kritiska roller</li>
+</ul>
+<p class="use-typical" data-i18n="str.s.b2.typical">En strategi som kräver fem seniora rekryteringar år ett är antingen fel eller underfinansierad. Vi modellerar en realistisk rekryteringstakt och justerar planens sekvensering därefter.</p>
+</details>
+</div>
+
+<div class="use-card">
+<div class="use-num" data-i18n="str.s.b3.num">03</div>
+<h3 class="use-title" data-i18n="str.s.b3.title">Investeringen</h3>
+<p class="use-subtitle" data-i18n="str.s.b3.subtitle">Vad det kostar, över vilken tidslinje, och hur det försvaras.</p>
+<p class="use-body" data-i18n="str.s.b3.body">Strategi utan en trovärdig budget är ambition. Vi bygger fleråriga investeringsplaner som översätter Roadmappen till årlig utgift, uppdelad i kategorier som en CFO faktiskt kan arbeta med — och paketerad i ett business case som en styrelse kan godkänna.</p>
+<details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
+<ul class="use-list">
+<li data-i18n="str.s.b3.l1">Flerårig investeringsplan — CapEx- och OpEx-modellering år för år</li>
+<li data-i18n="str.s.b3.l2">Kategoriserad utgift — infrastruktur, licenser, personal, tjänster, projekt</li>
+<li data-i18n="str.s.b3.l3">Prioriteringsramverk — vad som finansieras först om budgeten skärs ned med 20 %</li>
+<li data-i18n="str.s.b3.l4">Riskregister — genomförandrisker och åtgärdsstrategi</li>
+<li data-i18n="str.s.b3.l5">Business case-artefakter — material för styrelse- och ledningsgodkännande</li>
+<li data-i18n="str.s.b3.l6">Styrningsmodell — hur beslut fattas medan planen genomförs</li>
+</ul>
+<p class="use-typical" data-i18n="str.s.b3.typical">Investeringsunderlaget måste fungera på två nivåer: det totala fleråriga åtagandet, och varje enskild årsskiva för sig. Båda ska kunna försvaras i ett styrelserum utan resten av presentationen.</p>
+</details>
+</div>
+
+</div>
+
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.s.seq.head">Fristående eller i sekvens</summary>
+<p class="section-lede" data-i18n="str.s.seq.body">Om ni har gjort vår Bedömning går Strategi &amp; Roadmap snabbare — vanligtvis 1–2 veckor — eftersom nulägesbilden redan är byggd och överenskommen. Om ni kommer in direkt, eller om ert nuläge redan är väl förstått internt, kan vi börja direkt med strategiarbetet i ett 2–4-veckorsuppdrag. Båda vägarna ger samma slutleveranser.</p>
+</details>
+<details class="more sub"><summary data-i18n="str.s.deliv.head">Vad ni får med er</summary>
+<ul class="use-list" style="max-width:680px;margin-top:1rem">
+<li data-i18n="str.s.deliv.b1">Flerårig IT-Roadmap, sekvenserad och beroendekartlagd</li>
+<li data-i18n="str.s.deliv.b2">Target operating model och organisationsutvecklingsplan</li>
+<li data-i18n="str.s.deliv.b3">Data- och systemarkitektur — nuläge och målbild</li>
+<li data-i18n="str.s.deliv.b4">Flerårig investeringsplan med CapEx/OpEx-uppdelning</li>
+<li data-i18n="str.s.deliv.b5">Prioriterat riskregister med åtgärdsstrategi</li>
+<li data-i18n="str.s.deliv.b6">Business case och presentationsmaterial redo för styrelsen</li>
+</ul>
+</details>
+<details class="more sub"><summary data-i18n="str.s.next.head">Vad som händer sen</summary>
+<p class="section-lede" data-i18n="str.s.next.body">De flesta kunder genomför Roadmappen internt — det är avsikten. Vissa ber oss stanna som Interim IT-chef för att leverera de första faserna, särskilt när planen är beroende av seniort ledarskap som företaget ännu inte har. Båda vägarna fungerar. Strategin är er oavsett.</p>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.strategy">En Roadmap som säger till om saker ni bör sluta göra är värd mer än en som bara lägger till. Varje IT-strategi ärver fem år gamla projekt som överlevt för att ingen ville ha argumentationen. Vi inkluderar slopa-listan uttryckligen. Vissa kunder säger att det är den mest användbara sidan i dokumentet.</span></div>
+
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="rollout" id="interim">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.i.eyebrow">Steg 03 · Interim IT-chef</span>
+<h2 class="display"><span data-i18n="str.i.h2.1">När planen behöver</span> <em data-i18n="str.i.h2.2">någon som kör den.</em></h2>
+<p class="section-lede" data-i18n="str.i.lede">Vissa uppdrag slutar inte vid strategidokumentet. Ibland är planen beroende av seniort IT-ledarskap som företaget inte har just nu — under en övergång, en tillväxtfas eller en period mellan permanenta anställningar. När så är fallet stannar vi som Interim IT-chef: integrerade i ledningsgruppen, ansvariga för resultaten och med en tydlig överlämningsväg till den som tar över permanent.</p>
+
+<h3 class="sub-section-head" data-i18n="str.i.sit.head">Typiska situationer</h3>
+<p class="sub-section-lede" data-i18n="str.i.sit.lede">Interimsuppdrag är inte teoretiska. Nedan är de fyra situationer som driver de flesta — oftast i kombination, sällan isolerade.</p>
+
+<div class="uses-grid stagger" style="margin-top:2rem;grid-template-columns:repeat(2,1fr)">
+<div class="use-card">
+<div class="use-num" data-i18n="str.i.s1.num">01</div>
+<h3 class="use-title" data-i18n="str.i.s1.title">Successionsglapp</h3>
+<p class="use-body" data-i18n="str.i.s1.body">Er IT-chef har slutat, är på väg att sluta, eller har bytt roll. Ni behöver seniort stöd medan ni rekryterar en permanent ersättare — eller medan ni avgör om rollen ska behålla samma form.</p>
+</div>
+<div class="use-card">
+<div class="use-num" data-i18n="str.i.s2.num">02</div>
+<h3 class="use-title" data-i18n="str.i.s2.title">Övergång eller omstrukturering</h3>
+<p class="use-body" data-i18n="str.i.s2.body">Ett förvärv, en omorganisation eller en systemmigrering pågår. Det nuvarande teamet behöver ledningsmässigt stöd under övergången, även om den långsiktiga strukturen redan är tydlig.</p>
+</div>
+<div class="use-card">
+<div class="use-num" data-i18n="str.i.s3.num">03</div>
+<h3 class="use-title" data-i18n="str.i.s3.title">Tillväxtfas</h3>
+<p class="use-body" data-i18n="str.i.s3.body">Företaget har växt ifrån det IT-ledarskap det hade. Ni behöver någon som arbetar på chefsnivå nu, medan ni räknar ut hur en permanent rekrytering ska se ut — ofta en annan roll än den som fanns tidigare.</p>
+</div>
+<div class="use-card">
+<div class="use-num" data-i18n="str.i.s4.num">04</div>
+<h3 class="use-title" data-i18n="str.i.s4.title">Roadmap-genomförande</h3>
+<p class="use-body" data-i18n="str.i.s4.body">Ni har byggt en strategi (med oss eller internt) och de tidiga faserna kräver seniort oversight som nuvarande team inte kan ge. Interimsuppdraget sträcker sig över de första 6–12 månaderna av genomförandet.</p>
+</div>
+</div>
+
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.i.shape.head">Hur uppdraget körs</summary>
+<div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.sh1.label">Deltid</div>
+<p class="target-duration" data-i18n="str.i.sh1.duration">2–3 dagar per vecka, löpande</p>
+<p class="target-body" data-i18n="str.i.sh1.body">För företag som behöver chefsnivå-närvaro utan ett heltidsåtagande.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.sh2.label">Heltid</div>
+<p class="target-duration" data-i18n="str.i.sh2.duration">6–18 månader, med överlämning</p>
+<p class="target-body" data-i18n="str.i.sh2.body">För successionsglapp, aktiva övergångar eller Roadmap-genomförandefaser.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.sh3.label">Rådgivande</div>
+<p class="target-duration" data-i18n="str.i.sh3.duration">1–2 dagar per månad</p>
+<p class="target-body" data-i18n="str.i.sh3.body">För företag med stark daglig IT-ledning men som behöver seniort oberoende oversight.</p>
+</div>
+</div>
+</details>
+<details class="more sub"><summary data-i18n="str.i.arc.head">Uppdragets förlopp</summary>
+<div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.a1.label">Vecka 1–2 · Upptäckt &amp; bedömning</div>
+<p class="target-body" data-i18n="str.i.a1.body">Integrera med teamet. Förstå nuläget, aktiva frågor, intressentdynamik. Identifiera de första tre sakerna som är värda att åtgärda.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.a2.label">Månad 1 · Quick wins &amp; stabilisering</div>
+<p class="target-body" data-i18n="str.i.a2.body">Röj undan de mest synliga driftsfrågorna. Etablera takt med ledning och styrning. Bygg förtroende med teamet innan större förändringar efterfrågas.</p>
+</div>
+<div class="target-card">
+<div class="target-label" data-i18n="str.i.a3.label">Löpande · Strategisk leverans</div>
+<p class="target-body" data-i18n="str.i.a3.body">Genomför enligt Roadmappen, justera efter vad verkligheten kräver. Förbered organisationen — och själva rollen — för en permanent rekrytering när tiden är rätt.</p>
+</div>
+</div>
+</details>
+<details class="more sub"><summary data-i18n="str.i.not.head">Vad detta inte är</summary>
+<p class="section-lede" data-i18n="str.i.not.body">Vi är inte ett bemanningsföretag. Vi placerar inte IT-konsulter. Ett Interim IT-chef-uppdrag är en senior konsultrelation med integrerad närvaro — inte personaluthyrning in i er organisationsstruktur. Det innebär längre scopingsamtal i förväg, genuina passningskontroller åt båda håll, och en riktig överlämningsplan. Det innebär också att vi inte tar varje uppdrag som erbjuds.</p>
+</details>
+<details class="more sub"><summary data-i18n="str.i.end.head">Uppdragets slut</summary>
+<p class="section-lede" data-i18n="str.i.end.body">Interimsuppdrag slutar på ett av tre sätt: den permanenta anställningen kommer på plats och vi lämnar över; omfattningen smalnar till rådgivning när det nya teamet stabiliseras; eller så utvecklas den ursprungliga planen och vi scopar en ny uppdragsform tillsammans. Avsikten från dag ett är en ren överlämning — inte en öppen förlängning.</p>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.interim">"Permanenta" IT-chefsrekryteringar tar 6–9 månader i snitt på den nordiska marknaden just nu, ibland längre. Det är det glapp som interimsuppdrag finns för att täcka — inte en månad, inte två. Om ni planerar succession, börja interimssamtalet innan nuvarande chef säger upp sig, inte efter.</span></div>
+
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="uses" id="how-used">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.u.eyebrow">Hur kunder faktiskt använder detta</span>
+<h2 class="display"><span data-i18n="str.u.h2.1">Tre steg.</span> <em data-i18n="str.u.h2.2">Välj var du börjar.</em></h2>
+<p class="section-lede" data-i18n="str.u.lede">De tre stegen är designade att sekvenseras — Bedömning lyfter fram vad som behöver förändras, Strategi planerar förändringarna, Interim levererar dem. I praktiken gör de flesta kunder inte alla tre. Strukturen finns för att ge dig en tydlig ingång utan att binda dig till en väg du inte har valt ännu.</p>
+
+<div class="uses-grid stagger" style="margin-top:2rem">
+<div class="use-card">
+<div class="use-num" data-i18n="str.u.p1.num">Väg 01</div>
+<h3 class="use-title" data-i18n="str.u.p1.title">Endast Bedömning</h3>
+<p class="use-subtitle" data-i18n="str.u.p1.subtitle">Ungefär hälften av kunderna.</p>
+<p class="use-body" data-i18n="str.u.p1.body">En tydlig, oberoende bild av var IT-funktionen står, var den behöver vara, och vad som krävs för att stänga gapet. Vissa kunder tar slutsatserna och genomför internt med sitt befintliga team. Vissa delar rapporten med sin styrelse och återkommer efter sex månader. Vissa lägger den medvetet åt sidan eftersom bedömningen lyft fram större frågor först.</p>
+</div>
+<div class="use-card">
+<div class="use-num" data-i18n="str.u.p2.num">Väg 02</div>
+<h3 class="use-title" data-i18n="str.u.p2.title">Bedömning → Strategi</h3>
+<p class="use-subtitle" data-i18n="str.u.p2.subtitle">Ungefär en tredjedel.</p>
+<p class="use-body" data-i18n="str.u.p2.body">Bedömningen lyfter fram problemets form; strategiuppdraget gör det till en plan med sekvensering, investering och kompetens-Roadmap. Genomförandet stannar internt. Vi har ibland granskat genomförandet vid 6-månaders intervall; det är valfritt och separat.</p>
+</div>
+<div class="use-card">
+<div class="use-num" data-i18n="str.u.p3.num">Väg 03</div>
+<h3 class="use-title" data-i18n="str.u.p3.title">Full sekvens, eller direkt till Interim</h3>
+<p class="use-subtitle" data-i18n="str.u.p3.subtitle">Resterande kunder.</p>
+<p class="use-body" data-i18n="str.u.p3.body">Antingen hela resan — bedömning, strategi, interimsleverans — eller ett direkt uppdrag eftersom företaget redan vet vad det behöver. Dessa är längre relationer, vanligtvis 12+ månader totalt över stegen.</p>
+</div>
+</div>
+
+<h3 class="sub-section-head" data-i18n="str.u.diff.head">Hur detta skiljer sig</h3>
+<p class="section-lede" data-i18n="str.u.diff.body">De flesta konsultfirmors uppdragsmodeller är merförsäljningsstegar. Vår är inte det — vi får mer intäkt per kund när de anlitar oss över flera steg, men vi får bättre uppdrag när kunder bara gör de steg de faktiskt behöver. Ibland är det bästa utfallet av en Bedömning en tydlig rapport, ett styrelsesamtal, och inget mer. Det är ett framgångsrikt uppdrag.</p>
+
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.usage">Konsultbranschens favorittrick är att få slutet på ett uppdrag att kännas som början på ett samtal om nästa. Vi försöker göra motsatsen: slutet på ett uppdrag ska kännas som en överlämning, inte ett handslag. Kunder som kommer tillbaka ett år senare kommer tillbaka för att något nytt dykt upp, inte för att vi planterat fröet.</span></div>
+
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+
+<section class="final-cta">
+<div class="final-cta-inner">
+<span class="eyebrow" data-i18n="str.cta.eyebrow">Redo när du är</span>
+<h2 class="display"><span data-i18n="str.cta.h2.1">Börja där du är.</span> <em data-i18n="str.cta.h2.2">Vi möter dig där.</em></h2>
+<p data-i18n="str.cta.lede">De flesta uppdrag börjar med ett 30-minuters introduktionssamtal — ingen förbindelse, inget säljmaterial. Du berättar vad som ligger bakom samtalet, vi berättar vilket steg som är rimligt och hur ett realistiskt uppdrag skulle se ut. Ibland är svaret "ni behöver oss inte än". Det är också ett användbart utfall.</p>
+<div class="hero-ctas" style="justify-content:center">
+<a class="btn-primary" data-i18n="str.cta.cta1" href="#contact">Boka ett introduktionssamtal<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</a>
+<a class="btn-secondary" data-i18n="str.cta.cta2" data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">Mejla info@mset.se</a>
+</div>
+</div>
+</section>
+<div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
+<section class="faq" id="faq">
+<div class="section-inner">
+<span class="eyebrow" data-i18n="str.f.eyebrow">Sånt du vill veta</span>
+<h2 class="display"><span data-i18n="str.f.h2.1">Frågor kunder ställer</span> <em data-i18n="str.f.h2.2">innan de bestämmer sig.</em></h2>
+
+<div class="faq-list" style="margin-top:2.5rem">
+
+<details class="faq-item">
+<summary data-i18n="str.f.q1.q">Hur skiljer sig er bedömning från en granskning hos en traditionell konsultbyrå?</summary>
+<div class="faq-body"><p data-i18n="str.f.q1.a">Omfattning och oberoende. Vi bedömer teknik, data och team som tre likvärdiga dimensioner — de flesta bedömningar från större byråer stannar vid tekniken eller kör teamfrågan som ett separat och dyrt arbetsspår. Vi är också oberoende i den specifika meningen att vi inte säljer vidare mjukvara, implementerar leverantörsprodukter eller tar emot förmedlingsarvoden. Slutsatserna är opartiska eftersom den kommersiella strukturen gör dem opartiska.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q2.q">Arbetar ni utanför life science?</summary>
+<div class="faq-body"><p data-i18n="str.f.q2.a">Ja. IT-strategiarbetet är branschoberoende — tillväxtföretag, reglerade branscher, konsultverksamhet. Vår djupa expertis ligger inom life science och reglerade sektorer, och den erfarenheten översätts väl till företag med komplex regelefterlevnad, datakänslighet eller koncernstrukturer. Men bedömnings- och strategiramverken gäller för alla företag som växer förbi sin nuvarande IT-setup.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q3.q">Hur konfidentiella är era uppdrag?</summary>
+<div class="faq-body"><p data-i18n="str.f.q3.a">Mycket. Teamdimensionen i en bedömning är genuint känslig — slutsatserna pekar ut förmågeluckor i en organisationsstruktur, inte enskilda personer, men senior ledning behöver ändå hantera dem varsamt. Vi arbetar under signerade sekretessavtal som standard, och våra leveranser är strukturerade så att den råa team-förmågeanalysen kan delas på VD- eller styrelsenivå utan att cirkulera inom IT-funktionen. De flesta kunder håller den fullständiga rapporten i en liten krets.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q4.q">Kan vi kombinera eller fasa tjänsterna annorlunda?</summary>
+<div class="faq-body"><p data-i18n="str.f.q4.a">Ja. Stegen beskrivs sekventiellt men uppdragen är oberoende. Ni kan göra ett fristående strategiuppdrag utan en bedömning, ett interimsuppdrag utan någondera, eller en bedömning följd av en sex månaders paus innan strategiarbetet. Vi scopar varje uppdrag individuellt — inga retainers, inga fasta paket.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q5.q">Hur snabbt kan ni börja?</summary>
+<div class="faq-body"><p data-i18n="str.f.q5.a">För Bedömning: vanligtvis inom 2–3 veckor från signerad scoping, ibland snabbare för fokuserade uppdrag. För Strategi: 2–4 veckors ledtid. För Interim IT-chef: längre — interimsuppdrag kräver ordentliga passningssamtal från bägge håll, så räkna med 4–6 veckor från första samtalet till inbäddad start. Om ni behöver interimsstöd snabbare än så är vi kanske inte rätt val.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q6.q">Hur ser prissättningen ut?</summary>
+<div class="faq-body"><p data-i18n="str.f.q6.a">Bedömning och Strategi &amp; Roadmap är fastpris, vanligtvis femsiffrigt till sexsiffrigt beroende på omfattning. Interim IT-chef går på månatlig retainer baserad på uppdragets form — deltid, heltid eller rådgivande. Vi lämnar specifik offert efter ett introduktionssamtal, inte innan.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q7.q">Finns det en intressekonflikt om ni både gör bedömningen och strategin?</summary>
+<div class="faq-body"><p data-i18n="str.f.q7.a">Vi redogör för detta tydligt i varje uppdrag. En konsultfirma som tjänar på att "hitta problem" har ett incitament att hitta dem. Vårt strukturella svar: bedömningens slutsatser prissätts oberoende, och vi är lika nöjda om en kund inte fortsätter — ungefär hälften gör det inte. Om det inte är tillräckligt betryggande delar vissa kunder upp det: en annan byrå gör bedömningen, vi gör strategin. Det stöder vi uttryckligen.</p></div>
+</details>
+
+<details class="faq-item">
+<summary data-i18n="str.f.q8.q">Tänk om vi inte gillar det bedömningen kommer fram till?</summary>
+<div class="faq-body"><p data-i18n="str.f.q8.a">Kunder tycker ibland att bilden vi lämnar tillbaka är svårare att se på än väntat — vanligtvis på teamdimensionen. Det är själva poängen. Vi levererar slutsatser i ett format som stöder ett riktigt samtal med styrelsen och med IT-funktionen själv, inte som ett burdust dokument som landar och skapar problem. Om slutsatser är genuint omtvistade omarbetar vi analysen med kundens input innan rapporten färdigställs. Målet är riktighet, inte konfrontation.</p></div>
+</details>
+
+</div>
+</div>
+</section>
+
+
+<section class="fs-contact" id="contact">
+<div class="fs-contact-inner">
+<div class="fs-contact-info">
+<p data-i18n="contact.eyebrow" class="fs-eyebrow">Ta kontakt</p>
+<h2 class="fs-title"><span data-i18n="contact.title.1">Låt oss prata om ert</span> <em data-i18n="contact.title.2">nästa projekt.</em></h2>
+<p data-i18n="contact.intro" class="fs-lede">Oavsett om ni planerar en systemvalidering, utforskar AI-möjligheter, behöver en interim IT-ledare eller vill ha en expertens andra åsikt — vi hör gärna från er.</p>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><path d="M10 2a6 6 0 0 0-6 6c0 5 6 10 6 10s6-5 6-10a6 6 0 0 0-6-6z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><circle cx="10" cy="8" fill="currentColor" r="2"/></svg></div><div><p data-i18n="contact.loc.label" class="fs-detail-label">Plats</p><p class="fs-detail-value" data-i18n="contact.loc.value">Skåne, Sverige</p></div></div>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><rect height="12" rx="2" stroke="currentColor" stroke-width="1.5" width="16" x="2" y="4"/><path d="M2 6l8 5 8-5" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div><p data-i18n="contact.email.label" class="fs-detail-label">E-post</p><p class="fs-detail-value"><a data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">info@mset.se</a></p></div></div>
+<div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16" stroke="currentColor" stroke-width="1.2"/></svg></div><div><p data-i18n="contact.web.label" class="fs-detail-label">Webb</p><p class="fs-detail-value"><a href="https://mset.se/">www.mset.se</a></p></div></div>
+</div>
+<div>
+<form action="https://formspree.io/f/xwvalvkj" class="fs-form" id="contactForm" method="POST">
+<input name="_site" type="hidden" value="mset.se"/>
+<input aria-hidden="true" autocomplete="off" class="fs-trap" name="_gotcha" tabindex="-1" type="text"/>
+<div class="fs-row">
+<div class="fs-group"><label data-i18n="form.first-name" for="fname">Förnamn</label><input autocomplete="given-name" id="fname" name="first_name" data-i18n-placeholder="form.ph.first" placeholder="Ditt förnamn" required="" type="text"/></div>
+<div class="fs-group"><label data-i18n="form.last-name" for="lname">Efternamn</label><input autocomplete="family-name" id="lname" name="last_name" data-i18n-placeholder="form.ph.last" placeholder="Ditt efternamn" required="" type="text"/></div>
+</div>
+<div class="fs-row">
+<div class="fs-group"><label data-i18n="form.email" for="email">E-postadress</label><input autocomplete="email" id="email" name="email" data-i18n-placeholder="form.ph.email" placeholder="du@foretag.se" required="" type="email"/></div>
+<div class="fs-group"><label data-i18n="form.company" for="company">Företag</label><input autocomplete="organization" id="company" name="company" data-i18n-placeholder="form.ph.company" placeholder="Valfritt" type="text"/></div>
+</div>
+<div class="fs-group"><label data-i18n="form.interest" for="topic">Jag är intresserad av</label><select id="topic" name="interest" required=""><option data-i18n="form.select" value="">Välj ett ämne...</option><optgroup data-i18n-label="form.grp.consulting" label="Konsulttjänster"><option data-i18n="form.opt.gxp" value="GxP Systems &amp; Validation">GxP-system &amp; validering</option><option data-i18n="form.opt.ai" value="AI Strategy &amp; Implementation">AI-strategi &amp; implementation</option><option data-i18n="form.opt.sec" value="IT Security">IT-säkerhet</option><option data-i18n="form.opt.sat" value="Security Awareness Training">Utbildning i säkerhetsmedvetenhet</option><option data-i18n="form.opt.net" value="Network &amp; WiFi">Nätverk &amp; WiFi</option><option data-i18n="form.opt.strat" selected="" value="IT Strategy &amp; Leadership">IT-strategi &amp; ledarskap</option><option data-i18n="form.opt.interim" value="Interim IT Director">Interim IT-chef</option><option data-i18n="form.opt.assess" value="Independent IT Assessment">Oberoende IT-bedömning</option><option data-i18n="form.opt.other" value="Something else">Något annat</option></optgroup><optgroup data-i18n-label="form.grp.products" label="Produkter"><option data-i18n="form.opt.sign" value="MSET Sign">MSET Sign – elektroniska underskrifter</option><option data-i18n="form.opt.trust" value="MSET Trust">MSET Trust – trust center</option><option data-i18n="form.opt.transcribe" value="MSET Transcribe">MSET Transcribe – transkribering av möten</option></optgroup></select></div>
+<div aria-live="polite" id="pqMount"></div>
+<div class="fs-group"><label data-i18n="form.message" for="message">Ditt meddelande</label><textarea id="message" name="message" data-i18n-placeholder="form.ph.message" placeholder="Berätta lite om ert projekt eller er utmaning..." required=""></textarea></div>
+<button class="fs-submit" type="submit"><span data-i18n="form.send">Skicka meddelande</span></button>
+<p class="fs-note"><span data-i18n="form.notice2">Skickas till MSET via Formspree, som kontrollerar att det inte är skräppost. Vi svarar normalt inom en arbetsdag och använder era uppgifter bara för att svara. Se</span> <a data-i18n="form.notice.link" href="/privacy">integritetspolicyn</a>.</p>
+</form>
+<div class="fs-success" hidden="" id="formSuccess" role="status"><svg aria-hidden="true" height="48" viewBox="0 0 32 32" width="48"><circle cx="16" cy="16" fill="none" r="14" stroke="#7EC389" stroke-width="2"/><path d="M10 16.5 L14 20.5 L22 12" fill="none" stroke="#7EC389" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg><h3 data-i18n="form.success.title">Meddelande mottaget.</h3><p><span data-i18n="form.success.body">Tack, vi svarar normalt inom en arbetsdag. Är det brådskande, mejla</span> <a href="mailto:info@mset.se" data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se">info@mset.se</a>.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="fs-foot">
+<div class="fs-foot-inner">
+<div class="fs-foot-grid">
+<div class="fs-foot-brand">
+<a aria-label="MSET — Kifarkis Nätsäkerhet" class="fs-brand" href="/sv/"><svg aria-hidden="true" focusable="false" viewBox="0 0 72 62"><g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5"><line x1="34" x2="34" y1="2" y2="30"/><line x1="58" x2="34" y1="44" y2="30"/><line x1="10" x2="34" y1="44" y2="30"/></g><g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M34,2 L58,16 L34,30 L10,16 Z"/><path d="M34,30 L58,16 L58,44 L34,58 Z"/><path d="M34,30 L10,16 L10,44 L34,58 Z"/></g><path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"/><path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"/><path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"/><circle cx="40" cy="29" fill="#1B4A22" r="1.2"/><rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"/><path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"/><path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"/><path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"/><line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"/></svg><span class="fs-wm"><span class="fs-word">MSET<span class="fs-dot"></span></span></span></a>
+<p data-i18n="footer.brand.body">Life science-IT och AI-konsulting. Oberoende, hemmastadda i reglerad industri, baserade i Skåne.</p>
+<span data-i18n="footer.tag" class="fs-tag">Säkerhet som en tjänst</span>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col1">Tjänster</h2>
+<ul><li><a data-i18n="footer.services.gxp" href="/sv/gxp">GxP-system</a></li><li><a data-i18n="footer.services.ai" href="/sv/ai">AI-konsulting</a></li><li><a data-i18n="footer.services.sec" href="/sv/#security">IT-säkerhet</a></li><li><a data-i18n="footer.services.sat" href="/sv/sat">Security Awareness Training</a></li><li><a data-i18n="footer.services.strat" href="/sv/strategy" aria-current="page">IT-strategi</a></li></ul>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col.products">Produkter</h2>
+<ul><li><a href="/sv/products#sign">MSET Sign</a></li><li><a href="/sv/products#trust">MSET Trust</a></li><li><a href="/sv/products#transcribe">MSET Transcribe</a></li></ul>
+</div>
+<div class="fs-foot-col">
+<h2 data-i18n="footer.col2">Företag</h2>
+<ul><li><a data-i18n="footer.about" href="/sv/#about">Om MSET</a></li><li><a data-i18n="footer.allproducts" href="/sv/products">Alla produkter</a></li><li><a data-i18n="footer.contact" href="/sv/#contact">Kontakt</a></li></ul>
+</div>
+</div>
+<div class="fs-foot-bottom">
+<p data-i18n="footer.copyright">© 2026 Design &amp; Animation i Vellinge AB · Kifarkis Nätsäkerhet MSET · Vellinge, Sverige.</p>
+<nav aria-label="Legal"><a data-i18n="footer.privacy" href="/privacy">Integritetspolicy</a><a data-i18n="footer.dpa" href="/dpa">Personuppgiftsbiträdesavtal</a><a data-i18n="footer.a11y" href="/accessibility">Tillgänglighet</a></nav>
+</div>
+</div>
+</footer>
+<div aria-hidden="true" inert class="floating-footer" id="floatingFooter">
+<div class="ff-inner">
+<a aria-label="Tillbaka till MSET:s startsida" data-i18n-aria="aria.back-home" class="ff-brand" href="/sv/">
+<svg aria-hidden="true" class="mark"><use href="#logo-vault-dark"></use></svg>
+<span class="wordmark">MSET<span class="dot"></span></span>
+</a>
+<a class="ff-action" href="/sv/">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><line x1="19" x2="5" y1="12" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+<span data-i18n="aria.back">Tillbaka till MSET</span>
+</a>
+</div>
+</div>
+<div aria-live="polite" class="privacy-notice" id="privacyNotice" role="status">
+<p><span data-i18n="privacy-notice.body">Vi lagrar och hanterar era kontaktformulärdetaljer endast för att svara er. Inga spårningscookies, ingen analysprofilering.</span> <span data-i18n="privacy-notice.see">Se vår</span> <a data-i18n="privacy-notice.link" href="/privacy">integritetspolicy</a> <span data-i18n="privacy-notice.for-full">för hela bilden.</span></p>
+<div class="privacy-notice-actions">
+<button class="privacy-notice-dismiss" data-i18n="privacy-notice.got-it" id="privacyNoticeDismiss" type="button">Förstått</button>
+</div>
+</div>
+<script>
+(function(){
+  var nav = document.getElementById('siteNav');
+  if(!nav) return;
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  }, { passive:true });
+})();
+
+(function(){
+  var burger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(!burger || !mobileMenu) return;
+  burger.addEventListener('click', function(){
+    burger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      burger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+})();
+
+(function(){
+  var floatingFooter = document.getElementById('floatingFooter');
+  var realFooter = document.querySelector('footer');
+  if(!floatingFooter) return;
+  var footerInView = false;
+  if(realFooter && 'IntersectionObserver' in window){
+    var ffIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ footerInView = e.isIntersecting; update(); });
+    }, { rootMargin: '0px 0px 0px 0px', threshold: 0 });
+    ffIo.observe(realFooter);
+  }
+  function update(){
+    var scrolledEnough = window.scrollY > 300;
+    if(scrolledEnough && !footerInView){
+      floatingFooter.classList.add('visible');
+      floatingFooter.classList.remove('hidden');
+      floatingFooter.setAttribute('aria-hidden','false');
+      floatingFooter.removeAttribute('inert');
+    } else {
+      floatingFooter.classList.remove('visible');
+      floatingFooter.classList.add('hidden');
+      floatingFooter.setAttribute('aria-hidden','true');
+      floatingFooter.setAttribute('inert','');
+    }
+  }
+  window.addEventListener('scroll', update, { passive:true });
+  update();
+})();
+
+(function(){
+  const els = document.querySelectorAll('.reveal, .stagger');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(e => e.classList.add('in'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  els.forEach(e => io.observe(e));
+})();
+
+(function(){
+  const bars = document.querySelectorAll('[data-w]');
+  if(!('IntersectionObserver' in window)){
+    bars.forEach(b => b.style.width = b.dataset.w);
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const b = entry.target;
+        requestAnimationFrame(() => { b.style.width = b.dataset.w; });
+        io.unobserve(b);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(b => io.observe(b));
+})();
+(function(){
+  var el = document.getElementById('privacyNotice');
+  var btn = document.getElementById('privacyNoticeDismiss');
+  if(!el || !btn) return;
+  var KEY = 'mset_privacy_notice_dismissed';
+  try { if(!localStorage.getItem(KEY)) setTimeout(function(){ el.classList.add('visible'); }, 1500); }
+  catch(e){ setTimeout(function(){ el.classList.add('visible'); }, 1500); }
+  btn.addEventListener('click', function(){
+    el.classList.remove('visible');
+    try { localStorage.setItem(KEY, '1'); } catch(e){}
+  });
+})();</script>
+
+<script src="/translations.js"></script>
+<script src="/motion.js"></script>
+<script src="/world.js" defer></script>
+<script src="/world-strategy.js" defer></script>
+<script>
+(function(){
+  function getDict(){ return window.MSET_TRANSLATIONS || {}; }
+  function apply(){
+    var dict = getDict();
+    var lang = document.body.getAttribute('data-lang') || 'en';
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      if (!el.hasAttribute('data-i18n-aria-en')) el.setAttribute('data-i18n-aria-en', el.getAttribute('aria-label') || '');
+      var en = el.getAttribute('data-i18n-aria-en'), e = dict[el.getAttribute('data-i18n-aria')];
+      el.setAttribute('aria-label', (lang !== 'en' && e && e[lang]) ? e[lang] : en);
+    });
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var key = el.getAttribute('data-i18n');
+      if (!el.hasAttribute('data-i18n-en')){
+        var orig = Array.prototype.filter.call(el.childNodes, function(n){
+          return n.nodeType === 3;
+        }).map(function(n){ return n.nodeValue; }).join('').trim();
+        if (!orig) orig = el.textContent.trim();
+        el.setAttribute('data-i18n-en', orig);
+      }
+      if (lang === 'en'){
+        var target = el.getAttribute('data-i18n-en');
+        var replaced = false;
+        for (var i=0; i<el.childNodes.length; i++){
+          var n = el.childNodes[i];
+          if (n.nodeType === 3 && n.nodeValue.trim()){
+            n.nodeValue = (replaced ? '' : target);
+            replaced = true;
+          }
+        }
+        if (!replaced){ el.textContent = target; }
+        return;
+      }
+      var entry = dict[key];
+      if (!entry || !entry[lang]) return;
+      var replaced = false;
+      for (var i=0; i<el.childNodes.length; i++){
+        var n = el.childNodes[i];
+        if (n.nodeType === 3 && n.nodeValue.trim()){
+          n.nodeValue = (replaced ? '' : entry[lang]);
+          replaced = true;
+        }
+      }
+      if (!replaced){ el.textContent = entry[lang]; }
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el){
+      var key = el.getAttribute('data-i18n-placeholder');
+      if (!el.hasAttribute('data-i18n-placeholder-en')){
+        el.setAttribute('data-i18n-placeholder-en', el.getAttribute('placeholder') || '');
+      }
+      if (lang === 'en'){
+        el.setAttribute('placeholder', el.getAttribute('data-i18n-placeholder-en'));
+        return;
+      }
+      var entry = dict[key];
+      if (!entry || !entry[lang]) return;
+      el.setAttribute('placeholder', entry[lang]);
+    });
+  }
+  var mo = new MutationObserver(function(muts){
+    muts.forEach(function(m){ if (m.attributeName === 'data-lang') apply(); });
+  });
+  mo.observe(document.body, { attributes: true });
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', apply);
+  } else { apply(); }
+})();
+</script>
+
+<script>
+(function(){
+  var SUPPORTED = ['en','sv','da'];
+  var STORAGE_KEY = 'mset_lang';
+  var OPEN_DELAY = 140;
+  var CLOSE_DELAY = 320;
+  var supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function getInitialLang(){
+    if (document.documentElement.hasAttribute('data-lang-sv')) return document.documentElement.lang;
+    try {
+      var hash = window.location.hash.replace('#','');
+      if (SUPPORTED.indexOf(hash) !== -1) return hash;
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q && SUPPORTED.indexOf(q) !== -1) return q;
+    } catch(e){}
+    try {
+      var stored = localStorage.getItem(STORAGE_KEY);
+      if (stored && SUPPORTED.indexOf(stored) !== -1) return stored;
+    } catch(e){}
+    try {
+      var nav = (navigator.language || 'en').slice(0,2).toLowerCase();
+      if (SUPPORTED.indexOf(nav) !== -1) return nav;
+    } catch(e){}
+    return 'en';
+  }
+
+  function setLang(lang){
+    if (SUPPORTED.indexOf(lang) === -1) lang = 'en';
+    document.body.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch(e){}
+    document.querySelectorAll('.lang-pop button[data-lang]').forEach(function(b){
+      b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');
+    });
+    document.querySelectorAll('.current-code').forEach(function(el){
+      el.textContent = lang.toUpperCase();
+    });
+    if (typeof window.__msetApplyI18n === 'function') window.__msetApplyI18n();
+  }
+
+  var deepItems = document.querySelectorAll('.nav-links .has-deep');
+  var openTimers = new WeakMap();
+  var closeTimers = new WeakMap();
+
+  function openDeep(item){
+    clearTimeout(closeTimers.get(item));
+    deepItems.forEach(function(other){
+      if (other !== item && other.classList.contains('open')) closeDeep(other);
+    });
+    closeLangPop();
+    item.classList.add('open');
+    var btn = item.querySelector('.deep-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  function closeDeep(item){
+    clearTimeout(openTimers.get(item));
+    item.classList.remove('open');
+    var btn = item.querySelector('.deep-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  function closeAllDeeps(){ deepItems.forEach(closeDeep); }
+
+  deepItems.forEach(function(item){
+    var toggle = item.querySelector('.deep-toggle');
+    if (supportsHover){
+      item.addEventListener('mouseenter', function(){
+        clearTimeout(closeTimers.get(item));
+        openTimers.set(item, setTimeout(function(){ openDeep(item); }, OPEN_DELAY));
+      });
+      item.addEventListener('mouseleave', function(){
+        clearTimeout(openTimers.get(item));
+        closeTimers.set(item, setTimeout(function(){ closeDeep(item); }, CLOSE_DELAY));
+      });
+    }
+    if (toggle){
+      toggle.addEventListener('click', function(e){
+        e.preventDefault();
+        e.stopPropagation();
+        if (item.classList.contains('open')) closeDeep(item);
+        else openDeep(item);
+      });
+    }
+  });
+
+  var langSwitchDesktop = document.querySelector('#langSwitch');
+  var langPill = langSwitchDesktop ? langSwitchDesktop.querySelector('.lang-pill') : null;
+  var langOpenTimer, langCloseTimer;
+
+  function openLangPop(){
+    clearTimeout(langCloseTimer);
+    if (!langSwitchDesktop) return;
+    closeAllDeeps();
+    langSwitchDesktop.classList.add('open');
+    if (langPill) langPill.setAttribute('aria-expanded', 'true');
+  }
+  function closeLangPop(){
+    clearTimeout(langOpenTimer);
+    document.querySelectorAll('#langSwitch').forEach(function(ls){
+      ls.classList.remove('open');
+    });
+    if (langPill) langPill.setAttribute('aria-expanded', 'false');
+  }
+
+  if (supportsHover && langSwitchDesktop){
+    langSwitchDesktop.addEventListener('mouseenter', function(){
+      clearTimeout(langCloseTimer);
+      langOpenTimer = setTimeout(openLangPop, OPEN_DELAY);
+    });
+    langSwitchDesktop.addEventListener('mouseleave', function(){
+      clearTimeout(langOpenTimer);
+      langCloseTimer = setTimeout(closeLangPop, CLOSE_DELAY);
+    });
+  }
+  if (langPill){
+    langPill.addEventListener('click', function(e){
+      e.stopPropagation();
+      if (langSwitchDesktop.classList.contains('open')) closeLangPop();
+      else openLangPop();
+    });
+  }
+
+  document.querySelectorAll('.lang-pop button[data-lang]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      try { localStorage.setItem(STORAGE_KEY, btn.dataset.lang); } catch(e){}
+      var to = document.documentElement.getAttribute('data-lang-' + btn.dataset.lang);
+      if (to && btn.dataset.lang !== document.documentElement.lang){ window.location.href = to + window.location.hash; return; }
+      setLang(btn.dataset.lang);
+      closeLangPop();
+    });
+  });
+
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('.has-deep') && !e.target.closest('.lang-switch')){
+      closeAllDeeps();
+      closeLangPop();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ closeAllDeeps(); closeLangPop(); }
+  });
+
+  function init(){ setLang(getInitialLang()); }
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+<script defer src="/events.js"></script>
+<script async data-goatcounter="https://mset.goatcounter.com/count" src="/count.js"></script>
+<script defer src="/shell.js"></script>
+</body>
+</html>

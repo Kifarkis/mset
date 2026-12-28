@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" data-lang-en="/strategy" data-lang-sv="/sv/strategy" data-lang-da="/da/strategy">
 <head>
 <meta charset="utf-8"/>
 <meta content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mset.goatcounter.com; connect-src 'self' https://mset.goatcounter.com; form-action 'self'; object-src 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>(function(h){try{var q=new URLSearchParams(location.search),r=/^(en|sv|da)$/,t=location.hash,a=q.get('lang')||'',b=t.slice(1),m=h.lang,l=r.test(a)?a:r.test(b)?b:'';if(r.test(b))t='';if(l)localStorage.setItem('mset_lang',l);else if(m==='en')l=localStorage.getItem('mset_lang')||(navigator.language||'').slice(0,2);if(r.test(l)&&l!==m){q.delete('lang');var s=q.toString();location.replace(h.getAttribute('data-lang-'+l)+(s?'?'+s:'')+t);}}catch(e){}})(document.documentElement);</script>
 <link href="favicon.svg?v=2" rel="icon" type="image/svg+xml"/>
 <link href="favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png"/>
 <link href="favicon-16.png?v=2" rel="icon" sizes="16x16" type="image/png"/>
 <link href="favicon-192.png?v=2" rel="apple-touch-icon" sizes="192x192"/>
 <link href="favicon.ico?v=2" rel="alternate icon"/>
-<title data-i18n="title.strategy">IT Strategy &amp; Leadership — MSET</title>
+<title data-i18n="title.strategy">IT strategy and interim IT director for life science · MSET</title>
 <meta content="Independent IT Assessment, Strategy &amp; Roadmap, and Interim IT Director services for growing companies — with deep experience in regulated industries." name="description"/>
 <link href="https://mset.se/strategy" rel="canonical"/>
+<link href="https://mset.se/strategy" hreflang="en" rel="alternate"/>
+<link href="https://mset.se/sv/strategy" hreflang="sv" rel="alternate"/>
+<link href="https://mset.se/da/strategy" hreflang="da" rel="alternate"/>
+<link href="https://mset.se/strategy" hreflang="x-default" rel="alternate"/>
 <meta content="article" property="og:type"/>
 <meta content="https://mset.se/strategy" property="og:url"/>
-<meta content="IT Strategy &amp; Leadership — MSET" property="og:title"/>
+<meta content="IT strategy and interim IT director for life science · MSET" property="og:title"/>
 <meta content="From where you are, to where you need to be. Assessment, Strategy, and Interim IT leadership for growing companies." property="og:description"/>
 <meta content="https://mset.se/og-image-ai.png" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
@@ -25,7 +30,7 @@
 <meta content="en_GB" property="og:locale"/>
 <meta content="MSET" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="IT Strategy &amp; Leadership — MSET" name="twitter:title"/>
+<meta content="IT strategy and interim IT director for life science · MSET" name="twitter:title"/>
 <meta content="Private RAG, validated ML and BI analytics for regulated life science. Your R&amp;D spend and SOPs analysed inside your tenant — not in vendor logs. Audit-ready." name="twitter:description"/>
 <meta content="https://mset.se/og-image-ai.png" name="twitter:image"/>
 <meta content="AI Consulting by MSET" name="twitter:image:alt"/>
@@ -236,145 +241,6 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .mr-from{font-size:.72rem;color:var(--muted);font-weight:500;margin-bottom:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mr-subject{font-size:.84rem;color:var(--ink);font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mr-time{font-family:var(--font-mono);font-size:.68rem;color:var(--muted-2)}
-
-.m-row-phish{animation:m-row-cycle 8s ease-in-out infinite}
-.m-avatar-phish{animation:m-avatar-cycle 8s ease-in-out infinite}
-.m-spoofed{padding:0 3px;border-radius:3px;animation:m-spoof-cycle 8s ease-in-out infinite}
-
-@keyframes m-row-cycle{
-  0%,12%{background:#fff;border-left-color:transparent}
-  17%,37%{background:rgba(192,64,64,.05);border-left-color:var(--danger)}
-  47%,82%{background:rgba(91,163,100,.07);border-left-color:var(--emerald)}
-  90%,100%{background:#fff;border-left-color:transparent}
-}
-@keyframes m-avatar-cycle{
-  0%,12%{background:var(--sage-100);color:var(--ink-4)}
-  17%,37%{background:var(--danger);color:#fff}
-  47%,82%{background:var(--emerald);color:#fff}
-  90%,100%{background:var(--sage-100);color:var(--ink-4)}
-}
-@keyframes m-spoof-cycle{
-  0%,12%{background:transparent;color:inherit}
-  17%,37%{background:rgba(192,64,64,.14);color:var(--danger)}
-  47%,100%{background:transparent;color:inherit}
-}
-
-.mr-report-btn{
-  position:absolute;right:56px;top:50%;
-  transform:translateY(-50%) scale(.85);
-  background:var(--ink);color:#fff;
-  border:none;border-radius:6px;
-  padding:.34rem .7rem;
-  font-family:var(--font-body);font-size:.68rem;font-weight:600;
-  letter-spacing:.02em;cursor:default;
-  opacity:0;
-  box-shadow:0 2px 10px rgba(10,22,40,.22);
-  animation:m-report-btn 8s ease-in-out infinite;
-}
-@keyframes m-report-btn{
-  0%,22%{opacity:0;transform:translateY(-50%) scale(.85)}
-  27%,41%{opacity:1;transform:translateY(-50%) scale(1)}
-  43%{opacity:1;transform:translateY(-50%) scale(.82)}
-  45%{opacity:1;transform:translateY(-50%) scale(1)}
-  48%{opacity:0;transform:translateY(-50%) scale(.85)}
-  100%{opacity:0}
-}
-
-.mr-caught{
-  position:absolute;right:56px;top:50%;
-  transform:translateY(-50%) scale(.85);
-  display:inline-flex;align-items:center;gap:.3rem;
-  background:var(--emerald);color:#fff;
-  padding:.32rem .65rem;border-radius:20px;
-  font-family:var(--font-mono);font-size:.62rem;font-weight:600;
-  letter-spacing:.08em;text-transform:uppercase;
-  opacity:0;white-space:nowrap;
-  box-shadow:0 2px 10px rgba(91,163,100,.4);
-  animation:m-caught 8s ease-in-out infinite;
-}
-@keyframes m-caught{
-  0%,48%{opacity:0;transform:translateY(-50%) scale(.85)}
-  51%{opacity:1;transform:translateY(-50%) scale(1.12)}
-  55%{opacity:1;transform:translateY(-50%) scale(1)}
-  82%{opacity:1;transform:translateY(-50%) scale(1)}
-  90%,100%{opacity:0;transform:translateY(-50%) scale(.85)}
-}
-
-.m-cursor{
-  position:absolute;
-  width:22px;height:22px;
-  right:-14px;bottom:-24px;
-  pointer-events:none;z-index:5;
-  opacity:0;
-  filter:drop-shadow(0 2px 4px rgba(10,22,40,.35));
-  animation:m-cursor-cycle 8s ease-in-out infinite;
-}
-@keyframes m-cursor-cycle{
-  0%,22%{opacity:0;right:-14px;bottom:-24px}
-  26%{opacity:1;right:-14px;bottom:-24px;transform:scale(1)}
-  40%{opacity:1;right:66px;bottom:50%;transform:scale(1)}
-  43%{opacity:1;right:66px;bottom:50%;transform:scale(.82)}
-  46%{opacity:1;right:66px;bottom:50%;transform:scale(1)}
-  62%{opacity:1;right:66px;bottom:50%;transform:scale(1)}
-  70%{opacity:0;right:-14px;bottom:-24px;transform:scale(1)}
-  100%{opacity:0}
-}
-
-.m-stat{
-  background:#fff;
-  border:1px solid var(--border-2);
-  border-radius:12px;
-  padding:.85rem 1.1rem;
-  display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
-  box-shadow:0 6px 20px rgba(10,22,40,.06);
-  font-family:var(--font-body);font-size:.85rem;
-  opacity:0;
-  animation:m-stat-appear 8s ease-in-out infinite;
-}
-@keyframes m-stat-appear{
-  0%,52%{opacity:0;transform:translateY(10px)}
-  58%{opacity:1;transform:translateY(0)}
-  82%{opacity:1;transform:translateY(0)}
-  90%,100%{opacity:0;transform:translateY(-4px)}
-}
-.m-stat-label{
-  font-family:var(--font-mono);font-size:.62rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--muted);font-weight:500;
-}
-.m-stat-before{
-  font-family:var(--font-display);font-style:italic;font-weight:500;
-  font-size:1.2rem;color:var(--muted-2);
-  text-decoration:line-through;text-decoration-color:rgba(192,64,64,.55);
-  text-decoration-thickness:2px;
-}
-.m-stat-before .m-pct{font-size:.75em;margin-left:.05em}
-.m-stat-arrow{color:var(--emerald);font-weight:700;font-size:1rem}
-.m-stat-after{
-  font-family:var(--font-display);font-style:italic;font-weight:500;
-  font-size:1.55rem;color:var(--forest);letter-spacing:-.02em;
-  opacity:0;
-  animation:m-stat-after 8s ease-in-out infinite;
-}
-.m-stat-after .m-pct{font-size:.72em;margin-left:.05em}
-@keyframes m-stat-after{
-  0%,57%{opacity:0;transform:translateY(4px)}
-  65%{opacity:1;transform:translateY(0)}
-  82%{opacity:1}
-  90%,100%{opacity:0}
-}
-.m-stat-caption{
-  font-size:.7rem;color:var(--muted);flex-basis:100%;margin-top:.15rem;
-}
-
-@media (prefers-reduced-motion: reduce){
-  .m-row-phish,.m-avatar-phish,.m-spoofed,
-  .mr-report-btn,.mr-caught,.m-cursor,
-  .m-stat,.m-stat-after{animation:none}
-  .m-row-phish{background:rgba(91,163,100,.07);border-left-color:var(--emerald)}
-  .m-avatar-phish{background:var(--emerald);color:#fff}
-  .mr-caught{opacity:1;transform:translateY(-50%) scale(1)}
-  .m-stat,.m-stat-after{opacity:1;transform:none}
-}
 
 section{padding:6rem 2rem;position:relative}
 .section-inner{max-width:1240px;margin:0 auto}
@@ -829,342 +695,6 @@ section{padding:6rem 2rem;position:relative}
 
 
 
-}
-.hero-visual.has-dashboard{aspect-ratio:auto;max-width:400px}
-
-.ai-bi{
-  width:100%;position:relative;
-  padding:1.4rem 1.2rem 1.2rem;
-  border:1.5px dashed var(--emerald);
-  border-radius:14px;
-  background:linear-gradient(180deg, rgba(155,215,164,.05), rgba(155,215,164,.02));
-  animation:ai-bi-breathe 8s infinite;
-  font-family:var(--font-body);
-  color:var(--ink);
-}
-@keyframes ai-bi-breathe{
-  0%,100%{border-color:rgba(91,163,100,.85)}
-  50%{border-color:rgba(91,163,100,1)}
-}
-
-.ai-bi .perimeter-tag{
-  position:absolute;top:-.55rem;left:.9rem;
-  background:var(--sage-50);padding:0 .45rem;
-  font-family:var(--font-mono);font-size:.58rem;font-weight:700;
-  letter-spacing:.12em;color:var(--forest);
-}
-.ai-bi .perimeter-footnote{
-  position:absolute;bottom:-.55rem;right:.9rem;
-  background:var(--sage-50);padding:0 .45rem;
-  font-family:var(--font-mono);font-size:.54rem;font-weight:600;
-  letter-spacing:.08em;color:var(--muted);
-}
-
-.ai-bi .dash-head{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:.85rem;gap:.5rem;
-}
-.ai-bi .dash-title{
-  font-family:var(--font-display);font-size:.85rem;font-weight:500;
-  letter-spacing:-.005em;color:var(--ink);margin:0;
-}
-
-.ai-bi .ai-status{
-  display:inline-flex;align-items:center;gap:.3rem;
-  padding:.2rem .45rem;border-radius:12px;
-  font-family:var(--font-mono);font-size:.52rem;font-weight:700;
-  letter-spacing:.06em;text-transform:uppercase;
-  background:rgba(42,74,106,.1);color:var(--ink-5);
-  animation:ai-bi-status-swap 8s infinite;
-}
-@keyframes ai-bi-status-swap{
-  0%,78%{background:rgba(42,74,106,.1);color:var(--ink-5)}
-  82%,100%{background:rgba(27,74,34,.12);color:var(--forest)}
-}
-.ai-bi .ai-status .dot{
-  width:5px;height:5px;border-radius:50%;background:var(--ink-5);
-  animation:ai-bi-status-dot 8s infinite;
-}
-@keyframes ai-bi-status-dot{
-  0%,10%{background:var(--ink-5);opacity:.3}
-  15%,25%{background:var(--ink-5);opacity:1}
-  30%,40%{background:var(--ink-5);opacity:.3}
-  45%,55%{background:var(--ink-5);opacity:1}
-  60%,77%{background:var(--ink-5);opacity:.3}
-  82%,100%{background:var(--forest);opacity:1}
-}
-.ai-bi .ai-label-wrap{position:relative;display:inline-block}
-.ai-bi .ai-label-analyzing{animation:ai-bi-fade-out-late 8s infinite}
-.ai-bi .ai-label-ready{
-  position:absolute;left:0;top:0;opacity:0;
-  animation:ai-bi-fade-in-late 8s infinite;
-}
-@keyframes ai-bi-fade-out-late{
-  0%,78%{opacity:1}
-  82%,100%{opacity:0}
-}
-@keyframes ai-bi-fade-in-late{
-  0%,78%{opacity:0}
-  82%,100%{opacity:1}
-}
-
-.ai-bi .kpi-strip{
-  display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:.5rem;
-  margin-bottom:.75rem;
-}
-.ai-bi .kpi{
-  background:#fff;border:1px solid var(--border);border-radius:6px;
-  padding:.4rem .5rem .45rem;position:relative;overflow:hidden;
-  text-align:left;
-}
-.ai-bi .kpi-label{
-  font-family:var(--font-mono);font-size:.5rem;font-weight:600;
-  letter-spacing:.08em;color:var(--muted);text-transform:uppercase;
-  margin-bottom:.15rem;text-align:left;
-}
-.ai-bi .kpi-value{
-  font-family:var(--font-display);font-size:.95rem;font-weight:500;
-  letter-spacing:-.01em;color:var(--ink);line-height:1;
-}
-.ai-bi .reel{
-  display:inline-block;height:1em;overflow:hidden;line-height:1;
-  vertical-align:bottom;
-}
-.ai-bi .reel-track{
-  display:flex;flex-direction:column;
-  animation:ai-bi-reel 1.3s cubic-bezier(.2,.9,.3,1) both;
-}
-.ai-bi .reel.d1 .reel-track{animation-delay:.3s}
-.ai-bi .reel.d2 .reel-track{animation-delay:.45s}
-.ai-bi .reel.d3 .reel-track{animation-delay:.6s}
-@keyframes ai-bi-reel{
-  from{transform:translateY(0)}
-  to{transform:translateY(-50%)}
-}
-.ai-bi .kpi-delta{
-  font-family:var(--font-mono);font-size:.52rem;font-weight:700;
-  letter-spacing:.04em;margin-top:.15rem;opacity:0;
-  animation:ai-bi-delta-in 1s 1.5s both;
-}
-@keyframes ai-bi-delta-in{
-  from{opacity:0;transform:translateY(3px)}
-  to{opacity:1;transform:translateY(0)}
-}
-.ai-bi .kpi-delta.up{color:var(--danger)}
-.ai-bi .kpi-delta.down{color:var(--forest)}
-
-.ai-bi .spark{
-  position:absolute;right:6px;top:6px;width:48px;height:18px;
-  overflow:visible;
-}
-.ai-bi .spark path{
-  fill:none;stroke:var(--emerald);stroke-width:1.4;
-  stroke-linecap:round;stroke-linejoin:round;
-  stroke-dasharray:120;stroke-dashoffset:120;
-  animation:ai-bi-spark-draw 1.8s 1s cubic-bezier(.35,.8,.3,1) forwards;
-}
-.ai-bi .spark circle{
-  fill:var(--emerald);opacity:0;
-  animation:ai-bi-spark-dot .4s 2.6s forwards;
-}
-@keyframes ai-bi-spark-draw{to{stroke-dashoffset:0}}
-@keyframes ai-bi-spark-dot{to{opacity:1}}
-
-.ai-bi .chart-card{
-  background:#fff;border:1px solid var(--border);border-radius:7px;
-  padding:.7rem .75rem .65rem;position:relative;
-}
-.ai-bi .chart-title-row{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:.5rem;
-}
-.ai-bi .chart-title{
-  font-family:var(--font-mono);font-size:.58rem;font-weight:700;
-  letter-spacing:.06em;color:var(--ink-5);text-transform:uppercase;margin:0;
-}
-.ai-bi .chart-legend{
-  display:flex;align-items:center;gap:.35rem;
-  font-family:var(--font-mono);font-size:.5rem;color:var(--muted);
-  letter-spacing:.04em;
-}
-.ai-bi .legend-swatch{
-  width:12px;height:2px;background:var(--muted);border-radius:1px;
-}
-.ai-bi .legend-swatch.dashed{
-  background:repeating-linear-gradient(90deg, var(--muted) 0 3px, transparent 3px 6px);
-}
-.ai-bi .chart{
-  display:flex;align-items:flex-end;justify-content:space-between;
-  height:72px;gap:3px;position:relative;
-}
-.ai-bi .bar{
-  flex:1;background:var(--emerald);border-radius:2px 2px 0 0;
-  position:relative;transform-origin:bottom;
-  animation:ai-bi-bar-grow 1.2s cubic-bezier(.3,.7,.3,1) forwards;
-  opacity:0;
-}
-.ai-bi .bar:nth-child(1){height:35%;animation-delay:.7s}
-.ai-bi .bar:nth-child(2){height:42%;animation-delay:.78s}
-.ai-bi .bar:nth-child(3){height:38%;animation-delay:.86s}
-.ai-bi .bar:nth-child(4){height:48%;animation-delay:.94s}
-.ai-bi .bar:nth-child(5){height:52%;animation-delay:1.02s}
-.ai-bi .bar:nth-child(6){height:56%;animation-delay:1.1s}
-.ai-bi .bar:nth-child(7){height:94%;animation-delay:1.18s;background:var(--danger)}
-.ai-bi .bar:nth-child(7).flagged{
-  animation:ai-bi-bar-grow 1.2s 1.18s cubic-bezier(.3,.7,.3,1) forwards,
-           ai-bi-anomaly-pulse 1.8s 3.5s infinite;
-}
-.ai-bi .bar:nth-child(8){height:50%;animation-delay:1.26s}
-
-.ai-bi .ghost{
-  flex:1;height:60%;
-  border:1.5px dashed var(--muted);border-bottom:none;
-  border-radius:2px 2px 0 0;
-  background:repeating-linear-gradient(135deg, rgba(100,116,139,.08) 0 4px, transparent 4px 8px);
-  opacity:0;animation:ai-bi-ghost-in .8s 5.8s forwards;
-}
-.ai-bi .ghost:nth-child(10){height:55%;animation-delay:6.0s}
-@keyframes ai-bi-ghost-in{
-  from{opacity:0;transform:translateY(6px)}
-  to{opacity:1;transform:translateY(0)}
-}
-
-.ai-bi .budget-line{
-  position:absolute;left:0;right:0;top:38%;height:1.5px;
-  background:repeating-linear-gradient(90deg, var(--muted) 0 4px, transparent 4px 8px);
-  transform-origin:left;transform:scaleX(0);
-  animation:ai-bi-line-sweep 1s 2.4s cubic-bezier(.3,.8,.3,1) forwards;
-}
-.ai-bi .budget-label{
-  position:absolute;right:2px;top:-9px;
-  font-family:var(--font-mono);font-size:.5rem;font-weight:700;
-  color:var(--muted);letter-spacing:.04em;
-  background:#fff;padding:0 3px;opacity:0;
-  animation:ai-bi-fade-in-at-3 .5s 3s forwards;
-}
-@keyframes ai-bi-line-sweep{to{transform:scaleX(1)}}
-@keyframes ai-bi-fade-in-at-3{to{opacity:1}}
-
-.ai-bi .bar-labels{
-  display:flex;justify-content:space-between;margin-top:.3rem;
-  font-family:var(--font-mono);font-size:.48rem;font-weight:600;
-  color:var(--muted);letter-spacing:.04em;
-}
-.ai-bi .bar-labels span{flex:1;text-align:center}
-.ai-bi .bar-labels .future{
-  color:var(--muted);opacity:0;
-  animation:ai-bi-fade-in-at-3 .5s 6s forwards;
-}
-
-.ai-bi .ai-cursor{
-  position:absolute;top:-4px;left:0;width:18px;height:80px;
-  pointer-events:none;opacity:0;
-  animation:ai-bi-scan 8s 2.6s infinite;
-}
-.ai-bi .ai-cursor::before{
-  content:"";position:absolute;left:50%;top:0;bottom:0;width:1.5px;
-  background:linear-gradient(180deg, transparent, var(--forest) 20%, var(--forest) 80%, transparent);
-  transform:translateX(-50%);opacity:.6;
-}
-.ai-bi .ai-cursor::after{
-  content:"";position:absolute;left:50%;top:-4px;width:6px;height:6px;
-  border-radius:50%;background:var(--forest);transform:translateX(-50%);
-  box-shadow:0 0 10px var(--emerald-bright), 0 0 4px var(--forest);
-}
-@keyframes ai-bi-scan{
-  0%{left:2%;opacity:0}
-  5%{opacity:1}
-  22%{left:60%;opacity:1}
-  30%{left:60%;opacity:1}
-  55%{left:60%;opacity:.7}
-  80%{opacity:0}
-  100%{left:2%;opacity:0}
-}
-
-.ai-bi .anomaly-note{
-  position:absolute;top:-18px;right:22%;
-  background:var(--danger);color:#fff;padding:.15rem .35rem;
-  border-radius:3px;font-family:var(--font-mono);font-size:.5rem;
-  font-weight:700;letter-spacing:.04em;opacity:0;
-  animation:ai-bi-note-pop .6s 4.5s forwards;
-  box-shadow:0 2px 4px rgba(192,64,64,.25);
-}
-.ai-bi .anomaly-note::after{
-  content:"";position:absolute;bottom:-3px;left:60%;
-  width:0;height:0;
-  border-left:3px solid transparent;border-right:3px solid transparent;
-  border-top:3px solid var(--danger);
-}
-@keyframes ai-bi-note-pop{
-  from{opacity:0;transform:translateY(4px) scale(.8)}
-  to{opacity:1;transform:translateY(0) scale(1)}
-}
-@keyframes ai-bi-anomaly-pulse{
-  0%,100%{box-shadow:0 0 0 0 rgba(192,64,64,0)}
-  40%{box-shadow:0 0 0 4px rgba(192,64,64,.28)}
-  70%{box-shadow:0 0 0 8px rgba(192,64,64,0)}
-}
-@keyframes ai-bi-bar-grow{
-  from{opacity:0;transform:scaleY(0)}
-  to{opacity:1;transform:scaleY(1)}
-}
-
-.ai-bi .insight{
-  margin-top:.65rem;
-  background:linear-gradient(90deg, rgba(27,74,34,.06), rgba(27,74,34,.02));
-  border:1px solid rgba(27,74,34,.18);border-left:2.5px solid var(--forest);
-  border-radius:4px;padding:.5rem .6rem;
-  font-size:.66rem;line-height:1.45;color:var(--ink);
-  opacity:0;animation:ai-bi-insight-fade 8s 5s infinite;
-  min-height:2.2rem;
-}
-.ai-bi .insight-badge{
-  display:inline-flex;align-items:center;gap:.25rem;
-  font-family:var(--font-mono);font-size:.5rem;font-weight:700;
-  letter-spacing:.08em;color:var(--forest);margin-right:.35rem;
-  text-transform:uppercase;
-}
-.ai-bi .insight-badge::before{
-  content:"";width:5px;height:5px;border-radius:50%;background:var(--forest);
-  animation:ai-bi-pulse-dot 1.4s infinite;
-}
-.ai-bi .insight-text{color:var(--ink)}
-.ai-bi .insight-cursor{
-  display:inline-block;width:1px;height:.9em;background:var(--forest);
-  margin-left:1px;vertical-align:text-bottom;
-  animation:ai-bi-blink 1s infinite;
-}
-@keyframes ai-bi-insight-fade{
-  0%,60%{opacity:0;transform:translateY(3px)}
-  68%{opacity:1;transform:translateY(0)}
-  95%{opacity:1}
-  100%{opacity:0}
-}
-@keyframes ai-bi-pulse-dot{
-  0%,100%{opacity:1}
-  50%{opacity:.3}
-}
-@keyframes ai-bi-blink{
-  0%,50%{opacity:1}
-  51%,100%{opacity:0}
-}
-
-@media (prefers-reduced-motion: reduce){
-  .ai-bi,.ai-bi *,.ai-bi *::before,.ai-bi *::after{
-    animation:none !important;transition:none !important;
-  }
-  .ai-bi .bar{opacity:1;transform:scaleY(1)}
-  .ai-bi .ghost{opacity:1}
-  .ai-bi .reel-track{transform:translateY(-50%)}
-  .ai-bi .spark path{stroke-dashoffset:0}
-  .ai-bi .spark circle{opacity:1}
-  .ai-bi .budget-line{transform:scaleX(1)}
-  .ai-bi .budget-label,.ai-bi .bar-labels .future,.ai-bi .kpi-delta{opacity:1}
-  .ai-bi .anomaly-note,.ai-bi .insight{opacity:1}
-  .ai-bi .ai-cursor{opacity:1;left:60%}
-  .ai-bi .insight-cursor{opacity:0}
-  .ai-bi .ai-label-analyzing{opacity:0}
-  .ai-bi .ai-label-ready{opacity:1}
 }
 
 @media (min-width:1200px){
@@ -2539,11 +2069,8 @@ section.uses .field-note-body {
   stroke-linecap: round;
   opacity: .75;
   stroke-dasharray: 1000;
-  stroke-dashoffset: 1000;
-  animation: hm-trail-draw 12s linear forwards;
-  animation-delay: 0.5s;
+  stroke-dashoffset: 0;
 }
-@keyframes hm-trail-draw { to { stroke-dashoffset: 0; } }
 
 
 .hm-marker {
@@ -2627,44 +2154,8 @@ section.uses .field-note-body {
 .hm-scale-label { font-family: var(--font-mono); font-size: 8px; font-weight: 700; fill: var(--forest); letter-spacing: .08em; text-transform: uppercase; }
 
 .hm-primary-pulse { fill: none; stroke: var(--emerald-bright); stroke-width: 1.5; opacity: 0; transform-origin: center; }
-.hm-pulse-basecamp { animation: hm-pulse 1.4s ease-out forwards; animation-delay: 3.3s; }
-.hm-pulse-ridge    { animation: hm-pulse 1.4s ease-out forwards; animation-delay: 6.7s; }
-.hm-pulse-valley   { animation: hm-pulse 1.4s ease-out forwards; animation-delay: 10.1s; }
-@keyframes hm-pulse {
-  0% { opacity: 0; r: 8; }
-  20% { opacity: .9; r: 12; }
-  100% { opacity: 0; r: 28; }
-}
-
-.hm-diamond-group { opacity: 0; animation: hm-diamond-fadein 0.6s ease-out forwards; animation-delay: 0.3s; }
-@keyframes hm-diamond-fadein { to { opacity: 1; } }
-.hm-diamond-glow { fill: var(--emerald-glow); opacity: 0; animation: hm-glow-pulse 12.3s linear forwards; animation-delay: 0.5s; }
-@keyframes hm-glow-pulse {
-  0% { opacity: 0; }
-  5% { opacity: .55; }
-  95% { opacity: .55; }
-  100% { opacity: .8; }
-}
-.hm-destination-halo { fill: var(--emerald-glow); opacity: 0; transform-origin: center; transform-box: fill-box; animation: hm-destination-pulse 3.8s ease-in-out infinite; animation-delay: 12.5s; }
-@keyframes hm-destination-pulse {
-  0%   { opacity: 0; transform: scale(.5); }
-  35%  { opacity: .8; transform: scale(1.25); }
-  100% { opacity: 0; transform: scale(2.0); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hm-journey-trail, .hm-primary-pulse, .hm-destination-halo, .hm-diamond-group, .hm-diamond-glow {
-    animation: none !important;
-  }
-  .hm-journey-trail { stroke-dashoffset: 0 !important; }
-  .hm-diamond-group { opacity: 1 !important; }
-  .hm-diamond-glow { opacity: .6 !important; }
-  .hm-destination-halo { opacity: .3 !important; }
-  .hm-primary-pulse { opacity: 0 !important; }
-  .hm-diamond-motion { display: none; }
-  .hm-diamond-static { display: block !important; }
-}
-.hm-diamond-static { display: none; }
+.hm-diamond-glow { fill: var(--emerald-glow); opacity: .55; }
+.hm-destination-halo { fill: var(--emerald-glow); opacity: 0; }
 
 @media (max-width: 540px) {
   .map-wrap { max-width: 380px; }
@@ -2719,6 +2210,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 .soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
 </style>
 <link href="/shell.css" rel="stylesheet"/>
+<link href="/motion.css" rel="stylesheet"/>
 </head>
 <body data-lang="en">
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
@@ -2853,7 +2345,22 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <span class="brand-wm"><span class="wordmark">MSET<span class="dot"></span></span><span class="tag" aria-hidden="true">&#8203;</span></span>
 </a>
 <ul class="nav-links">
-<li><a data-i18n="nav.gxp" href="/#services">GxP</a></li>
+<li class="has-deep" data-deep="gxp">
+<a data-i18n="nav.gxp" href="/#services">GxP</a>
+<button class="deep-toggle" type="button" aria-label="GxP — show more" data-i18n-aria="aria.gxp-more" aria-expanded="false" aria-controls="deep-gxp">
+<svg aria-hidden="true"><use href="#chevron-down"></use></svg>
+</button>
+<div class="deep-card" id="deep-gxp" role="menu">
+<a class="deep-row" href="/#services" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.ai.overview">Overview</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.desc">The 4 service cards on the homepage.</div>
+</a>
+<a class="deep-row primary" href="/gxp" role="menuitem">
+<div class="deep-row-label"><span data-i18n="nav.gxp.deep">Deep dive</span> <span class="arrow">→</span></div>
+<div class="deep-row-desc" data-i18n="nav.gxp.deep-desc">Full GxP page: what an inspector asks for, the steps from requirement to approval, Part 11 and Annex 11.</div>
+</a>
+</div>
+</li>
 <li class="has-deep" data-deep="ai">
 <a data-i18n="nav.ai" href="/#ai">AI</a>
 <button class="deep-toggle" type="button" aria-label="AI — show more" data-i18n-aria="aria.ai-more" aria-expanded="false" aria-controls="deep-ai">
@@ -2955,6 +2462,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </nav>
 <div class="mobile-menu" id="mobileMenu">
 <a data-i18n="nav.gxp" href="/#services">GxP</a>
+<a data-i18n="nav.gxp.deep" class="deep-child" href="/gxp">Deep dive: GxP Systems</a>
 <a data-i18n="nav.ai" href="/#ai">AI</a>
 <a data-i18n="nav.ai.deep" class="deep-child" href="/ai">Deep dive: AI Consulting</a>
 <a data-i18n="nav.security" href="/#security">Security</a>
@@ -2993,7 +2501,9 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </div>
 </div>
 <div class="hero-visual">
-<div class="hero-map-wrap" aria-label="Journey map animation" data-i18n-aria="aria.journey">
+<div class="hero-map-wrap" id="journeyFilm" data-film-loop="31" data-film-own role="group" aria-label="Animation: a team leaves a town in disorder, makes camp, plans the route from a ridge, crosses a river on a new bridge and reaches the harbour. The land gets its colour as they pass." data-i18n-aria="aria.world">
+<canvas id="worldScene" aria-hidden="true"></canvas>
+<div class="world-stops" aria-hidden="true"><span class="world-stop" data-stop="base"><small data-i18n="map.s1">STAGE 01 · ASSESSMENT</small><b data-i18n="map.base">Basecamp of Findings</b></span><span class="world-stop" data-stop="ridge"><small data-i18n="map.s2">STAGE 02 · STRATEGY</small><b data-i18n="map.ridge">Roadmap Ridge</b></span><span class="world-stop" data-stop="swamp"><b data-i18n="map.swamp">Integration Swamp</b></span><span class="world-stop" data-stop="valley"><small data-i18n="map.s3">STAGE 03 · INTERIM</small><b data-i18n="map.valley">Delivery Valley</b></span><span class="world-stop" data-stop="sea"><b data-i18n="map.sea">Sea of Relief</b></span></div>
 <svg class="hm-journey-map" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img"
        aria-label="Journey map with MSET diamond traveling through symbolic destinations" data-i18n-aria="aria.journey-map">
 
@@ -3088,10 +2598,6 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       <circle cx="445" cy="150" r="1.8"/>
     </g>
     <g class="hm-tree-alt">
-      <circle cx="40" cy="275" r="1.8"/><circle cx="50" cy="270" r="1.8"/><circle cx="45" cy="285" r="1.8"/>
-      <circle cx="55" cy="287" r="1.8"/><circle cx="35" cy="295" r="1.8"/>
-    </g>
-    <g class="hm-tree-alt">
       <circle cx="408" cy="52" r="1.8"/><circle cx="420" cy="56" r="1.8"/><circle cx="413" cy="66" r="1.8"/>
       <circle cx="428" cy="66" r="1.8"/>
     </g>
@@ -3103,13 +2609,13 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       <polygon class="hm-stone" points="-6,-2 -3,-3 -2,3 -7,3" opacity=".6"/>
     </g>
 
-    <g class="hm-bird">
+    <g class="hm-bird" id="jmBirds">
       <path d="M 330 130 Q 333 127 336 130 Q 339 127 342 130"/>
       <path d="M 345 140 Q 347 138 349 140 Q 351 138 353 140"/>
       <path d="M 360 123 Q 362 121 364 123 Q 366 121 368 123"/>
     </g>
 
-    <g transform="translate(430 448)">
+    <g id="jmShip" transform="translate(430 448)">
       <path class="hm-ship-hull" d="M -8 0 L 8 0 L 6 4 L -6 4 Z"/>
       <line class="hm-ship-mast" x1="0" y1="0" x2="0" y2="-10"/>
       <path class="hm-ship-sail" d="M 0 -10 L 0 -2 L 6 -2 Z"/>
@@ -3122,7 +2628,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       <line class="hm-bridge-rail" x1="-7" y1="2" x2="7" y2="2"/>
     </g>
 
-    <g transform="translate(270 260)">
+    <g transform="translate(290 306)">
       <rect class="hm-tower" x="-3" y="-10" width="6" height="10"/>
       <polygon class="hm-tower" points="-4,-10 4,-10 0,-14"/>
       <rect x="-1" y="-6" width="2" height="2" fill="rgba(27,74,34,.6)"/>
@@ -3223,7 +2729,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 
     <path class="hm-detour-path" d="M 110 90 Q 145 70 185 62"/>
 
-    <path class="hm-journey-trail" pathLength="1000"
+    <path class="hm-journey-trail" id="jmTrail" pathLength="1000"
           d="M 55 100
              Q 100 140 145 215
              Q 220 230 285 210
@@ -3234,17 +2740,17 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 
     <path id="hm-road-label-path" d="M 175 165 Q 265 175 360 195" fill="none"/>
     <text class="hm-label-road">
-      <textPath href="#hm-road-label-path" startOffset="10%">The Road of Decisions</textPath>
+      <textPath href="#hm-road-label-path" startOffset="10%" data-i18n="map.road">The Road of Decisions</textPath>
     </text>
 
     <circle class="hm-primary-pulse hm-pulse-basecamp" cx="145" cy="215" r="8"/>
     <circle class="hm-primary-pulse hm-pulse-ridge" cx="405" cy="275" r="8"/>
     <circle class="hm-primary-pulse hm-pulse-valley" cx="125" cy="410" r="8"/>
 
-    <circle class="hm-destination-halo" cx="410" cy="450" r="14"/>
+    <circle class="hm-destination-halo" id="jmHalo" cx="410" cy="450" r="14"/>
 
 
-    <g>
+    <g class="hm-stop">
       <g transform="translate(55 100)">
         <line class="hm-marker" x1="0" y1="-10" x2="0" y2="2"/>
         <line class="hm-marker" x1="-5" y1="-12" x2="3" y2="-7"/>
@@ -3253,44 +2759,44 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       </g>
       <path class="hm-connector" d="M 62 96 Q 80 50 115 42"/>
       <circle class="hm-connector-end" cx="62" cy="96" r="1.2"/>
-      <text class="hm-label-waypoint" x="118" y="45">Plains of Pain</text>
+      <text class="hm-label-waypoint" x="118" y="45" data-i18n="map.plains">Plains of Pain</text>
     </g>
 
-    <g>
+    <g class="hm-stop">
       <g transform="translate(195 60)">
         <circle class="hm-marker-fill" r="3.5"/>
         <circle class="hm-marker" r="6"/>
       </g>
       <path class="hm-connector" d="M 203 58 L 230 42"/>
       <circle class="hm-connector-end" cx="203" cy="58" r="1.2"/>
-      <text class="hm-label-waypoint" x="232" y="45">Denial Flats</text>
+      <text class="hm-label-waypoint" x="232" y="45" data-i18n="map.flats">Denial Flats</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmBase">
       <g transform="translate(145 215)">
         <polygon class="hm-marker-primary-fill" points="-9,4 9,4 0,-8"/>
         <line class="hm-marker-primary" x1="0" y1="-8" x2="0" y2="4"/>
         <circle class="hm-emerald-accent" cx="0" cy="-10" r="2"/>
       </g>
-      <path class="hm-connector-primary" d="M 140 210 Q 100 195 75 180"/>
-      <circle class="hm-connector-end" cx="140" cy="210" r="1.4"/>
-      <text class="hm-label-primary-sub" x="72" y="166" text-anchor="end">STAGE 01 · ASSESSMENT</text>
-      <text class="hm-label-primary" x="72" y="182" text-anchor="end">Basecamp of Findings</text>
+      <path class="hm-connector-primary" d="M 141 224 Q 128 240 104 250"/>
+      <circle class="hm-connector-end" cx="141" cy="224" r="1.4"/>
+      <text class="hm-label-primary-sub" x="24" y="264" text-anchor="start" data-i18n="map.s1">STAGE 01 · ASSESSMENT</text>
+      <text class="hm-label-primary" x="24" y="281" text-anchor="start" data-i18n="map.base">Basecamp of Findings</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmPass">
       <g transform="translate(285 210)">
         <line class="hm-marker" x1="-5" y1="4" x2="-5" y2="-4"/>
         <line class="hm-marker" x1="5" y1="4" x2="5" y2="-4"/>
         <path class="hm-marker" d="M -5 -4 Q 0 -8 5 -4"/>
         <circle class="hm-marker-fill" cx="0" cy="-8" r="2"/>
       </g>
-      <path class="hm-connector" d="M 278 212 Q 255 240 220 255"/>
-      <circle class="hm-connector-end" cx="278" cy="212" r="1.2"/>
-      <text class="hm-label-waypoint" x="218" y="258" text-anchor="end">Budget Pass</text>
+      <path class="hm-connector" d="M 281 217 Q 272 230 264 243"/>
+      <circle class="hm-connector-end" cx="281" cy="217" r="1.2"/>
+      <text class="hm-label-waypoint" x="262" y="257" text-anchor="middle" data-i18n="map.pass">Budget Pass</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmRidge">
       <g transform="translate(405 275)">
         <polygon class="hm-marker-primary-fill" points="-8,6 8,6 0,-10"/>
         <line class="hm-marker-primary" x1="0" y1="-10" x2="0" y2="-18"/>
@@ -3298,20 +2804,20 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       </g>
       <path class="hm-connector-primary" d="M 408 264 Q 430 230 455 190"/>
       <circle class="hm-connector-end" cx="408" cy="264" r="1.4"/>
-      <text class="hm-label-primary-sub" x="455" y="172" text-anchor="end">STAGE 02 · STRATEGY</text>
-      <text class="hm-label-primary" x="455" y="188" text-anchor="end">Roadmap Ridge</text>
+      <text class="hm-label-primary-sub" x="455" y="172" text-anchor="end" data-i18n="map.s2">STAGE 02 · STRATEGY</text>
+      <text class="hm-label-primary" x="455" y="188" text-anchor="end" data-i18n="map.ridge">Roadmap Ridge</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmSwamp">
       <g transform="translate(295 385)">
         <path class="hm-marker-fill" d="M 0 0 Q 4 -4 0 -6 Q -5 -6 -5 0 Q -5 5 1 5 Q 7 5 7 -1"/>
       </g>
-      <path class="hm-connector" d="M 288 382 Q 255 360 228 348"/>
-      <circle class="hm-connector-end" cx="288" cy="382" r="1.2"/>
-      <text class="hm-label-waypoint" x="225" y="345" text-anchor="end">Integration Swamp</text>
+      <path class="hm-connector" d="M 290 378 Q 282 370 272 360"/>
+      <circle class="hm-connector-end" cx="290" cy="378" r="1.2"/>
+      <text class="hm-label-waypoint" x="308" y="354" text-anchor="end" data-i18n="map.swamp">Integration Swamp</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmValley">
       <g transform="translate(125 410)">
         <rect class="hm-marker-primary-fill" x="-7" y="-3" width="14" height="8"/>
         <polygon class="hm-marker-primary-fill" points="-8,-3 8,-3 0,-11"/>
@@ -3321,11 +2827,11 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       </g>
       <path class="hm-connector-primary" d="M 120 402 Q 95 380 90 348"/>
       <circle class="hm-connector-end" cx="120" cy="402" r="1.4"/>
-      <text class="hm-label-primary-sub" x="22" y="330" text-anchor="start">STAGE 03 · INTERIM</text>
-      <text class="hm-label-primary" x="22" y="346" text-anchor="start">Delivery Valley</text>
+      <text class="hm-label-primary-sub" x="22" y="330" text-anchor="start" data-i18n="map.s3">STAGE 03 · INTERIM</text>
+      <text class="hm-label-primary" x="22" y="346" text-anchor="start" data-i18n="map.valley">Delivery Valley</text>
     </g>
 
-    <g>
+    <g class="hm-stop" id="jmSea">
       <g transform="translate(410 450)">
         <line class="hm-marker" x1="0" y1="-7" x2="0" y2="7"/>
         <path class="hm-marker" d="M -5 7 Q 0 9 5 7"/>
@@ -3334,7 +2840,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       </g>
       <path class="hm-connector" d="M 420 445 Q 420 420 415 400"/>
       <circle class="hm-connector-end" cx="420" cy="445" r="1.2"/>
-      <text class="hm-label-waypoint" x="415" y="398" text-anchor="middle">Sea of Relief</text>
+      <text class="hm-label-waypoint" x="415" y="398" text-anchor="middle" data-i18n="map.sea">Sea of Relief</text>
     </g>
 
     <g transform="translate(460 55)">
@@ -3351,26 +2857,19 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       <rect class="hm-scale-bar" x="20" y="0" width="20" height="4"/>
       <rect class="hm-scale-fill" x="40" y="0" width="20" height="4"/>
       <text class="hm-scale-label" x="0" y="-5">0</text>
-      <text class="hm-scale-label" x="56" y="-5">12 MONTHS</text>
+      <text class="hm-scale-label" x="56" y="-5" data-i18n="map.months">12 MONTHS</text>
     </g>
 
-    <g class="hm-diamond-group hm-diamond-motion">
+    <g class="hm-diamond-group" id="jmGem" transform="translate(410 450)">
       <circle class="hm-diamond-glow" cx="0" cy="0" r="10"/>
-      <ellipse cx="0" cy="7" rx="4" ry="1" fill="rgba(10,22,40,.2)"/>
-      <polygon points="0,-6 6,0 0,6 -6,0" fill="var(--emerald)" stroke="var(--forest)" stroke-width="1" stroke-linejoin="round"/>
-      <polygon points="0,-4 2.5,0 0,1.5 -2.5,0" fill="var(--emerald-bright)" opacity=".7"/>
-      <animateMotion dur="12s" begin="0.5s" fill="freeze" rotate="0">
-        <mpath xlink:href="#hm-journey-path-ref" href="#hm-journey-path-ref"/>
-      </animateMotion>
-    </g>
-    <g class="hm-diamond-static" transform="translate(410 450)">
-      <circle fill="var(--emerald-glow)" cx="0" cy="0" r="10" opacity=".6"/>
       <ellipse cx="0" cy="7" rx="4" ry="1" fill="rgba(10,22,40,.2)"/>
       <polygon points="0,-6 6,0 0,6 -6,0" fill="var(--emerald)" stroke="var(--forest)" stroke-width="1" stroke-linejoin="round"/>
       <polygon points="0,-4 2.5,0 0,1.5 -2.5,0" fill="var(--emerald-bright)" opacity=".7"/>
     </g>
 
   </svg>
+<button type="button" class="film-button" aria-label="Pause the animation" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+<div class="world-steps"><button type="button"><i>1</i><span data-i18n="world.s1">Assessment</span></button><button type="button"><i>2</i><span data-i18n="world.s2">Strategy</span></button><button type="button"><i>3</i><span data-i18n="world.s3">Interim</span></button><button type="button"><i>4</i><span data-i18n="world.s4">In order</span></button></div>
 </div>
 </div>
 </div>
@@ -3441,6 +2940,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.a.d1.title">Technology</h3>
 <p class="use-subtitle" data-i18n="str.a.d1.subtitle">What you run, and how well it's running.</p>
 <p class="use-body" data-i18n="str.a.d1.body">The systems, infrastructure, and security posture that run your business today. Including the parts no one talks about — end-of-life servers, integrations held together by scripts, vendor contracts no one's renegotiated in three years.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.a.d1.b1">Infrastructure and cloud posture — what's running where, and why</li>
 <li data-i18n="str.a.d1.b2">Application landscape and technical debt</li>
@@ -3451,6 +2951,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.a.d1.b7">Disaster recovery and business continuity readiness</li>
 </ul>
 <p class="use-typical" data-i18n="str.a.d1.typical">Typical findings: two to four systems nobody's audited in years, one vendor lock-in they'd forgotten about, and a security gap that's been on the "we should fix that" list since someone left three years ago.</p>
+</details>
 </div>
 
 <div class="use-card">
@@ -3458,6 +2959,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.a.d2.title">Data &amp; Organisation</h3>
 <p class="use-subtitle" data-i18n="str.a.d2.subtitle">How information moves, and where it lives.</p>
 <p class="use-body" data-i18n="str.a.d2.body">Where your information actually lives, how it moves between systems, and whether that structure still fits how your business works today. The hardest dimension to see from the inside, because the people closest to it built it.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.a.d2.b1">Systems of record — is it clear where the canonical data lives?</li>
 <li data-i18n="str.a.d2.b2">Data flow and integration patterns between systems</li>
@@ -3468,6 +2970,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.a.d2.b7">Data ownership, access, and compliance posture</li>
 </ul>
 <p class="use-typical" data-i18n="str.a.d2.typical">Typical findings: three copies of the customer list, two systems-of-record competing for the same data, and a reporting pipeline that breaks quietly when someone renames a field. The data usually isn't wrong. It's just not organised for the way the business works now.</p>
+</details>
 </div>
 
 <div class="use-card">
@@ -3475,6 +2978,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.a.d3.title">Team &amp; Capabilities</h3>
 <p class="use-subtitle" data-i18n="str.a.d3.subtitle">Whether your team can run what you have, and what you need next.</p>
 <p class="use-body" data-i18n="str.a.d3.body">Roles and capabilities — not performance reviews. Can the team you have run the current setup well? More importantly: can it run where you're heading? Gaps here usually take longer to close than technology gaps, which is why we surface them early.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.a.d3.b1">Current roles, responsibilities, and reporting structure</li>
 <li data-i18n="str.a.d3.b2">Capability coverage against current-state demands</li>
@@ -3486,11 +2990,13 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </ul>
 <p class="use-note" data-i18n="str.a.d3.note">We speak in roles and capabilities, never in individual performance. The assessment report names gaps in the org chart, not names in the team.</p>
 <p class="use-typical" data-i18n="str.a.d3.typical">Typical findings: two missing roles that should exist, one role that's over-scoped for one person, and a succession risk no one's planned for. The future-state usually needs one or two senior hires the company hasn't budgeted for yet.</p>
+</details>
 </div>
 
 </div>
 
-<h3 class="sub-section-head" data-i18n="str.a.target.head">How we establish "where you need to be"</h3>
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.a.target.head">How we establish "where you need to be"</summary>
 <p class="sub-section-lede" data-i18n="str.a.target.lede">"Where you need to be" isn't a theoretical maturity model. It's derived from three specific inputs:</p>
 
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
@@ -3510,8 +3016,8 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <p class="target-body" data-i18n="str.a.t3.body">Challenges and risks that only become visible during the engagement itself — the ones nobody flagged because nobody had stepped back to look.</p>
 </div>
 </div>
-
-<h3 class="sub-section-head" data-i18n="str.a.shape.head">Engagement shape</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.a.shape.head">Engagement shape</summary>
 <p class="sub-section-lede" data-i18n="str.a.shape.lede">Duration depends on complexity, not on a fixed template. We scope after a first call — below are typical ranges:</p>
 
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
@@ -3531,8 +3037,8 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <p class="target-body" data-i18n="str.a.s3.body">Companies 200+, multi-site, regulated or multi-entity environments. Output: full three-dimension report, detailed gap analysis, investment framing, executive and operational deliverables.</p>
 </div>
 </div>
-
-<h3 class="sub-section-head" data-i18n="str.a.deliv.head">What you take away</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.a.deliv.head">What you take away</summary>
 <ul class="use-list" style="max-width:680px;margin-top:1rem">
 <li data-i18n="str.a.deliv.b1">Current-state picture across all three dimensions</li>
 <li data-i18n="str.a.deliv.b2">Target-state definition based on your business trajectory</li>
@@ -3541,11 +3047,12 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.a.deliv.b5">Executive findings report — written for a board audience</li>
 <li data-i18n="str.a.deliv.b6">Optional: board presentation delivered by us, if useful</li>
 </ul>
-
-<h3 class="sub-section-head" data-i18n="str.a.next.head">What happens next</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.a.next.head">What happens next</summary>
 <p class="section-lede" data-i18n="str.a.next.body">About half our assessment clients take the findings and execute internally. About a third continue into a Strategy &amp; Roadmap engagement to plan the changes in depth. A smaller group brings us in directly as Interim IT Director to deliver. There's no upsell pressure built into the process.</p>
-
-<div class="field-note"><span class="field-note-label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.assess">The hardest conversation in an assessment is almost always about the team, not the technology. Systems can be replaced; org charts can't be, at least not quickly. We surface capability gaps early in the engagement — not at the final read-out — so leadership has time to think before the report lands.</span></div>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.assess">The hardest conversation in an assessment is almost always about the team, not the technology. Systems can be replaced; org charts can't be, at least not quickly. We surface capability gaps early in the engagement — not at the final read-out — so leadership has time to think before the report lands.</span></div>
 
 </div>
 </section>
@@ -3567,6 +3074,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.s.b1.title">The Plan</h3>
 <p class="use-subtitle" data-i18n="str.s.b1.subtitle">What changes, in what order, and why.</p>
 <p class="use-body" data-i18n="str.s.b1.body">The technical and architectural direction, made concrete. Not "we should modernise our infrastructure" — specifically which systems change, which stay, what replaces what, and in what sequence.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.s.b1.l1">Target operating model for IT — how the function should be structured 2–3 years out</li>
 <li data-i18n="str.s.b1.l2">Systems and application strategy — what stays, what changes, what's replaced, and when</li>
@@ -3576,6 +3084,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.s.b1.l6">Sequencing and dependencies — which changes unlock others, which can't happen until another is done</li>
 </ul>
 <p class="use-typical" data-i18n="str.s.b1.typical">A real roadmap tells you what to do in Q1, Q2, Q3, and why. A useful one also tells you what to stop doing — the projects and contracts that were defensible five years ago and no longer are.</p>
+</details>
 </div>
 
 <div class="use-card">
@@ -3583,6 +3092,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.s.b2.title">The People</h3>
 <p class="use-subtitle" data-i18n="str.s.b2.subtitle">Who delivers it, and how they're shaped to do so.</p>
 <p class="use-body" data-i18n="str.s.b2.body">Every strategy needs people to execute it. Most strategy documents wave at this. Ours is explicit: what capabilities you need, when, whether they're hired or trained or outsourced, and what the org chart looks like at each stage of the plan.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.s.b2.l1">Capability roadmap — what skills and roles are needed, and when</li>
 <li data-i18n="str.s.b2.l2">Hiring sequence — which roles to fill first, what seniority, realistic time-to-fill</li>
@@ -3592,6 +3102,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.s.b2.l6">Leadership succession — continuity planning for critical roles</li>
 </ul>
 <p class="use-typical" data-i18n="str.s.b2.typical">A strategy that needs five senior hires in year one is either wrong or unfunded. We model the realistic hiring cadence and adjust the plan's sequencing accordingly.</p>
+</details>
 </div>
 
 <div class="use-card">
@@ -3599,6 +3110,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="use-title" data-i18n="str.s.b3.title">The Investment</h3>
 <p class="use-subtitle" data-i18n="str.s.b3.subtitle">What it costs, over what timeline, and how to defend it.</p>
 <p class="use-body" data-i18n="str.s.b3.body">Strategy without a credible budget is aspiration. We build multi-year investment plans that translate the roadmap into annual spend, broken down into categories a CFO can actually work with — and packaged into a business case a board can approve.</p>
+<details class="more"><summary data-i18n="more.open">Show what is included</summary>
 <ul class="use-list">
 <li data-i18n="str.s.b3.l1">Multi-year investment plan — CapEx and OpEx modelling year by year</li>
 <li data-i18n="str.s.b3.l2">Categorised spend — infrastructure, licences, people, services, projects</li>
@@ -3608,14 +3120,16 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.s.b3.l6">Governance model — how decisions get made as the plan executes</li>
 </ul>
 <p class="use-typical" data-i18n="str.s.b3.typical">The investment case has to work at two levels: the total multi-year commitment, and each annual slice on its own. Both should be defendable in a boardroom without the rest of the deck.</p>
+</details>
 </div>
 
 </div>
 
-<h3 class="sub-section-head" data-i18n="str.s.seq.head">Standalone or sequenced</h3>
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.s.seq.head">Standalone or sequenced</summary>
 <p class="section-lede" data-i18n="str.s.seq.body">If you've done our Assessment, the Strategy &amp; Roadmap is faster — typically 1–2 weeks — because the current-state picture is already built and agreed. If you're coming in cold, or your state is already well-understood internally, we can start directly with the strategy work in a 2–4 week engagement. Either path produces the same final deliverables.</p>
-
-<h3 class="sub-section-head" data-i18n="str.s.deliv.head">What you take away</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.s.deliv.head">What you take away</summary>
 <ul class="use-list" style="max-width:680px;margin-top:1rem">
 <li data-i18n="str.s.deliv.b1">Multi-year IT roadmap, sequenced and dependency-mapped</li>
 <li data-i18n="str.s.deliv.b2">Target operating model and org evolution plan</li>
@@ -3624,11 +3138,12 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <li data-i18n="str.s.deliv.b5">Prioritised risk register with mitigation approach</li>
 <li data-i18n="str.s.deliv.b6">Board-ready business case and presentation materials</li>
 </ul>
-
-<h3 class="sub-section-head" data-i18n="str.s.next.head">What happens next</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.s.next.head">What happens next</summary>
 <p class="section-lede" data-i18n="str.s.next.body">Most clients execute the roadmap internally — that's the intent. Some ask us to stay on as Interim IT Director to deliver the first phases, particularly when the plan depends on senior leadership the company doesn't yet have. Either path works. The strategy is yours either way.</p>
-
-<div class="field-note"><span class="field-note-label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.strategy">A roadmap that names the things you should <em>stop doing</em> is worth more than one that only adds. Every IT strategy inherits five-year-old projects that survived because no one wanted the argument. We include the stop-list explicitly. Some clients tell us it's the most useful page in the document.</span></div>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.strategy">A roadmap that names the things you should stop doing is worth more than one that only adds. Every IT strategy inherits five-year-old projects that survived because no one wanted the argument. We include the stop-list explicitly. Some clients tell us it's the most useful page in the document.</span></div>
 
 </div>
 </section>
@@ -3666,8 +3181,8 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </div>
 </div>
 
-<h3 class="sub-section-head" data-i18n="str.i.shape.head">How the engagement runs</h3>
-
+<div class="folds">
+<details class="more sub"><summary data-i18n="str.i.shape.head">How the engagement runs</summary>
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
 <div class="target-label" data-i18n="str.i.sh1.label">Shape 01 · Part-time embedded</div>
@@ -3685,9 +3200,8 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <p class="target-body" data-i18n="str.i.sh3.body">For companies with strong day-to-day IT management but needing senior independent oversight.</p>
 </div>
 </div>
-
-<h3 class="sub-section-head" data-i18n="str.i.arc.head">The arc of an engagement</h3>
-
+</details>
+<details class="more sub"><summary data-i18n="str.i.arc.head">The arc of an engagement</summary>
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
 <div class="target-label" data-i18n="str.i.a1.label">Week 1–2 · Discovery &amp; assessment</div>
@@ -3702,17 +3216,15 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <p class="target-body" data-i18n="str.i.a3.body">Execute against the roadmap, adjust as reality demands. Prepare the organisation — and the role itself — for a permanent hire when the time is right.</p>
 </div>
 </div>
-
-<h3 class="sub-section-head" data-i18n="str.i.cur.head">Current engagements</h3>
-<p class="section-lede" data-i18n="str.i.cur.body">Two engagements are active — one with a Nordic life-science company, one with a Swedish medtech group — and a third starts shortly with a European clinical research organisation. We pick these engagements carefully: senior attention matters more than volume, and we'd rather turn work down than dilute it.</p>
-
-<h3 class="sub-section-head" data-i18n="str.i.not.head">What this isn't</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.i.not.head">What this isn't</summary>
 <p class="section-lede" data-i18n="str.i.not.body">We're not a staffing agency. We don't place IT contractors. An Interim IT Director engagement is a senior consulting relationship with an embedded presence — not body-shopping a resource into your org chart. That means longer scoping conversations up front, genuine fit checks both ways, and a real handover plan. It also means we don't take every engagement that's offered.</p>
-
-<h3 class="sub-section-head" data-i18n="str.i.end.head">End of engagement</h3>
+</details>
+<details class="more sub"><summary data-i18n="str.i.end.head">End of engagement</summary>
 <p class="section-lede" data-i18n="str.i.end.body">Interim engagements end one of three ways: the permanent hire arrives and we hand over; the scope narrows to advisory as the new team stabilises; or the original plan evolves and we scope a new engagement shape together. The intent from day one is a clean handover — not an open-ended extension.</p>
-
-<div class="field-note"><span class="field-note-label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.interim">"Permanent" IT Director hires are taking 6–9 months on average in the Nordic market right now, sometimes longer. That's the gap Interim engagements exist to cover — not a month, not two. If you're planning succession, start the Interim conversation before the current director gives notice, not after.</span></div>
+</details>
+</div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.interim">"Permanent" IT Director hires are taking 6–9 months on average in the Nordic market right now, sometimes longer. That's the gap Interim engagements exist to cover — not a month, not two. If you're planning succession, start the Interim conversation before the current director gives notice, not after.</span></div>
 
 </div>
 </section>
@@ -3748,7 +3260,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 <h3 class="sub-section-head" data-i18n="str.u.diff.head">How this is different</h3>
 <p class="section-lede" data-i18n="str.u.diff.body">Most consultancies' engagement models are upsell ladders. Ours isn't — we make more revenue per client when they engage across stages, but we make better engagements when clients only do the stages they actually need. Sometimes the best outcome of an Assessment is a clear report, a board conversation, and nothing else. That's a successful engagement.</p>
 
-<div class="field-note"><span class="field-note-label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.usage">The consulting industry's favourite trick is to make the end of an engagement feel like the start of a conversation about the next one. We try to do the opposite: the end of an engagement should feel like a handover, not a handshake. Clients who come back a year later come back because something new surfaced, not because we planted the seed.</span></div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.usage">The consulting industry's favourite trick is to make the end of an engagement feel like the start of a conversation about the next one. We try to do the opposite: the end of an engagement should feel like a handover, not a handshake. Clients who come back a year later come back because something new surfaced, not because we planted the seed.</span></div>
 
 </div>
 </section>
@@ -3863,7 +3375,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col1">Services</h2>
-<ul><li><a data-i18n="footer.services.gxp" href="/#services">GxP Systems</a></li><li><a data-i18n="footer.services.ai" href="/ai">AI Consulting</a></li><li><a data-i18n="footer.services.sec" href="/#security">IT Security</a></li><li><a data-i18n="footer.services.sat" href="/sat">Security Awareness Training</a></li><li><a data-i18n="footer.services.strat" href="/strategy" aria-current="page">IT Strategy</a></li></ul>
+<ul><li><a data-i18n="footer.services.gxp" href="/gxp">GxP Systems</a></li><li><a data-i18n="footer.services.ai" href="/ai">AI Consulting</a></li><li><a data-i18n="footer.services.sec" href="/#security">IT Security</a></li><li><a data-i18n="footer.services.sat" href="/sat">Security Awareness Training</a></li><li><a data-i18n="footer.services.strat" href="/strategy" aria-current="page">IT Strategy</a></li></ul>
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col.products">Products</h2>
@@ -4001,6 +3513,9 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
 })();</script>
 
 <script src="translations.js"></script>
+<script src="/motion.js"></script>
+<script src="/world.js" defer></script>
+<script src="/world-strategy.js" defer></script>
 <script>
 (function(){
   function getDict(){ return window.MSET_TRANSLATIONS || {}; }
@@ -4046,6 +3561,19 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
       }
       if (!replaced){ el.textContent = entry[lang]; }
     });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el){
+      var key = el.getAttribute('data-i18n-placeholder');
+      if (!el.hasAttribute('data-i18n-placeholder-en')){
+        el.setAttribute('data-i18n-placeholder-en', el.getAttribute('placeholder') || '');
+      }
+      if (lang === 'en'){
+        el.setAttribute('placeholder', el.getAttribute('data-i18n-placeholder-en'));
+        return;
+      }
+      var entry = dict[key];
+      if (!entry || !entry[lang]) return;
+      el.setAttribute('placeholder', entry[lang]);
+    });
   }
   var mo = new MutationObserver(function(muts){
     muts.forEach(function(m){ if (m.attributeName === 'data-lang') apply(); });
@@ -4066,6 +3594,7 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
   var supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   function getInitialLang(){
+    if (document.documentElement.hasAttribute('data-lang-sv')) return document.documentElement.lang;
     try {
       var hash = window.location.hash.replace('#','');
       if (SUPPORTED.indexOf(hash) !== -1) return hash;
@@ -4182,6 +3711,9 @@ nav.site-nav .nav-actions a.nav-cta{display:inline-flex;align-items:center;heigh
   document.querySelectorAll('.lang-pop button[data-lang]').forEach(function(btn){
     btn.addEventListener('click', function(e){
       e.stopPropagation();
+      try { localStorage.setItem(STORAGE_KEY, btn.dataset.lang); } catch(e){}
+      var to = document.documentElement.getAttribute('data-lang-' + btn.dataset.lang);
+      if (to && btn.dataset.lang !== document.documentElement.lang){ window.location.href = to + window.location.hash; return; }
       setLang(btn.dataset.lang);
       closeLangPop();
     });
