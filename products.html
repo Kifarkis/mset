@@ -1527,7 +1527,11 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 
 </style>
 <style id="products-2026-10">
-.prod-grid{grid-template-columns:repeat(3,1fr)}
+.prod-grid{grid-template-columns:repeat(2,1fr)}
+#products .service-header>div:only-child{text-align:left}
+@media (min-width:961px){#prodWorld .prod-scene canvas{aspect-ratio:2/1}.prod-grid .service-item{padding:2rem 2.25rem 2.25rem}.prod-grid .prod-actions{margin-top:auto;padding-top:8px}}
+@media (max-width:960px){#products .prod-grid .service-item{display:flex!important;padding:1.5rem 1.25rem 1.75rem!important}#products .prod-scene{max-width:none;width:100%}}
+.prod-grid .service-item .prod-badge{margin-bottom:0}.prod-grid .service-item .prod-scene{margin-top:0}
 @media (max-width:960px){.prod-grid{grid-template-columns:1fr}}
 .prod-badge{display:inline-block;align-self:flex-start;width:max-content;font:600 10px/1.8 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 10px;margin:0 0 12px}
 .prod-badge.live{background:#1B4A22;color:#F5F3ED}
@@ -1536,23 +1540,39 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .prod-legal a{color:#3B7D44;font-weight:600}
 .prod-legal+.prod-legal{margin-top:.6rem}
 .prod-film{margin:2.6rem auto 0;max-width:860px}
-.prod-film-title{font:500 1.45rem/1.25 'Fraunces',Georgia,serif;color:#0A1628;margin:0 0 .9rem;text-align:center}
+.prod-film-title{font:500 clamp(1.6rem,3.2vw,2.1rem)/1.2 'Fraunces',Georgia,serif;color:#0A1628;margin:0 0 .5rem;text-align:center}
+.prod-film-sub{margin:0 0 1.2rem;text-align:center;color:#46586B}
 .prod-film{scroll-margin-top:96px}
 .prod-film-pick{display:flex;width:max-content;max-width:100%;margin:0 auto 16px;padding:4px;gap:4px;border-radius:999px;background:#E3EEE4}
 .prod-film-pick[hidden]{display:none}
 .prod-film-pick button{font:600 .95rem/1.2 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 20px;min-height:44px;border:0;border-radius:999px;background:transparent;color:#1B4A22;cursor:pointer}
 .prod-film-pick button[aria-pressed="true"]{background:#1B4A22;color:#F5F3ED}
-.prod-film-pick button:focus-visible,.prod-film-link:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
+.prod-film-pick button:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
 .prod-film-pick button{white-space:nowrap}
 @media (max-width:360px){.prod-film-pick button{padding:10px 13px;font-size:.88rem}}
-.prod-film-link{align-self:center;padding:10px 0;color:#2E6E38;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .prod-film-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 14px}
 .prod-film-tabs[hidden]{display:none}
-.prod-film-tab{font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;cursor:pointer;background:transparent;color:#0A1628;border:1px solid rgba(10,22,40,.14)}
+.prod-film-tab{display:inline-flex;align-items:center;gap:8px;font:600 .9rem/1 'Plus Jakarta Sans',system-ui,sans-serif;padding:10px 16px 10px 13px;border-radius:999px;cursor:pointer;background:transparent;color:#0A1628;border:1px solid rgba(10,22,40,.14)}
 .prod-film-tab:hover{border-color:#3B7D44}
+.prod-film-tab::before{content:'';flex:none;border:solid transparent;border-width:5px 0 5px 8px;border-left-color:#3B7D44}
+.prod-film-tab.on::before{border-left-color:#fff}
+.prod-film-tab .t{font:500 .78rem/1 'JetBrains Mono',ui-monospace,monospace;color:#526477}
+.prod-film-tab.on .t{color:#fff}
 .prod-film-tab.on{background:#3B7D44;border-color:#3B7D44;color:#fff}
 .prod-film-tab:focus-visible{outline:2px solid #3B7D44;outline-offset:2px}
-.prod-film-frame{border-radius:14px;overflow:hidden;border:1px solid rgba(10,22,40,.14);background:#0A1628;aspect-ratio:1280/876}
+.prod-film-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 46%,rgba(10,22,40,.30),rgba(10,22,40,.62));color:#fff;font:600 1rem/1.35 'Plus Jakarta Sans',system-ui,sans-serif}
+.prod-film-play[hidden]{display:none}
+.pf-c{display:grid;place-items:center;width:clamp(64px,11vw,96px);aspect-ratio:1;border-radius:50%;background:#7EC389;box-shadow:0 0 0 8px rgba(255,255,255,.22),0 14px 34px rgba(0,0,0,.35);transition:transform .25s ease,background .25s ease}
+.pf-c svg{width:52%;height:52%;fill:#0A1628}
+.prod-film-play:hover .pf-c,.prod-film-play:focus-visible .pf-c{transform:scale(1.07);background:#9BD7A4}
+.prod-film-play:focus-visible{outline:3px solid #9BD7A4;outline-offset:-6px}
+.pf-l{background:rgba(10,22,40,.88);border-radius:12px;padding:9px 18px;text-align:center}
+.pf-l b{display:block;font-weight:600;font-size:1.05rem}
+.pf-l>span{font-weight:500;font-size:.9rem;color:#CFE6D3}
+@media (max-width:480px){.prod-film-play{gap:10px}.pf-l{padding:6px 14px}.pf-l b{font-size:.92rem}.pf-l>span{font-size:.8rem}}
+@media (prefers-reduced-motion:reduce){.pf-c{transition:none}}
+@media (max-width:640px){.prod-film-tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-20px;padding:3px 20px 8px;scroll-snap-type:x proximity;scrollbar-width:none}.prod-film-tabs::-webkit-scrollbar{display:none}.prod-film-tab{flex:none;scroll-snap-align:center}}
+.prod-film-frame{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(10,22,40,.14);background:#0A1628;aspect-ratio:1280/876}
 .prod-film-video{display:block;width:100%;height:100%}
 .prod-film-note{margin:.7rem 0 0;font-size:.9rem;color:var(--muted,#526477)}
 .prod-film-note a{color:#2E6E38;font-weight:600;white-space:nowrap}
@@ -1911,13 +1931,17 @@ body>#products{flex:1 0 auto}
 <div class="deep-row-label"><span>MSET Sign</span></div>
 <div class="deep-row-desc" data-i18n="nav.products.sign-desc">Electronic signatures for regulated work - SES, eID, QES and 21 CFR Part 11.</div>
 </a>
+<a class="deep-row" data-goatcounter-click="to-products-transcribe" data-goatcounter-title="To the transcribe product" href="/products#transcribe" role="menuitem">
+<div class="deep-row-label"><span>MSET Transcribe</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.transcribe-desc">Meeting transcription, with summaries and actions to share.</div>
+</a>
 <a class="deep-row" data-goatcounter-click="to-products-trust" data-goatcounter-title="To the trust product" href="/products#trust" role="menuitem">
 <div class="deep-row-label"><span>MSET Trust</span> <span class="soon" data-i18n="nav.soon">Coming soon</span></div>
 <div class="deep-row-desc" data-i18n="nav.products.trust-desc">A trust centre: your compliance status on the web, easy access for auditors.</div>
 </a>
-<a class="deep-row" data-goatcounter-click="to-products-transcribe" data-goatcounter-title="To the transcribe product" href="/products#transcribe" role="menuitem">
-<div class="deep-row-label"><span>MSET Transcribe</span></div>
-<div class="deep-row-desc" data-i18n="nav.products.transcribe-desc">Meeting transcription, with summaries and actions to share.</div>
+<a class="deep-row" data-goatcounter-click="to-products-appointments" data-goatcounter-title="To the appointments product" href="/products#appointments" role="menuitem">
+<div class="deep-row-label"><span>MSET Appointments</span> <span class="soon" data-i18n="nav.soon">Coming soon</span></div>
+<div class="deep-row-desc" data-i18n="nav.products.appt-desc">Bookings and payments on your own website.</div>
 </a>
 <a class="deep-row primary" href="/products" role="menuitem">
 <div class="deep-row-label"><span data-i18n="nav.products.all">All products</span> <span class="arrow">→</span></div>
@@ -1984,9 +2008,8 @@ body>#products{flex:1 0 auto}
 <div>
 <span class="eyebrow num" data-i18n="prod.eyebrow">Products</span>
 <h1 class="section-title"><span data-i18n="prod.h1.1">Software we build for</span> <em data-i18n="prod.h1.2">regulated teams.</em></h1>
-<p class="section-lede" data-i18n="prod.lede">The same standards we hold our clients to - validated, documented, and clear about where your data goes. MSET Sign and MSET Transcribe are available now; MSET Trust is on its way, ask us if you want to be among the first.</p>
+<p class="section-lede" data-i18n="prod.lede">The same standards we hold our clients to - validated, documented, and clear about where your data goes. MSET Sign and MSET Transcribe are available now; MSET Trust and MSET Appointments are on their way, ask us if you want to be among the first.</p>
 </div>
-<div><a class="btn btn-ghost" data-i18n="prod.cta" href="/#contact">Ask about early access</a></div>
 </div>
 <div class="service-items stagger prod-grid" id="prodWorld" data-film-loop="12" data-steps="p1:.5 p2:2.0 p3:3.8 p4:5.4 p5:7.0">
 <div class="service-item" id="sign">
@@ -2000,13 +2023,6 @@ body>#products{flex:1 0 auto}
 <a class="btn btn-ghost" data-i18n="prod.sign.more" data-goatcounter-click="to-sign-app" data-goatcounter-title="To MSET Sign" data-sign-href="#eidas" href="https://sign.mset.app/#eidas" target="_blank" rel="noopener">What SES, AdES and QES mean</a>
 </div>
 </div>
-<div class="service-item" id="trust">
-<span class="prod-badge" data-i18n="nav.soon">Coming soon</span>
-<div class="prod-scene ps-trust"><canvas id="prodCanvas1" aria-hidden="true"></canvas><svg viewBox="0 0 300 150" aria-hidden="true"><rect class="panel" x="70" y="12" width="160" height="126" rx="9"/><g class="row r0"><rect class="rw" x="82" y="24" width="136" height="24" rx="5"/><path class="dc" d="M90 29h7l4 4v10h-11z"/><path class="ln" d="M108 36h58"/><path class="ck" pathLength="1" d="M198 36l4 4 7.500-8"/></g><g class="row r1"><rect class="rw" x="82" y="54" width="136" height="24" rx="5"/><path class="dc" d="M90 59h7l4 4v10h-11z"/><path class="ln" d="M108 66h46"/><g class="lk"><rect x="196" y="61" width="15" height="11" rx="2.500"/><path class="sh" d="M199.500 61v-3.500a4 4 0 0 1 8 0v3.500"/></g><path class="ck" pathLength="1" d="M198 66l4 4 7.500-8"/></g><g class="row r2"><rect class="rw" x="82" y="84" width="136" height="24" rx="5"/><path class="dc" d="M90 89h7l4 4v10h-11z"/><path class="ln" d="M108 96h66"/><g class="lk"><rect x="196" y="91" width="15" height="11" rx="2.500"/><path class="sh" d="M199.500 91v-3.500a4 4 0 0 1 8 0v3.500"/></g><path class="ck" pathLength="1" d="M198 96l4 4 7.500-8"/></g><g class="nda"><rect x="96" y="112" width="108" height="19" rx="9.500"/><path class="ln" d="M108 121.500h26"/><path class="ink" pathLength="1" d="M144 124c3-8 5-8 6-2s4 4 6-2 5-3 6 1 6 1 9-2"/><path class="ck" pathLength="1" d="M184 121.500l3.200 3.200 6-6.600"/></g></svg></div>
-<h2 class="service-item-title">MSET Trust</h2>
-<p class="service-item-body" data-i18n="prod.trust.body">A trust centre for your security and quality documents. Show your compliance status on the web, give auditors easy access, and let customers sign an NDA with MSET Sign to see the rest - no email back and forth.</p>
-<ul class="service-item-list"><li data-i18n="prod.trust.l1">Your compliance status on the web</li><li data-i18n="prod.trust.l2">Easy access for auditors</li><li data-i18n="prod.trust.l3">Who saw what, and when</li></ul>
-</div>
 <div class="service-item" id="transcribe">
 <span class="prod-badge live" data-i18n="prod.badge.live">Available now</span>
 <div class="prod-scene ps-trans"><canvas id="prodCanvas2" aria-hidden="true"></canvas><svg viewBox="0 0 300 150" aria-hidden="true"><g class="wave"><rect x="82.0" y="68.0" width="4.400" height="14" rx="2.200" style="--i:0"/><rect x="90.2" y="62.0" width="4.400" height="26" rx="2.200" style="--i:1"/><rect x="98.4" y="55.0" width="4.400" height="40" rx="2.200" style="--i:2"/><rect x="106.6" y="64.0" width="4.400" height="22" rx="2.200" style="--i:3"/><rect x="114.8" y="48.0" width="4.400" height="54" rx="2.200" style="--i:4"/><rect x="123.0" y="58.0" width="4.400" height="34" rx="2.200" style="--i:5"/><rect x="131.2" y="44.0" width="4.400" height="62" rx="2.200" style="--i:6"/><rect x="139.4" y="53.0" width="4.400" height="44" rx="2.200" style="--i:7"/><rect x="147.6" y="61.0" width="4.400" height="28" rx="2.200" style="--i:8"/><rect x="155.8" y="46.0" width="4.400" height="58" rx="2.200" style="--i:9"/><rect x="164.0" y="57.0" width="4.400" height="36" rx="2.200" style="--i:10"/><rect x="172.2" y="50.0" width="4.400" height="50" rx="2.200" style="--i:11"/><rect x="180.4" y="63.0" width="4.400" height="24" rx="2.200" style="--i:12"/><rect x="188.6" y="54.0" width="4.400" height="42" rx="2.200" style="--i:13"/><rect x="196.8" y="66.0" width="4.400" height="18" rx="2.200" style="--i:14"/><rect x="205.0" y="59.0" width="4.400" height="32" rx="2.200" style="--i:15"/><rect x="213.2" y="69.0" width="4.400" height="12" rx="2.200" style="--i:16"/></g><g class="text"><g class="tl t0"><circle class="sp0" cx="80" cy="26" r="6"/><rect x="94" y="20" width="118" height="4.500" rx="2.200"/><rect class="dim" x="94" y="28.5" width="84" height="4.500" rx="2.200"/></g><g class="tl t1"><circle class="sp1" cx="80" cy="50" r="6"/><rect x="94" y="44" width="96" height="4.500" rx="2.200"/><rect class="dim" x="94" y="52.5" width="122" height="4.500" rx="2.200"/></g><g class="tl t2"><circle class="sp0" cx="80" cy="74" r="6"/><rect x="94" y="68" width="126" height="4.500" rx="2.200"/><rect class="dim" x="94" y="76.5" width="60" height="4.500" rx="2.200"/></g></g><g class="todo d0"><rect class="bx" x="74" y="97" width="14" height="14" rx="3.500"/><path class="ck" pathLength="1" d="M77.500 104l2.800 2.800 4.800-5.400"/><rect x="94" y="101.8" width="92" height="4.500" rx="2.200"/></g><g class="todo d1"><rect class="bx" x="74" y="119" width="14" height="14" rx="3.500"/><path class="ck" pathLength="1" d="M77.500 126l2.800 2.800 4.800-5.400"/><rect x="94" y="123.8" width="74" height="4.500" rx="2.200"/></g></svg></div>
@@ -2016,35 +2032,55 @@ body>#products{flex:1 0 auto}
 <div class="prod-actions">
 <a class="btn btn-forest" data-i18n="prod.transcribe.try" data-goatcounter-click="try-transcribe" data-goatcounter-title="Try MSET Transcribe" data-transcribe-href="" href="https://transcribe.mset.app/" target="_blank" rel="noopener">Try MSET Transcribe</a>
 <a class="btn btn-ghost" data-i18n="prod.transcribe.who" data-goatcounter-click="to-transcribe-privacy" data-goatcounter-title="Who can read a meeting" data-transcribe-href="#privacy" href="https://transcribe.mset.app/#privacy" target="_blank" rel="noopener">Who can read a meeting</a>
-<a class="prod-film-link" data-i18n="prod.transcribe.film" data-goatcounter-click="show-film-transcribe" data-goatcounter-title="See it in 40 seconds" data-show-film="tr-minutes" href="https://transcribe.mset.app/films/from-recording-to-minutes">See it in 40 seconds</a>
+</div>
+</div>
+<div class="service-item" id="trust">
+<span class="prod-badge" data-i18n="nav.soon">Coming soon</span>
+<div class="prod-scene ps-trust"><canvas id="prodCanvas1" aria-hidden="true"></canvas><svg viewBox="0 0 300 150" aria-hidden="true"><rect class="panel" x="70" y="12" width="160" height="126" rx="9"/><g class="row r0"><rect class="rw" x="82" y="24" width="136" height="24" rx="5"/><path class="dc" d="M90 29h7l4 4v10h-11z"/><path class="ln" d="M108 36h58"/><path class="ck" pathLength="1" d="M198 36l4 4 7.500-8"/></g><g class="row r1"><rect class="rw" x="82" y="54" width="136" height="24" rx="5"/><path class="dc" d="M90 59h7l4 4v10h-11z"/><path class="ln" d="M108 66h46"/><g class="lk"><rect x="196" y="61" width="15" height="11" rx="2.500"/><path class="sh" d="M199.500 61v-3.500a4 4 0 0 1 8 0v3.500"/></g><path class="ck" pathLength="1" d="M198 66l4 4 7.500-8"/></g><g class="row r2"><rect class="rw" x="82" y="84" width="136" height="24" rx="5"/><path class="dc" d="M90 89h7l4 4v10h-11z"/><path class="ln" d="M108 96h66"/><g class="lk"><rect x="196" y="91" width="15" height="11" rx="2.500"/><path class="sh" d="M199.500 91v-3.500a4 4 0 0 1 8 0v3.500"/></g><path class="ck" pathLength="1" d="M198 96l4 4 7.500-8"/></g><g class="nda"><rect x="96" y="112" width="108" height="19" rx="9.500"/><path class="ln" d="M108 121.500h26"/><path class="ink" pathLength="1" d="M144 124c3-8 5-8 6-2s4 4 6-2 5-3 6 1 6 1 9-2"/><path class="ck" pathLength="1" d="M184 121.500l3.200 3.200 6-6.600"/></g></svg></div>
+<h2 class="service-item-title">MSET Trust</h2>
+<p class="service-item-body" data-i18n="prod.trust.body">A trust centre for your security and quality documents. Show your compliance status on the web, give auditors easy access, and let customers sign an NDA with MSET Sign to see the rest - no email back and forth.</p>
+<ul class="service-item-list"><li data-i18n="prod.trust.l1">Your compliance status on the web</li><li data-i18n="prod.trust.l2">Easy access for auditors</li><li data-i18n="prod.trust.l3">Who saw what, and when</li></ul>
+<div class="prod-actions">
+<a class="btn btn-ghost" data-i18n="prod.trust.ask" data-goatcounter-click="ask-trust" data-goatcounter-title="Ask about MSET Trust" data-ask="MSET Trust" href="#contact">Ask about MSET Trust</a>
+</div>
+</div>
+<div class="service-item" id="appointments">
+<span class="prod-badge" data-i18n="nav.soon">Coming soon</span>
+<div class="prod-scene ps-appt"><canvas id="prodCanvas3" aria-hidden="true"></canvas><svg viewBox="0 0 300 150" aria-hidden="true"><rect class="panel" x="72" y="12" width="156" height="118" rx="9"/><path class="bar" d="M72 38V21a9 9 0 0 1 9-9h138a9 9 0 0 1 9 9v17z"/><path class="hl" d="M84 25h44"/><circle class="hd" cx="206" cy="25" r="3.500"/><circle class="hd" cx="216" cy="25" r="3.500"/><rect class="cell busy" x="82" y="50" width="24" height="20" rx="4"/><rect class="cell busy" x="110" y="50" width="24" height="20" rx="4"/><rect class="cell" x="138" y="50" width="24" height="20" rx="4"/><rect class="cell busy" x="166" y="50" width="24" height="20" rx="4"/><rect class="cell" x="194" y="50" width="24" height="20" rx="4"/><rect class="cell" x="82" y="75" width="24" height="20" rx="4"/><rect class="cell" x="110" y="75" width="24" height="20" rx="4"/><rect class="cell busy" x="138" y="75" width="24" height="20" rx="4"/><rect class="cell" x="166" y="75" width="24" height="20" rx="4"/><rect class="cell busy" x="194" y="75" width="24" height="20" rx="4"/><rect class="cell busy" x="82" y="100" width="24" height="20" rx="4"/><rect class="cell busy" x="110" y="100" width="24" height="20" rx="4"/><rect class="cell" x="138" y="100" width="24" height="20" rx="4"/><rect class="cell" x="166" y="100" width="24" height="20" rx="4"/><rect class="cell busy" x="194" y="100" width="24" height="20" rx="4"/><g class="new n1"><rect x="110" y="75" width="24" height="20" rx="4"/><path class="ck" pathLength="1" d="M116.500 85l4 4 7.500-8"/></g><g class="new n2"><rect x="166" y="100" width="24" height="20" rx="4"/><path class="ck" pathLength="1" d="M172.500 110l4 4 7.500-8"/></g><g class="coin"><circle cx="258" cy="85" r="14"/><circle class="in" cx="258" cy="85" r="10"/><path class="ck" pathLength="1" d="M252.500 85.500l4 4 7.500-8"/></g><g class="who"><circle cx="40" cy="85" r="14"/><circle class="h" cx="40" cy="80.500" r="4.500"/><path class="h" d="M32 93c1.600-5.500 14.400-5.500 16 0"/></g></svg></div>
+<h2 class="service-item-title">MSET Appointments</h2>
+<p class="service-item-body" data-i18n="prod.appt.body">Bookings and payments on your own website. Your client picks a time, pays a booking fee or the full price, and gets a confirmation. For hairdressers, therapists, trainers, advisers and others who sell their time.</p>
+<ul class="service-item-list"><li data-i18n="prod.appt.l1">Your clients book on your own website</li><li data-i18n="prod.appt.l2">Take a booking fee or the full price</li><li data-i18n="prod.appt.l3">Your own rules for cancelling and refunds</li></ul>
+<div class="prod-actions">
+<a class="btn btn-ghost" data-i18n="prod.appt.ask" data-goatcounter-click="ask-appointments" data-goatcounter-title="Ask about MSET Appointments" data-ask="MSET Appointments" href="#contact">Ask about MSET Appointments</a>
 </div>
 </div>
 </div>
 <button type="button" class="film-button" aria-label="Pause the animation" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
 <div class="prod-film" id="films">
-<h2 class="prod-film-title" id="sign-film" data-i18n="prod.film.h">See how it is done</h2>
+<h2 class="prod-film-title" id="sign-film" data-i18n="prod.film.h">Watch MSET Sign and MSET Transcribe in action</h2>
+<p class="prod-film-sub" data-i18n="prod.film.sub">16 short videos, each under a minute. Narration in English.</p>
 <div class="prod-film-pick" role="group" aria-label="Choose a product" data-i18n-aria="aria.film-product" hidden><button type="button" aria-pressed="true" data-product="sign">MSET Sign</button><button type="button" aria-pressed="false" data-product="transcribe" data-goatcounter-click="films-transcribe" data-goatcounter-title="Films: MSET Transcribe">MSET Transcribe</button></div>
 <div class="prod-film-tabs" data-product="sign" role="group" aria-label="Choose a film" data-i18n-aria="aria.sign-films" hidden>
-<button type="button" class="prod-film-tab on" aria-pressed="true" data-film="send" data-src="https://sign.mset.app/static/media/sign-send.mp4" data-poster="/media/sign-send.jpg" data-page="https://sign.mset.app/films/send-a-document" data-goatcounter-click="film-send" data-goatcounter-title="Film: Send a document" data-i18n="prod.film.send">Send a document</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="sign" data-src="https://sign.mset.app/static/media/sign-sign.mp4" data-poster="https://sign.mset.app/static/media/sign-sign.jpg" data-page="https://sign.mset.app/films/what-your-signer-sees" data-goatcounter-click="film-sign" data-goatcounter-title="Film: Sign it" data-i18n="prod.film.sign">Sign it</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="template" data-src="https://sign.mset.app/static/media/sign-template.mp4" data-poster="https://sign.mset.app/static/media/sign-template.jpg" data-page="https://sign.mset.app/films/make-it-a-template" data-goatcounter-click="film-template" data-goatcounter-title="Film: Make it a template" data-i18n="prod.film.template">Make it a template</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="follow" data-src="https://sign.mset.app/static/media/sign-follow.mp4" data-poster="https://sign.mset.app/static/media/sign-follow.jpg" data-page="https://sign.mset.app/films/follow-a-document-to-completion" data-goatcounter-click="film-follow" data-goatcounter-title="Film: Follow it to completion" data-i18n="prod.film.follow">Follow it to completion</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="check" data-src="https://sign.mset.app/static/media/sign-check.mp4" data-poster="https://sign.mset.app/static/media/sign-check.jpg" data-page="https://sign.mset.app/films/check-a-signed-document" data-goatcounter-click="film-check" data-goatcounter-title="Film: Check a signed document" data-i18n="prod.film.check">Check a signed document</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="order" data-src="https://sign.mset.app/static/media/sign-order.mp4" data-poster="https://sign.mset.app/static/media/sign-order.jpg" data-page="https://sign.mset.app/films/signing-order-reminders-and-a-deadline" data-goatcounter-click="film-order" data-goatcounter-title="Film: Order, reminders, deadline" data-i18n="prod.film.order">Order, reminders, deadline</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="team" data-src="https://sign.mset.app/static/media/sign-team.mp4" data-poster="https://sign.mset.app/static/media/sign-team.jpg" data-page="https://sign.mset.app/films/set-up-your-team" data-goatcounter-click="film-team" data-goatcounter-title="Film: Set up your team" data-i18n="prod.film.team">Set up your team</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="part11" data-src="https://sign.mset.app/static/media/sign-part11.mp4" data-poster="https://sign.mset.app/static/media/sign-part11.jpg" data-page="https://sign.mset.app/films/a-part-11-signature" data-goatcounter-click="film-part11" data-goatcounter-title="Film: A Part 11 signature" data-i18n="prod.film.part11">A Part 11 signature</button>
+<button type="button" class="prod-film-tab on" aria-pressed="true" data-film="send" data-src="https://sign.mset.app/static/media/sign-send.mp4" data-poster="/media/sign-send.jpg" data-page="https://sign.mset.app/films/send-a-document" data-goatcounter-click="film-send" data-goatcounter-title="Film: Send a document"><span data-i18n="prod.film.send">Send a document</span> <span class="t">0:43</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="sign" data-src="https://sign.mset.app/static/media/sign-sign.mp4" data-poster="https://sign.mset.app/static/media/sign-sign.jpg" data-page="https://sign.mset.app/films/what-your-signer-sees" data-goatcounter-click="film-sign" data-goatcounter-title="Film: Sign it"><span data-i18n="prod.film.sign">Sign it</span> <span class="t">0:38</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="template" data-src="https://sign.mset.app/static/media/sign-template.mp4" data-poster="https://sign.mset.app/static/media/sign-template.jpg" data-page="https://sign.mset.app/films/make-it-a-template" data-goatcounter-click="film-template" data-goatcounter-title="Film: Make it a template"><span data-i18n="prod.film.template">Make it a template</span> <span class="t">0:52</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="follow" data-src="https://sign.mset.app/static/media/sign-follow.mp4" data-poster="https://sign.mset.app/static/media/sign-follow.jpg" data-page="https://sign.mset.app/films/follow-a-document-to-completion" data-goatcounter-click="film-follow" data-goatcounter-title="Film: Follow it to completion"><span data-i18n="prod.film.follow">Follow it to completion</span> <span class="t">0:57</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="check" data-src="https://sign.mset.app/static/media/sign-check.mp4" data-poster="https://sign.mset.app/static/media/sign-check.jpg" data-page="https://sign.mset.app/films/check-a-signed-document" data-goatcounter-click="film-check" data-goatcounter-title="Film: Check a signed document"><span data-i18n="prod.film.check">Check a signed document</span> <span class="t">0:36</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="order" data-src="https://sign.mset.app/static/media/sign-order.mp4" data-poster="https://sign.mset.app/static/media/sign-order.jpg" data-page="https://sign.mset.app/films/signing-order-reminders-and-a-deadline" data-goatcounter-click="film-order" data-goatcounter-title="Film: Order, reminders, deadline"><span data-i18n="prod.film.order">Order, reminders, deadline</span> <span class="t">0:51</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="team" data-src="https://sign.mset.app/static/media/sign-team.mp4" data-poster="https://sign.mset.app/static/media/sign-team.jpg" data-page="https://sign.mset.app/films/set-up-your-team" data-goatcounter-click="film-team" data-goatcounter-title="Film: Set up your team"><span data-i18n="prod.film.team">Set up your team</span> <span class="t">0:33</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="part11" data-src="https://sign.mset.app/static/media/sign-part11.mp4" data-poster="https://sign.mset.app/static/media/sign-part11.jpg" data-page="https://sign.mset.app/films/a-part-11-signature" data-goatcounter-click="film-part11" data-goatcounter-title="Film: A Part 11 signature"><span data-i18n="prod.film.part11">A Part 11 signature</span> <span class="t">0:56</span></button>
 </div>
 <div class="prod-film-tabs" data-product="transcribe" role="group" aria-label="Choose a film" data-i18n-aria="aria.sign-films" hidden>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-minutes" data-src="https://transcribe.mset.app/media/transcribe-minutes-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-minutes.jpg" data-page="https://transcribe.mset.app/films/from-recording-to-minutes" data-goatcounter-click="film-tr-minutes" data-goatcounter-title="Film: From recording to minutes" data-i18n="prod.film.tr.minutes">From recording to minutes</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-followup" data-src="https://transcribe.mset.app/media/transcribe-followup-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-followup.jpg" data-page="https://transcribe.mset.app/films/after-the-meeting" data-goatcounter-click="film-tr-followup" data-goatcounter-title="Film: After the meeting" data-i18n="prod.film.tr.followup">After the meeting</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-share" data-src="https://transcribe.mset.app/media/transcribe-share-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-share.jpg" data-page="https://transcribe.mset.app/films/share-and-review" data-goatcounter-click="film-tr-share" data-goatcounter-title="Film: Share and review" data-i18n="prod.film.tr.share">Share and review</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-sign" data-src="https://transcribe.mset.app/media/transcribe-sign-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-sign.jpg" data-page="https://transcribe.mset.app/films/from-final-minutes-to-signature" data-goatcounter-click="film-tr-sign" data-goatcounter-title="Film: Final minutes, signed" data-i18n="prod.film.tr.sign">Final minutes, signed</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-prep" data-src="https://transcribe.mset.app/media/transcribe-prep-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-prep.jpg" data-page="https://transcribe.mset.app/films/before-the-meeting" data-goatcounter-click="film-tr-prep" data-goatcounter-title="Film: Before the meeting" data-i18n="prod.film.tr.prep">Before the meeting</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-ask" data-src="https://transcribe.mset.app/media/transcribe-ask-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-ask.jpg" data-page="https://transcribe.mset.app/films/ask-your-meetings" data-goatcounter-click="film-tr-ask" data-goatcounter-title="Film: Ask your meetings" data-i18n="prod.film.tr.ask">Ask your meetings</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-offrecord" data-src="https://transcribe.mset.app/media/transcribe-offrecord-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-offrecord.jpg" data-page="https://transcribe.mset.app/films/off-the-record" data-goatcounter-click="film-tr-offrecord" data-goatcounter-title="Film: Off the record" data-i18n="prod.film.tr.offrecord">Off the record</button>
-<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-verify" data-src="https://transcribe.mset.app/media/transcribe-verify-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-verify.jpg" data-page="https://transcribe.mset.app/films/check-an-ai-written-file" data-goatcounter-click="film-tr-verify" data-goatcounter-title="Film: Check an AI-written file" data-i18n="prod.film.tr.verify">Check an AI-written file</button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-minutes" data-src="https://transcribe.mset.app/media/transcribe-minutes-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-minutes.jpg" data-page="https://transcribe.mset.app/films/from-recording-to-minutes" data-goatcounter-click="film-tr-minutes" data-goatcounter-title="Film: From recording to minutes"><span data-i18n="prod.film.tr.minutes">From recording to minutes</span> <span class="t">0:41</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-followup" data-src="https://transcribe.mset.app/media/transcribe-followup-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-followup.jpg" data-page="https://transcribe.mset.app/films/after-the-meeting" data-goatcounter-click="film-tr-followup" data-goatcounter-title="Film: After the meeting"><span data-i18n="prod.film.tr.followup">After the meeting</span> <span class="t">0:31</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-share" data-src="https://transcribe.mset.app/media/transcribe-share-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-share.jpg" data-page="https://transcribe.mset.app/films/share-and-review" data-goatcounter-click="film-tr-share" data-goatcounter-title="Film: Share and review"><span data-i18n="prod.film.tr.share">Share and review</span> <span class="t">0:51</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-sign" data-src="https://transcribe.mset.app/media/transcribe-sign-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-sign.jpg" data-page="https://transcribe.mset.app/films/from-final-minutes-to-signature" data-goatcounter-click="film-tr-sign" data-goatcounter-title="Film: Final minutes, signed"><span data-i18n="prod.film.tr.sign">Final minutes, signed</span> <span class="t">0:25</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-prep" data-src="https://transcribe.mset.app/media/transcribe-prep-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-prep.jpg" data-page="https://transcribe.mset.app/films/before-the-meeting" data-goatcounter-click="film-tr-prep" data-goatcounter-title="Film: Before the meeting"><span data-i18n="prod.film.tr.prep">Before the meeting</span> <span class="t">0:30</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-ask" data-src="https://transcribe.mset.app/media/transcribe-ask-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-ask.jpg" data-page="https://transcribe.mset.app/films/ask-your-meetings" data-goatcounter-click="film-tr-ask" data-goatcounter-title="Film: Ask your meetings"><span data-i18n="prod.film.tr.ask">Ask your meetings</span> <span class="t">0:21</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-offrecord" data-src="https://transcribe.mset.app/media/transcribe-offrecord-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-offrecord.jpg" data-page="https://transcribe.mset.app/films/off-the-record" data-goatcounter-click="film-tr-offrecord" data-goatcounter-title="Film: Off the record"><span data-i18n="prod.film.tr.offrecord">Off the record</span> <span class="t">0:39</span></button>
+<button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-verify" data-src="https://transcribe.mset.app/media/transcribe-verify-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-verify.jpg" data-page="https://transcribe.mset.app/films/check-an-ai-written-file" data-goatcounter-click="film-tr-verify" data-goatcounter-title="Film: Check an AI-written file"><span data-i18n="prod.film.tr.verify">Check an AI-written file</span> <span class="t">0:25</span></button>
 </div>
-<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="A short film of the product" data-i18n-aria="aria.sign-film"></video></div>
+<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="A short film of the product" data-i18n-aria="aria.sign-film"></video><button type="button" class="prod-film-play" data-goatcounter-click="play-send" data-goatcounter-title="Film played" hidden><span class="pf-c"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14l11.500-7z"/></svg></span><span class="pf-l"><b></b> <span><span data-i18n="prod.film.play">Play</span> · <span class="pf-t"></span></span></span></button></div>
 <p class="prod-film-note"><span class="prod-film-about" data-film="send" data-i18n="prod.film.about.send">Sending a document, 43 seconds.</span><span class="prod-film-about" data-film="sign" data-i18n="prod.film.about.sign" hidden>What the signer sees, 38 seconds.</span><span class="prod-film-about" data-film="template" data-i18n="prod.film.about.template" hidden>Making a template, 52 seconds.</span><span class="prod-film-about" data-film="follow" data-i18n="prod.film.about.follow" hidden>Following a document to completion, 57 seconds.</span><span class="prod-film-about" data-film="check" data-i18n="prod.film.about.check" hidden>Checking a signed document yourself, 36 seconds.</span><span class="prod-film-about" data-film="order" data-i18n="prod.film.about.order" hidden>Signing order, reminders and a deadline, 51 seconds.</span><span class="prod-film-about" data-film="team" data-i18n="prod.film.about.team" hidden>Setting up your team, 33 seconds.</span><span class="prod-film-about" data-film="part11" data-i18n="prod.film.about.part11" hidden>A 21 CFR Part 11 signature, 56 seconds.</span><span class="prod-film-about" data-film="tr-minutes" data-i18n="prod.film.about.tr.minutes" hidden>From a recording to finished minutes, 41 seconds.</span><span class="prod-film-about" data-film="tr-followup" data-i18n="prod.film.about.tr.followup" hidden>What you do after the meeting, 31 seconds.</span><span class="prod-film-about" data-film="tr-share" data-i18n="prod.film.about.tr.share" hidden>Sharing a meeting and having it reviewed, 51 seconds.</span><span class="prod-film-about" data-film="tr-sign" data-i18n="prod.film.about.tr.sign" hidden>Having the final minutes signed, 25 seconds.</span><span class="prod-film-about" data-film="tr-prep" data-i18n="prod.film.about.tr.prep" hidden>Getting ready for the next meeting, 30 seconds.</span><span class="prod-film-about" data-film="tr-ask" data-i18n="prod.film.about.tr.ask" hidden>Asking a question across your meetings, 21 seconds.</span><span class="prod-film-about" data-film="tr-offrecord" data-i18n="prod.film.about.tr.offrecord" hidden>Taking something out of the minutes, 39 seconds.</span><span class="prod-film-about" data-film="tr-verify" data-i18n="prod.film.about.tr.verify" hidden>Checking a file written by AI, 25 seconds.</span> <span class="prod-film-of" data-product="sign" data-i18n="prod.film.note">Recorded in MSET Sign with demonstration data. Narration and captions in English.</span><span class="prod-film-of" data-product="transcribe" data-i18n="prod.film.note.tr" hidden>Recorded in MSET Transcribe with demonstration data. Narration and captions in English.</span> <a id="signFilmPage" href="https://sign.mset.app/films/send-a-document" target="_blank" rel="noopener" data-i18n="prod.film.read">Read what this film says</a></p>
 </div>
 <p class="prod-legal"><span data-i18n="prod.legal">One data processing agreement covers every product -</span> <a href="/dpa" data-i18n="prod.legal.link">read it here</a>.</p>
@@ -2074,7 +2110,7 @@ body>#products{flex:1 0 auto}
 <div class="fs-group"><label data-i18n="form.email" for="email">Email address</label><input autocomplete="email" id="email" name="email" data-i18n-placeholder="form.ph.email" placeholder="you@company.se" required="" type="email"/></div>
 <div class="fs-group"><label data-i18n="form.company" for="company">Company</label><input autocomplete="organization" id="company" name="company" data-i18n-placeholder="form.ph.company" placeholder="Optional" type="text"/></div>
 </div>
-<div class="fs-group"><label data-i18n="form.interest" for="topic">I&#x27;m interested in</label><select id="topic" name="interest" required=""><option data-i18n="form.select" value="">Select a subject...</option><optgroup data-i18n-label="form.grp.consulting" label="Consulting"><option data-i18n="form.opt.gxp" value="GxP Systems &amp; Validation">GxP Systems &amp; Validation</option><option data-i18n="form.opt.ai" value="AI Strategy &amp; Implementation">AI Strategy &amp; Implementation</option><option data-i18n="form.opt.sec" value="IT Security">IT Security</option><option data-i18n="form.opt.sat" value="Security Awareness Training">Security Awareness Training</option><option data-i18n="form.opt.net" value="Network &amp; WiFi">Network &amp; WiFi</option><option data-i18n="form.opt.strat" value="IT Strategy &amp; Leadership">IT Strategy &amp; Leadership</option><option data-i18n="form.opt.interim" value="Interim IT Director">Interim IT Director</option><option data-i18n="form.opt.assess" value="Independent IT Assessment">Independent IT Assessment</option><option data-i18n="form.opt.other" value="Something else">Something else</option></optgroup><optgroup data-i18n-label="form.grp.products" label="Products"><option data-i18n="form.opt.sign" value="MSET Sign">MSET Sign - electronic signatures</option><option data-i18n="form.opt.trust" value="MSET Trust">MSET Trust - trust centre</option><option data-i18n="form.opt.transcribe" value="MSET Transcribe">MSET Transcribe - meeting transcription</option></optgroup></select></div>
+<div class="fs-group"><label data-i18n="form.interest" for="topic">I&#x27;m interested in</label><select id="topic" name="interest" required=""><option data-i18n="form.select" value="">Select a subject...</option><optgroup data-i18n-label="form.grp.consulting" label="Consulting"><option data-i18n="form.opt.gxp" value="GxP Systems &amp; Validation">GxP Systems &amp; Validation</option><option data-i18n="form.opt.ai" value="AI Strategy &amp; Implementation">AI Strategy &amp; Implementation</option><option data-i18n="form.opt.sec" value="IT Security">IT Security</option><option data-i18n="form.opt.sat" value="Security Awareness Training">Security Awareness Training</option><option data-i18n="form.opt.net" value="Network &amp; WiFi">Network &amp; WiFi</option><option data-i18n="form.opt.strat" value="IT Strategy &amp; Leadership">IT Strategy &amp; Leadership</option><option data-i18n="form.opt.interim" value="Interim IT Director">Interim IT Director</option><option data-i18n="form.opt.assess" value="Independent IT Assessment">Independent IT Assessment</option><option data-i18n="form.opt.other" value="Something else">Something else</option></optgroup><optgroup data-i18n-label="form.grp.products" label="Products"><option data-i18n="form.opt.sign" value="MSET Sign">MSET Sign - electronic signatures</option><option data-i18n="form.opt.transcribe" value="MSET Transcribe">MSET Transcribe - meeting transcription</option><option data-i18n="form.opt.trust" value="MSET Trust">MSET Trust - trust centre</option><option data-i18n="form.opt.appointments" value="MSET Appointments">MSET Appointments - bookings and payments</option></optgroup></select></div>
 <div aria-live="polite" id="pqMount"></div>
 <div class="fs-group"><label data-i18n="form.message" for="message">Your message</label><textarea id="message" name="message" data-i18n-placeholder="form.ph.message" placeholder="Tell us a little about your project or challenge..." required=""></textarea></div>
 <button class="fs-submit" type="submit"><span data-i18n="form.send">Send message</span></button>
@@ -2099,7 +2135,7 @@ body>#products{flex:1 0 auto}
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col.products">Products</h2>
-<ul><li><a href="/products#sign">MSET Sign</a></li><li><a href="/products#trust">MSET Trust</a></li><li><a href="/products#transcribe">MSET Transcribe</a></li></ul>
+<ul><li><a href="/products#sign">MSET Sign</a></li><li><a href="/products#transcribe">MSET Transcribe</a></li><li><a href="/products#trust">MSET Trust</a></li><li><a href="/products#appointments">MSET Appointments</a></li></ul>
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col2">Company</h2>
@@ -2266,17 +2302,22 @@ body>#products{flex:1 0 auto}
   var buttons = all('.prod-film-tab'), abouts = all('.prod-film-about'), groups = all('.prod-film-tabs'), notes = all('.prod-film-of');
   var picks = all('.prod-film-pick button'), page = document.getElementById('signFilmPage');
   var now = 'sign', last = {};
+  var big = box.querySelector('.prod-film-play');
   function show(b){
     var key = b.getAttribute('data-film');
     if (!b.classList.contains('on')){
       buttons.forEach(function(x){ var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-      film.pause();
+      film.pause(); wait();
       film.setAttribute('poster', b.getAttribute('data-poster'));
       film.setAttribute('src', b.getAttribute('data-src'));
       abouts.forEach(function(a){ a.hidden = a.getAttribute('data-film') !== key; });
       if (page) page.setAttribute('href', b.getAttribute('data-page'));
     }
     now = b.parentNode.getAttribute('data-product'); last[now] = b;
+    big.querySelector('b').textContent = b.querySelector('[data-i18n]').textContent;
+    big.querySelector('.pf-t').textContent = b.querySelector('.t').textContent;
+    big.setAttribute('data-goatcounter-click', 'play-' + key);
+    if (film.paused) wait();
     groups.forEach(function(g){ g.hidden = g.getAttribute('data-product') !== now; });
     notes.forEach(function(n){ n.hidden = n.getAttribute('data-product') !== now; });
     picks.forEach(function(p){ p.setAttribute('aria-pressed', p.getAttribute('data-product') === now ? 'true' : 'false'); });
@@ -2284,19 +2325,21 @@ body>#products{flex:1 0 auto}
   function first(product){ return last[product] || box.querySelector('.prod-film-tabs[data-product="' + product + '"] .prod-film-tab'); }
   buttons.forEach(function(b){ b.addEventListener('click', function(){ show(b); }); });
   picks.forEach(function(p){ p.addEventListener('click', function(){ if (p.getAttribute('data-product') !== now) show(first(p.getAttribute('data-product'))); }); });
-  all('a[data-show-film]').forEach(function(a){
-    a.addEventListener('click', function(e){
-      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-      e.preventDefault();
-      show(box.querySelector('[data-film="' + a.getAttribute('data-show-film') + '"]'));
-      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      box.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
-      film.focus({ preventScroll: true });
-    });
-  });
+  function wait(){ film.controls = false; big.hidden = false; }
+  function run(){ film.controls = true; big.hidden = true; }
+  big.addEventListener('click', function(){ run(); var p = film.play(); if (p && p.catch) p.catch(function(){}); film.focus({ preventScroll: true }); });
+  film.addEventListener('play', run);
+  film.addEventListener('ended', wait);
   box.querySelector('.prod-film-pick').hidden = false;
   show(buttons[0]);
+  window.addEventListener('load', function(){ big.querySelector('b').textContent = last[now].querySelector('[data-i18n]').textContent; });
 })();
+</script>
+
+<script>
+document.querySelectorAll('a[data-ask]').forEach(function(a){
+  a.addEventListener('click', function(){ var t = document.getElementById('topic'); if (!t) return; t.value = a.getAttribute('data-ask'); t.dispatchEvent(new Event('change', { bubbles: true })); });
+});
 </script>
 
 <script src="translations.js"></script>

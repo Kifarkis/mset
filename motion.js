@@ -15,7 +15,7 @@
     el.classList.add('film-on');
     this.reset();
     if ('IntersectionObserver' in window){
-      new IntersectionObserver(function(es){ me.seen = es[es.length - 1].isIntersecting; me.wake(); }, { threshold: .25 }).observe(el);
+      new IntersectionObserver(function(es){ var e = es[es.length - 1], h = e.rootBounds ? e.rootBounds.height : window.innerHeight; me.seen = e.isIntersecting && (e.intersectionRatio >= .25 || e.intersectionRect.height > h*.33); me.wake(); }, { threshold: [0, .04, .08, .12, .16, .2, .25] }).observe(el);
     } else { this.seen = true; }
     document.addEventListener('visibilitychange', function(){ me.wake(); });
     this.wake();

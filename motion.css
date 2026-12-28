@@ -337,6 +337,13 @@ svg.hm-journey-map .hm-scale-label{font-size:9px}
 .film-on:not(.at-p2) .ps-trans .tl,.film-on:not(.at-p3) .ps-trans .todo{opacity:0;transform:translateY(10px)}
 .film-on.at-p4 .ps-trans .d0 .ck,.film-on.at-p5 .ps-trans .d1 .ck{stroke-dashoffset:0;opacity:1}
 .prod-grid + .film-button{position:relative;right:auto;bottom:auto;margin:.8rem 0 0 auto}
+.ps-appt .panel{fill:#FBFAF6}.ps-appt .bar{fill:#1B4A22}.ps-appt .hl{fill:none;stroke:#CDEBD1;stroke-width:4;stroke-linecap:round}.ps-appt .hd{fill:#7EC389}
+.ps-appt .cell{fill:#EEF3EC}.ps-appt .busy{fill:#C9D3DB}.ps-appt .new rect{fill:#5BA364}.ps-appt .ck{stroke:#fff}
+.ps-appt .who circle:first-child{fill:#1E3A55}.ps-appt .who .h{fill:#ECE8DB}.ps-appt .coin circle{fill:#C99B45}.ps-appt .coin .in{fill:none;stroke:#F3E2BC;stroke-width:1.6}
+.ps-appt .new,.ps-appt .coin{transition:opacity .4s,transform .6s var(--e)}
+.film-on:not(.at-p2) .ps-appt .n1,.film-on:not(.at-p5) .ps-appt .n2{opacity:0}
+.film-on:not(.at-p3) .ps-appt .coin{opacity:0;transform:translateX(-14px)}
+.film-on.at-p2 .ps-appt .n1 .ck,.film-on.at-p4 .ps-appt .coin .ck,.film-on.at-p5 .ps-appt .n2 .ck{stroke-dashoffset:0;opacity:1;transition-delay:.25s}
 @media (max-width:960px){.prod-scene{max-width:420px}}
 @media (max-width:560px){
   .vault .audit-row{gap:.5rem;grid-template-columns:58px 1fr auto}
