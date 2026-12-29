@@ -1585,6 +1585,20 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 @media (max-width:860px){.sec-two{grid-template-columns:1fr}.path3{grid-template-columns:1fr;gap:40px}.path3::before{top:40px;bottom:120px;left:calc(1.6rem + 21px);right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top}.p3-end{top:auto;bottom:-14px;right:auto;left:calc(1.6rem + 9px)}.p3-note{margin-top:2.2rem}.p3-i{top:1.4rem}.path3.visible::before{transform:scaleY(1)}}
 @media (max-width:480px){.sec-h{padding:1rem 1.25rem}.sec-item{padding:1.3rem 1.25rem;gap:1rem}.sec-item .service-item-icon{width:48px;height:48px}.p3{padding-inline:1.3rem}}
 @media (prefers-reduced-motion:reduce){.path3::before{transition:none;transform:none}.p3-m::after{transition:none}}
+.pillars .section-title em{display:block}
+.pillars .section-lede{max-width:760px;text-wrap:pretty}
+.pillars-grid{gap:18px;border:0;margin-top:2.4rem}
+.pillars .pillar{padding:1.6rem 1.5rem 1.4rem;background:#fff;color:#0A1628;border:1px solid rgba(10,22,40,.12);border-radius:18px;box-shadow:inset 0 4px 0 #7EC389;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.pillars .pillar:hover{background:#fff;border-color:#5BA364;transform:translateY(-4px);box-shadow:inset 0 4px 0 #1B4A22,0 22px 40px -26px rgba(10,22,40,.55)}
+.pillars .pillar:focus-visible{outline:3px solid #2E6E38;outline-offset:3px}
+.pillars .pillar-num{margin-bottom:1.1rem;color:#46586B}
+.pillars .pillar-icon{width:64px;height:64px;padding:11px;box-sizing:border-box;border-radius:16px;background:#E3EEE4;margin-bottom:1.2rem}
+.pillars .pillar-title{font-size:1.25rem}
+.pillars .pillar-body{font-size:.95rem;color:#46586B;text-wrap:pretty}
+.pillars .pillar-link{font:600 .92rem/1.4 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.pillars .pillar:hover .pillar-link svg{transform:translateX(5px)}
+@media (max-width:640px){.pillars-grid{gap:10px;margin-top:1.4rem}.pillars .pillar{grid-template-columns:52px 1fr auto;padding:.8rem 1.1rem .8rem .9rem!important;border-radius:14px;box-shadow:inset 4px 0 0 #7EC389}.pillars .pillar .pillar-icon{width:48px;height:48px;padding:8px;border-radius:12px;margin:0}.pillars .pillar:hover{box-shadow:inset 4px 0 0 #1B4A22;transform:none}.pillars .pillar .pillar-link{font-size:0;gap:0;align-self:center}}
+@media (prefers-reduced-motion:reduce){.pillars .pillar,.pillars .pillar:hover{transform:none;transition:none}}
 .hp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 1.8rem}
 .hp a{display:grid;gap:.5rem;align-content:start;padding:1.35rem 1.5rem 1.4rem;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.035);color:#fff;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
 .hp a:hover{border-color:#7EC389;background:rgba(126,195,137,.08);transform:translateY(-2px)}
@@ -2092,7 +2106,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="pillars-inner">
 <span class="eyebrow reveal" data-i18n="pillars.eyebrow">Vad vi gör</span>
 <h2 class="section-title reveal"><span data-i18n="pillars.title.1">IT-partnern för life science-bolag</span> <em data-i18n="pillars.title.2">där det måste bli rätt.</em></h2>
-<p class="section-lede reveal" data-i18n="pillars.intro">Vi validerar system, inför AI med den audit trail som myndigheterna kräver och leder IT genom inspektioner. Vi bygger också egen programvara för reglerat arbete, med MSET Sign först.</p>
+<p class="section-lede reveal" data-i18n="pillars.intro">Vi validerar system, inför AI med den audit trail som myndigheterna kräver och leder IT genom inspektioner. Vi bygger också egen programvara för reglerat arbete, till exempel MSET Sign och MSET Transcribe.</p>
 <div class="pillars-grid stagger">
 <a class="pillar" href="#services">
 <span class="pillar-num" data-i18n="pillar.gxp.num">01 / Validering</span>
