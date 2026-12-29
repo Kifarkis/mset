@@ -2307,6 +2307,7 @@ body>#products{flex:1 0 auto}
 </script>
 
 <script>
+(function(){ var t = document.getElementById('topic'), o = t && t.querySelector('option[value="MSET Sign"]'), g = o && o.parentNode, f = t && t.querySelector('optgroup'); if (g && f && g !== f && g.parentNode === t) t.insertBefore(g, f); })();
 document.querySelectorAll('a[data-ask]').forEach(function(a){
   a.addEventListener('click', function(){ var t = document.getElementById('topic'); if (!t) return; t.value = a.getAttribute('data-ask'); t.dispatchEvent(new Event('change', { bubbles: true })); });
 });

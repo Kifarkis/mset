@@ -194,7 +194,7 @@ window.MSET_TRANSLATIONS = {
   "about.f1": { sv: "anställda: ett läkemedelsbolag som växte medan han byggde upp IT-avdelningen", da: "ansatte: en medicinalvirksomhed, der voksede, mens han byggede IT-afdelingen op" },
   "about.f2": { sv: "roller som IT-chef på börsnoterade läkemedelsbolag", da: "roller som IT-direktør i børsnoterede medicinalvirksomheder" },
   "about.f3": { sv: "utbildning i datorsystemvalidering, GAMP 5 och dataintegritet på ECA Academy", da: "uddannet i validering af computersystemer, GAMP 5 og dataintegritet hos ECA Academy" },
-  "about.fh": { sv: "David Kifarkis, grundare", da: "David Kifarkis, grundlægger" },
+  "about.fh": { sv: "Grundare", da: "Grundlægger" },
   "more.open": { sv: "Visa vad som ingår", da: "Vis, hvad der indgår" },
   "world.map": { sv: "Karta", da: "Kort" },
   "world.back": { sv: "Tillbaka", da: "Tilbage" },

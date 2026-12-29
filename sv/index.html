@@ -1496,7 +1496,14 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .service-header:has(.sh-actions) .section-lede{max-width:860px;text-wrap:pretty}
 .sh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .sh-actions .security-deep-link{margin:0}
-.fact-box .fact-head{font-size:1.05rem}
+.fact-box.light{overflow:hidden;box-shadow:inset 0 4px 0 #7EC389,0 18px 40px -24px rgba(10,22,40,.28);padding:2rem 2.1rem 1.4rem}
+.fact-box.light .fact-head{margin:0 0 .6rem;padding-bottom:1.1rem;border-bottom:1px solid rgba(10,22,40,.14)}
+.fact-box.light .fact-head .n{display:block;font:500 1.75rem/1.15 'Fraunces',Georgia,serif;color:#0A1628;letter-spacing:-.015em}
+.fact-box.light .fact-head .r{display:block;margin-top:.4rem;font:600 .75rem/1.2 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2E6E38}
+.fact-box.light .fact{grid-template-columns:9rem 1fr;gap:1.4rem;padding:1rem 0}
+.fact-box.light .fact b{font-size:1.75rem}
+@media (max-width:560px){.fact-box.light{padding:1.6rem 1.3rem 1rem}.fact-box.light .fact{grid-template-columns:7.2rem 1fr;gap:1rem}.fact-box.light .fact b{font-size:1.4rem}}
+@media (max-width:350px){.fact-box.light .fact{grid-template-columns:1fr;gap:.3rem}}
 </style>
 <link href="/shell.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add("world-wait")</script>
@@ -2223,11 +2230,11 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 </div>
 <div class="reveal-right">
 <div class="fact-box light">
-<p class="fact-head" data-i18n="about.fh">David Kifarkis, grundare</p>
+<h3 class="fact-head"><span class="n">David Kifarkis</span> <span class="r" data-i18n="about.fh">Grundare</span></h3>
 <div class="fact"><b>25</b><span data-i18n="about.f0">år med IT inom life science</span></div>
 <div class="fact"><b>70 → 300+</b><span data-i18n="about.f1">anställda: ett läkemedelsbolag som växte medan han byggde upp IT-avdelningen</span></div>
 <div class="fact"><b>2</b><span data-i18n="about.f2">roller som IT-chef på börsnoterade läkemedelsbolag</span></div>
-<div class="fact"><b>CSV</b><span data-i18n="about.f3">utbildning i datorsystemvalidering, GAMP 5 och dataintegritet på ECA Academy</span></div>
+<div class="fact"><b>CSV<br/>GAMP 5</b><span data-i18n="about.f3">utbildning i datorsystemvalidering, GAMP 5 och dataintegritet på ECA Academy</span></div>
 </div>
 </div>
 </div>
