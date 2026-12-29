@@ -1503,6 +1503,57 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 @media (min-width:961px){.security-header{grid-template-columns:1.35fr 1fr;gap:3rem}}
 .security-header .section-lede:has(+ .section-lede){margin-bottom:.5rem}
 .security .fact-box{box-shadow:inset 0 4px 0 #7EC389;overflow:hidden}
+.service-header.sh-two:has(.sh-actions){display:grid;grid-template-columns:1.46fr 1fr;gap:2.8rem;align-items:center;margin-bottom:2.6rem}
+.service-header.sh-two:has(.sh-actions)>div:last-child{align-self:center}
+.sh-two .section-title{text-wrap:balance}
+.sh-two .section-lede{margin-bottom:1.6rem}
+.tk{width:24px;height:24px;flex:none;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tk circle{fill:#7EC389}.tk path{stroke:#0A1628;stroke-width:2.4;stroke-dasharray:16;stroke-dashoffset:0}
+.insp,.proof{border-radius:20px;overflow:hidden}
+.insp{background:#fff;border:1px solid rgba(10,22,40,.12);box-shadow:inset 0 4px 0 #7EC389,0 18px 40px -24px rgba(10,22,40,.3);padding:1.6rem 1.7rem 1.4rem}
+.insp-h,.pr-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;margin:0}
+.insp-h strong,.pr-h strong{font:500 1.3rem/1.2 'Fraunces',Georgia,serif}
+.insp-h small,.pr-h small{font:500 .74rem/1.3 'JetBrains Mono',ui-monospace,monospace;color:#2E6E38}
+.insp ul,.proof ul{list-style:none;margin:0;padding:0}
+.insp li{display:grid;grid-template-columns:24px 1fr;gap:.25rem .9rem;padding:.95rem 0;border-bottom:1px solid rgba(10,22,40,.1)}
+.insp li .tk{grid-row:span 2;margin-top:1px}
+.insp-q{font:italic 500 1.04rem/1.35 'Fraunces',Georgia,serif;color:#0A1628}
+.insp-a{font-size:.92rem;line-height:1.4;font-weight:600;color:#2E6E38}
+.insp .p3-m{margin-top:1.1rem;color:#1B4A22;text-decoration:none}
+.insp .p3-m:hover::after{transform:translateX(4px) rotate(45deg)}
+.proof{background:#0F2338;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 50px -30px #000;padding:1.5rem 1.6rem 1rem;color:#fff}
+.pr-h{padding-bottom:1rem}.pr-h small{color:#9BD7A4}
+.pr-q,.pr-a{width:fit-content;max-width:88%;margin:0 0 .6rem;padding:.7rem 1rem;border-radius:14px;font-size:.95rem;line-height:1.45}
+.pr-q{margin-left:auto;background:#1E3A55;border-bottom-right-radius:4px}
+.pr-a{background:#F5F3ED;color:#0A1628;border-bottom-left-radius:4px}
+.proof ul{margin-top:.9rem;border-top:1px solid rgba(255,255,255,.14)}
+.proof li{display:grid;grid-template-columns:24px 6.4rem 1fr;gap:.8rem;align-items:center;padding:.7rem 0;font-size:.92rem;line-height:1.4;color:rgba(255,255,255,.82)}
+.proof li+li{border-top:1px solid rgba(255,255,255,.1)}
+.proof li b{font-weight:600;color:#fff}
+.sv2,.sv4{display:grid;gap:18px}
+.sv2{grid-template-columns:1fr 1fr}.sv4{grid-template-columns:repeat(4,1fr)}
+.sv{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;padding:1.6rem 1.7rem;border:1px solid rgba(10,22,40,.12);border-radius:18px;background:#fff;color:#0A1628;text-decoration:none}
+.sv-t{display:flex;flex-direction:column}
+.sv-i{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#E3EEE4;color:#0A1628}
+.sv h3{margin:.1rem 0 .4rem;font:600 1.15rem/1.3 'Fraunces',Georgia,serif;color:inherit}
+.sv p{margin:0 0 1rem;font-size:.95rem;line-height:1.55;color:#46586B;text-wrap:pretty}
+.sv .p3-m{color:#1B4A22}
+.sv:hover{border-color:#5BA364;box-shadow:0 18px 36px -26px rgba(10,22,40,.5)}
+.sv:hover .p3-m::after{transform:translateX(4px) rotate(45deg)}
+.sv:focus-visible,.insp a:focus-visible{outline:3px solid #2E6E38;outline-offset:3px}
+.dark .sv{background:#0F2338;border-color:rgba(255,255,255,.14);color:#fff}
+.dark .sv:hover{background:#132B44;border-color:#7EC389}
+.dark .sv:focus-visible{outline-color:#9BD7A4}
+.dark .sv-i{background:#F5F3ED}.dark .sv p{color:rgba(255,255,255,.76)}.dark .sv .p3-m{color:#9BD7A4}
+.sv4 .sv{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:1.1rem;padding:1.5rem 1.4rem 1.3rem}
+@media (prefers-reduced-motion:no-preference){.insp .tk,.proof .tk{transform:scale(.4);opacity:0;transition:transform .45s cubic-bezier(.3,1.5,.5,1),opacity .3s}.insp .tk path,.proof .tk path{stroke-dashoffset:16;transition:stroke-dashoffset .45s ease}
+.visible li .tk{transform:none;opacity:1}.visible li .tk path{stroke-dashoffset:0}
+.visible li:nth-child(1) .tk{transition-delay:.7s}.visible li:nth-child(1) .tk path{transition-delay:.95s}
+.visible li:nth-child(2) .tk{transition-delay:1.3s}.visible li:nth-child(2) .tk path{transition-delay:1.55s}
+.visible li:nth-child(3) .tk{transition-delay:1.9s}.visible li:nth-child(3) .tk path{transition-delay:2.15s}}
+@media (max-width:1000px){.sv4{grid-template-columns:1fr 1fr}}
+@media (max-width:960px){.service-header.sh-two:has(.sh-actions){grid-template-columns:1fr;gap:1.6rem}}
+@media (max-width:700px){.sv2,.sv4{grid-template-columns:1fr;gap:14px}.sv,.sv4 .sv{grid-template-columns:auto 1fr;grid-template-rows:auto;gap:1rem;padding:1.3rem 1.25rem}.sv-i{width:48px;height:48px}.insp{padding:1.4rem 1.25rem}.proof{padding:1.3rem 1.2rem .8rem}.proof li{grid-template-columns:24px 1fr;gap:.1rem .8rem}.proof li .tk{grid-row:span 2}}
 .sec-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .sec-col{background:#fff;border:1px solid rgba(10,22,40,.12);border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(10,22,40,.35)}
 .sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;margin:0;padding:1.15rem 1.8rem;background:#1B4A22;color:#fff;font:500 1.35rem/1.2 'Fraunces',Georgia,serif}
@@ -1516,20 +1567,22 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .sec-item h4{margin:.1rem 0 .4rem;font:600 1.12rem/1.3 'Fraunces',Georgia,serif;color:#0A1628}
 .sec-item p{margin:0;font-size:.95rem;line-height:1.55;color:#46586B;text-wrap:pretty}
 .path3{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:23px}
-.path3::before{content:'';position:absolute;top:22px;left:40px;right:calc((100% - 40px)/3 - 40px);height:2px;background:linear-gradient(90deg,#7EC389,#5BA364);transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.3,.6,.3,1) .3s}
+.path3::before{content:'';position:absolute;top:21px;left:40px;right:calc(1.4rem + 22px);height:2px;background:linear-gradient(90deg,#7EC389,#5BA364);transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.3,.6,.3,1) .3s}
 .path3.visible::before{transform:scaleX(1)}
 .p3{position:relative;display:flex;flex-direction:column;margin-top:0;padding:2.6rem 1.7rem 1.5rem;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:#0F2338;color:#fff;text-decoration:none}
 .p3:hover{border-color:#7EC389;background:#132B44}
 .p3:focus-visible{outline:3px solid #9BD7A4;outline-offset:3px}
 .p3-n{position:absolute;top:-23px;left:1.6rem;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#7EC389;color:#0A1628;font:600 1.25rem/1 'Fraunces',Georgia,serif;box-shadow:0 0 0 6px #0C1A2E}
-.p3-i{position:absolute;top:1.3rem;right:1.4rem;width:44px;height:44px;padding:9px;border-radius:12px;background:#F5F3ED;color:#0A1628;box-sizing:border-box}
+.p3-end{position:absolute;top:8px;right:calc(1.4rem + 8px);width:28px;height:28px;border-radius:50%;background:#0C1A2E;box-shadow:0 0 0 5px #0C1A2E}
+@media (prefers-reduced-motion:no-preference){.path3 .p3-end{opacity:0;transform:scale(.4);transition:opacity .3s 2s,transform .45s cubic-bezier(.3,1.5,.5,1) 2s}.path3.visible .p3-end{opacity:1;transform:none}}
+.p3-i{position:absolute;top:1.75rem;right:1.4rem;width:44px;height:44px;padding:9px;border-radius:12px;background:#F5F3ED;color:#0A1628;box-sizing:border-box}
 .p3 h3{margin:0 3.6rem .6rem 0;font:500 1.3rem/1.25 'Fraunces',Georgia,serif;color:#fff}
 .p3 p{margin:0 0 1.2rem;font-size:.96rem;line-height:1.6;color:rgba(255,255,255,.76);text-wrap:pretty}
 .p3-m{margin-top:auto;display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem;color:#9BD7A4}
 .p3-m::after{content:'';width:7px;height:7px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);transition:transform .25s ease}
 .p3:hover .p3-m::after{transform:translateX(4px) rotate(45deg)}
 .p3-note{margin:1.6rem 0 0;font-size:.98rem;color:rgba(255,255,255,.7)}
-@media (max-width:860px){.sec-two{grid-template-columns:1fr}.path3{grid-template-columns:1fr;gap:40px}.path3::before{top:40px;bottom:120px;left:calc(1.6rem + 21px);right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top}.path3.visible::before{transform:scaleY(1)}}
+@media (max-width:860px){.sec-two{grid-template-columns:1fr}.path3{grid-template-columns:1fr;gap:40px}.path3::before{top:40px;bottom:120px;left:calc(1.6rem + 21px);right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top}.p3-end{top:auto;bottom:-14px;right:auto;left:calc(1.6rem + 9px)}.p3-note{margin-top:2.2rem}.p3-i{top:1.4rem}.path3.visible::before{transform:scaleY(1)}}
 @media (max-width:480px){.sec-h{padding:1rem 1.25rem}.sec-item{padding:1.3rem 1.25rem;gap:1rem}.sec-item .service-item-icon{width:48px;height:48px}.p3{padding-inline:1.3rem}}
 @media (prefers-reduced-motion:reduce){.path3::before{transition:none;transform:none}.p3-m::after{transition:none}}
 .hp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 1.8rem}
@@ -2075,7 +2128,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
 <section class="service-section alt" id="services">
 <div class="service-inner">
-<div class="service-header">
+<div class="service-header sh-two">
 <div class="reveal-left">
 <span class="eyebrow num" data-i18n="gxp.eyebrow">01 / GxP-system</span>
 <h2 class="section-title"><span data-i18n="gxp.title.1">Validerade system som</span> <em data-i18n="gxp.title.2">klarar inspektion.</em></h2>
@@ -2083,35 +2136,28 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="sh-actions"><a class="security-deep-link" data-i18n="gxp.deep-dive" href="/sv/gxp">Djupdyk: GxP-system och validering</a>
 <a class="btn btn-ghost" data-i18n="gxp.cta" data-ask="GxP Systems &amp; Validation" href="#contact">Diskutera ett valideringsprojekt</a></div>
 </div>
+<div class="insp reveal">
+<p class="insp-h"><strong data-i18n="ask.h">Inspektören frågar</strong> <small data-i18n="ask.s">Ni har svaret</small></p>
+<ul>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><span class="insp-q" data-i18n="gx.q2.t">”Visa att det här kravet är testat.”</span><span class="insp-a" data-i18n="ask.a2">Spårbarhetsmatris</span></li>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><span class="insp-q" data-i18n="gx.q3.t">”Vem ändrade det här värdet, och varför?”</span><span class="insp-a" data-i18n="ask.a3">Audit trail</span></li>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><span class="insp-q" data-i18n="gx.q6.t">”Kan ni få tillbaka data?”</span><span class="insp-a" data-i18n="ask.a6">Testad återställning</span></li>
+</ul>
+<a class="p3-m" data-i18n="ask.all" href="/sv/gxp#inspection">Se alla sex frågorna</a>
 </div>
-<div class="service-items stagger">
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-csv"></use></svg></div>
-<h3 class="service-item-title" data-i18n="gxp.card1.title">Validering av datorsystem</h3>
-<p class="service-item-body" data-i18n="gxp.card1.body">Från användarkrav till godkänt för användning, med URS, riskbedömning, IQ, OQ, PQ och spårbarhet. Insatsen följer risken.</p>
 </div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-part11"></use></svg></div>
-<h3 class="service-item-title" data-i18n="gxp.card2.title">21 CFR Part 11 &amp; Annex 11</h3>
-<p class="service-item-body" data-i18n="gxp.card2.body">Elektroniska poster och underskrifter som håller: audit trail, behörigheter och dataintegritet (ALCOA+).</p>
-</div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-eqms"></use></svg></div>
-<h3 class="service-item-title" data-i18n="gxp.card3.title">Kvalitetssystem (eQMS)</h3>
-<p class="service-item-body" data-i18n="gxp.card3.body">Vi hjälper er att välja, sätta upp och validera systemet för avvikelser, CAPA, dokument och utbildning. Även när ni flyttar från papper.</p>
-</div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-lifecycle"></use></svg></div>
-<h3 class="service-item-title" data-i18n="gxp.card4.title">Efter godkännandet</h3>
-<p class="service-item-body" data-i18n="gxp.card4.body">Ändringar, periodisk granskning och avveckling av gamla system utan att posterna går förlorade.</p>
-</div>
+<div class="sv2 stagger">
+<a class="sv" href="/sv/gxp#steps"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-csv"></use></svg></span><span class="sv-t"><h3 data-i18n="gxp.card1.title">Validering av datorsystem</h3><p data-i18n="gxp.card1.body">Från användarkrav till godkänt för användning, med URS, riskbedömning, IQ, OQ, PQ och spårbarhet. Insatsen följer risken.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/gxp#part11"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-part11"></use></svg></span><span class="sv-t"><h3 data-i18n="gxp.card2.title">21 CFR Part 11 &amp; Annex 11</h3><p data-i18n="gxp.card2.body">Elektroniska poster och underskrifter som håller: audit trail, behörigheter och dataintegritet (ALCOA+).</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/gxp#keep"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-eqms"></use></svg></span><span class="sv-t"><h3 data-i18n="gxp.card3.title">Kvalitetssystem (eQMS)</h3><p data-i18n="gxp.card3.body">Vi hjälper er att välja, sätta upp och validera systemet för avvikelser, CAPA, dokument och utbildning. Även när ni flyttar från papper.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/gxp#keep"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-lifecycle"></use></svg></span><span class="sv-t"><h3 data-i18n="gxp.card4.title">Efter godkännandet</h3><p data-i18n="gxp.card4.body">Ändringar, periodisk granskning och avveckling av gamla system utan att posterna går förlorade.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
 </div>
 </div>
 </section>
 <div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
 <section class="service-section dark" id="ai">
 <div class="service-inner">
-<div class="service-header">
+<div class="service-header sh-two">
 <div class="reveal-left">
 <span class="eyebrow dark" data-i18n="ai.eyebrow">02 / AI-konsulting</span>
 <h2 class="section-title"><span data-i18n="ai.title.1">AI som fungerar i</span> <em data-i18n="ai.title.2">reglerade</em> <span data-i18n="ai.title.3">miljöer.</span></h2>
@@ -2119,28 +2165,22 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="sh-actions"><a class="security-deep-link" data-i18n="ai.deep-dive" href="/sv/ai">Djupdyk: AI-konsulttjänster</a>
 <a class="btn btn-ghost" data-i18n="ai.cta" data-ask="AI Strategy &amp; Implementation" href="#contact">Starta ett AI-samtal</a></div>
 </div>
+<div class="proof reveal">
+<p class="pr-h"><strong data-i18n="pr.h">Ett AI-svar som går att visa upp</strong> <small data-i18n="hero.vault.example">Exempel</small></p>
+<p class="pr-q" data-i18n="pr.q">Har vi haft den här avvikelsen förut?</p>
+<p class="pr-a" data-i18n="pr.a">Ja, två gånger i år. Båda gångerna var det samma sensor.</p>
+<ul>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><b data-i18n="pr.l1">Kontrollerat</b><span data-i18n="pr.v1">Mot de två rapporter som svaret hänvisar till</span></li>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><b data-i18n="pr.l2">Data</b><span data-i18n="pr.v2">Varje steg finns i loggen</span></li>
+<li><svg class="tk" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg><b data-i18n="pr.l3">Godkänt</b><span data-i18n="pr.v3">Anna Lindqvist, kvalitet</span></li>
+</ul>
 </div>
-<div class="service-items stagger">
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-ai-strategy"></use></svg></div>
-<h3 class="service-item-title" data-i18n="ai.card1.title">Var AI lönar sig</h3>
-<p class="service-item-body" data-i18n="ai.card1.body">Vi går igenom hur ni arbetar, väljer de uppgifter där AI hjälper mest och sätter dem i ordning.</p>
 </div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-ai-validated"></use></svg></div>
-<h3 class="service-item-title" data-i18n="ai.card2.title">Validerad AI</h3>
-<p class="service-item-body" data-i18n="ai.card2.body">IQ, OQ och PQ anpassade till AI, med audit trail och kontroller av att den fortsätter att fungera som tänkt.</p>
-</div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-ai-usecase"></use></svg></div>
-<h3 class="service-item-title" data-i18n="ai.card3.title">Hjälp för kvalitet och regulatoriskt</h3>
-<p class="service-item-body" data-i18n="ai.card3.body">Utkast till avvikelser, en första genomläsning av batchprotokoll och svar ur era egna dokument. En människa beslutar.</p>
-</div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-ai-governance"></use></svg></div>
-<h3 class="service-item-title" data-i18n="ai.card4.title">Regler för AI</h3>
-<p class="service-item-body" data-i18n="ai.card4.body">Vad medarbetarna får använda, för vilka data och vem som godkänner. Skrivet så att det går att följa en vanlig dag.</p>
-</div>
+<div class="sv4 stagger">
+<a class="sv" href="/sv/ai#engage"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-ai-strategy"></use></svg></span><span class="sv-t"><h3 data-i18n="ai.card1.title">Var AI lönar sig</h3><p data-i18n="ai.card1.body">Vi går igenom hur ni arbetar, väljer de uppgifter där AI hjälper mest och sätter dem i ordning.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/ai#validated-ai"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-ai-validated"></use></svg></span><span class="sv-t"><h3 data-i18n="ai.card2.title">Validerad AI</h3><p data-i18n="ai.card2.body">IQ, OQ och PQ anpassade till AI, med audit trail och kontroller av att den fortsätter att fungera som tänkt.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/ai#use-cases"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-ai-usecase"></use></svg></span><span class="sv-t"><h3 data-i18n="ai.card3.title">Hjälp för kvalitet och regulatoriskt</h3><p data-i18n="ai.card3.body">Utkast till avvikelser, en första genomläsning av batchprotokoll och svar ur era egna dokument. En människa beslutar.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
+<a class="sv" href="/sv/ai#governance"><span class="sv-i" aria-hidden="true"><svg height="30" width="30"><use href="#sc-ai-governance"></use></svg></span><span class="sv-t"><h3 data-i18n="ai.card4.title">Regler för AI</h3><p data-i18n="ai.card4.body">Vad medarbetarna får använda, för vilka data och vem som godkänner. Skrivet så att det går att följa en vanlig dag.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></span></a>
 </div>
 </div>
 </section>
@@ -2193,6 +2233,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <a class="p3" href="/sv/strategy#assessment"><span class="p3-n" aria-hidden="true">1</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-assessment"></use></svg><h3 data-i18n="strat.card2.title">Oberoende IT-bedömning</h3><p data-i18n="strat.card2.body">Vi går igenom system, säkerhet, leverantörer, processer och team. Ni får en tydlig bild av var ni står och vad som behöver göras först.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></a>
 <a class="p3" href="/sv/strategy#strategy-roadmap"><span class="p3-n" aria-hidden="true">2</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-roadmap"></use></svg><h3 data-i18n="strat.card3.title">IT-strategi och roadmap</h3><p data-i18n="strat.card3.body">Era affärsmål översatta till en IT-plan för de närmaste åren, med kostnader, ordning och vad ni kan sluta med. Redo för styrelsen.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></a>
 <a class="p3" href="/sv/strategy#interim"><span class="p3-n" aria-hidden="true">3</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-interim"></use></svg><h3 data-i18n="strat.card1.title">Interim IT-chef</h3><p data-i18n="strat.card1.body1">När ni står mellan två IT-chefer eller växer snabbare än er IT. Deltid eller heltid, som en del av ledningen, tills en fast chef tar över.</p><span class="p3-m" data-i18n="strat.more">Läs mer</span></a>
+<svg class="tk p3-end" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.4l3.4 3.4L17 9"/></svg>
 </div>
 <p class="p3-note" data-i18n="strat.note">Ni väljer var ni börjar, och ni kan ta bara en av dem.</p>
 </div>
