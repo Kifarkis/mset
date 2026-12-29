@@ -1496,6 +1496,42 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .service-header:has(.sh-actions) .section-lede{max-width:860px;text-wrap:pretty}
 .sh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .sh-actions .security-deep-link{margin:0}
+.sh-actions .security-deep-link{padding:.85rem 1.5rem;font-size:.9rem;border:1px solid transparent}
+.dark .sh-actions .security-deep-link{background:#5BA364;color:#0A1628;box-shadow:none}
+.dark .sh-actions .security-deep-link:hover{background:#7EC389}
+.security-header{align-items:center}
+@media (min-width:961px){.security-header{grid-template-columns:1.35fr 1fr;gap:3rem}}
+.security-header .section-lede:has(+ .section-lede){margin-bottom:.5rem}
+.security .fact-box{box-shadow:inset 0 4px 0 #7EC389;overflow:hidden}
+.sec-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.sec-col{background:#fff;border:1px solid rgba(10,22,40,.12);border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(10,22,40,.35)}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;margin:0;padding:1.15rem 1.8rem;background:#1B4A22;color:#fff;font:500 1.35rem/1.2 'Fraunces',Georgia,serif}
+.sec-col+.sec-col .sec-h{background:#0F2338}
+.sec-h small{font:500 .74rem/1.3 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.03em;color:#BEE5C5}
+.sec-item{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;padding:1.6rem 1.8rem}
+.sec-item+.sec-item{border-top:1px solid rgba(10,22,40,.1)}
+.sec-item .service-item-icon{width:56px;height:56px;margin:0;background:#E3EEE4;color:#0A1628;border-radius:14px;display:grid;place-items:center}
+.sec-item .service-item-icon svg{width:30px;height:30px}
+.sec-item .partner-mark{background:#fff;border:1px solid rgba(10,22,40,.14)}
+.sec-item h4{margin:.1rem 0 .4rem;font:600 1.12rem/1.3 'Fraunces',Georgia,serif;color:#0A1628}
+.sec-item p{margin:0;font-size:.95rem;line-height:1.55;color:#46586B;text-wrap:pretty}
+.path3{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:23px}
+.path3::before{content:'';position:absolute;top:22px;left:40px;right:calc((100% - 40px)/3 - 40px);height:2px;background:linear-gradient(90deg,#7EC389,#5BA364);transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.3,.6,.3,1) .3s}
+.path3.visible::before{transform:scaleX(1)}
+.p3{position:relative;display:flex;flex-direction:column;margin-top:0;padding:2.6rem 1.7rem 1.5rem;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:#0F2338;color:#fff;text-decoration:none}
+.p3:hover{border-color:#7EC389;background:#132B44}
+.p3:focus-visible{outline:3px solid #9BD7A4;outline-offset:3px}
+.p3-n{position:absolute;top:-23px;left:1.6rem;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#7EC389;color:#0A1628;font:600 1.25rem/1 'Fraunces',Georgia,serif;box-shadow:0 0 0 6px #0C1A2E}
+.p3-i{position:absolute;top:1.3rem;right:1.4rem;width:44px;height:44px;padding:9px;border-radius:12px;background:#F5F3ED;color:#0A1628;box-sizing:border-box}
+.p3 h3{margin:0 3.6rem .6rem 0;font:500 1.3rem/1.25 'Fraunces',Georgia,serif;color:#fff}
+.p3 p{margin:0 0 1.2rem;font-size:.96rem;line-height:1.6;color:rgba(255,255,255,.76);text-wrap:pretty}
+.p3-m{margin-top:auto;display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem;color:#9BD7A4}
+.p3-m::after{content:'';width:7px;height:7px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);transition:transform .25s ease}
+.p3:hover .p3-m::after{transform:translateX(4px) rotate(45deg)}
+.p3-note{margin:1.6rem 0 0;font-size:.98rem;color:rgba(255,255,255,.7)}
+@media (max-width:860px){.sec-two{grid-template-columns:1fr}.path3{grid-template-columns:1fr;gap:40px}.path3::before{top:40px;bottom:120px;left:calc(1.6rem + 21px);right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top}.path3.visible::before{transform:scaleY(1)}}
+@media (max-width:480px){.sec-h{padding:1rem 1.25rem}.sec-item{padding:1.3rem 1.25rem;gap:1rem}.sec-item .service-item-icon{width:48px;height:48px}.p3{padding-inline:1.3rem}}
+@media (prefers-reduced-motion:reduce){.path3::before{transition:none;transform:none}.p3-m::after{transition:none}}
 .hp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 1.8rem}
 .hp a{display:grid;gap:.5rem;align-content:start;padding:1.35rem 1.5rem 1.4rem;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.035);color:#fff;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
 .hp a:hover{border-color:#7EC389;background:rgba(126,195,137,.08);transform:translateY(-2px)}
@@ -2049,7 +2085,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="sh-actions"><a class="security-deep-link" data-i18n="gxp.deep-dive" href="/gxp">
           Deep dive: GxP systems and validation
 </a>
-<a class="btn btn-ghost" data-i18n="gxp.cta" href="#contact">Discuss a validation project</a></div>
+<a class="btn btn-ghost" data-i18n="gxp.cta" data-ask="GxP Systems &amp; Validation" href="#contact">Discuss a validation project</a></div>
 </div>
 </div>
 <div class="service-items stagger">
@@ -2087,7 +2123,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="sh-actions"><a class="security-deep-link" data-i18n="ai.deep-dive" href="/ai">
           Deep dive: AI Consulting services
 </a>
-<a class="btn btn-ghost" data-i18n="ai.cta" href="#contact">Start an AI conversation</a></div>
+<a class="btn btn-ghost" data-i18n="ai.cta" data-ask="AI Strategy &amp; Implementation" href="#contact">Start an AI conversation</a></div>
 </div>
 </div>
 <div class="service-items stagger">
@@ -2125,7 +2161,8 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <span data-i18n="sec.intro.1">Someone clicks a link, uses the same password twice or sends a file to the wrong person. Technology stops much of it, and</span> <strong data-i18n="sec.intro.2">training takes care of more.</strong>
         </p>
 <p class="section-lede" data-i18n="sec.intro.3">We help you with both.</p>
-<a class="security-deep-link" data-i18n="sec.deep-dive" href="/sat">Deep dive: Security Awareness Training</a>
+<div class="sh-actions"><a class="security-deep-link" data-i18n="sec.deep-dive" href="/sat">Deep dive: Security Awareness Training</a>
+<a class="btn btn-ghost" data-i18n="sec.cta" data-ask="IT Security" href="#contact">Talk about your security</a></div>
 </div>
 <div class="fact-box reveal-right">
 <div class="fact"><b>62%</b><span data-i18n="sec.f1">of data breaches involve a person</span></div>
@@ -2134,29 +2171,14 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <p data-i18n="sec.fsrc">Sources: Verizon Data Breach Investigations Report 2026 (the first two), IBM Cost of a Data Breach 2026 (the third).</p>
 </div>
 </div>
-<div class="security-cards stagger">
-<div class="security-card">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-sat"></use></svg></div>
-<h3 class="security-card-title" data-i18n="sec.card2.title">Security Awareness Training</h3>
-<p class="security-card-body" data-i18n="sec.card2.body">Phishing tests, short courses for each role, and reports that you can show at an audit. With extra modules for GxP.</p>
-<a class="expand-link" data-i18n="sec.card2.explore" href="/sat">
-          Explore the full programme <svg><use href="#arrow"></use></svg>
-</a>
+<div class="sec-two stagger">
+<div class="sec-col"><h3 class="sec-h"><span data-i18n="sec.g1">People</span> <small data-i18n="sec.g1s">Training takes care of more</small></h3>
+<div class="sec-item"><div class="service-item-icon"><svg height="30" width="30" aria-hidden="true"><use href="#sc-sat"></use></svg></div><div><h4 data-i18n="sec.card2.title">Security Awareness Training</h4><p data-i18n="sec.card2.body">Phishing tests, short courses for each role, and reports that you can show at an audit. With extra modules for GxP.</p></div></div>
+<div class="sec-item"><div class="service-item-icon"><svg height="30" width="30" aria-hidden="true"><use href="#sc-policy"></use></svg></div><div><h4 data-i18n="sec.card3.title">Policies and risk assessment</h4><p data-i18n="sec.card3.body">IT policies that people can follow, in line with ISO 27001 and NIS2. Risk assessment, incident plans and review of suppliers.</p></div></div>
 </div>
-<div class="security-card">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-policy"></use></svg></div>
-<h3 class="security-card-title" data-i18n="sec.card3.title">Policies and risk assessment</h3>
-<p class="security-card-body" data-i18n="sec.card3.body">IT policies that people can follow, in line with ISO 27001 and NIS2. Risk assessment, incident plans and review of suppliers.</p>
-</div>
-<div class="security-card">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-access"></use></svg></div>
-<h3 class="security-card-title" data-i18n="sec.card4.title">Access</h3>
-<p class="security-card-body" data-i18n="sec.card4.body">The right people in the right systems. Two-step sign-in, regular reviews, and a routine for when someone starts, changes role or leaves.</p>
-</div>
-<div class="security-card">
-<div class="service-item-icon partner-mark"><svg height="26" width="26" role="img" aria-label="Acronis"><use href="#sc-acronis"></use></svg></div>
-<h3 class="security-card-title" data-i18n="sec.acronis.title">Acronis Cyber Protect</h3>
-<p class="security-card-body" data-i18n="sec.acronis.body">Backup and protection against ransomware in one, for servers and computers. We set it up, watch over it and test that your files can be brought back.</p>
+<div class="sec-col"><h3 class="sec-h"><span data-i18n="sec.g2">Technology</span> <small data-i18n="sec.g2s">Stops much of it</small></h3>
+<div class="sec-item"><div class="service-item-icon"><svg height="30" width="30" aria-hidden="true"><use href="#sc-access"></use></svg></div><div><h4 data-i18n="sec.card4.title">Access</h4><p data-i18n="sec.card4.body">The right people in the right systems. Two-step sign-in, regular reviews, and a routine for when someone starts, changes role or leaves.</p></div></div>
+<div class="sec-item"><div class="service-item-icon partner-mark"><svg height="30" width="30" role="img" aria-label="Acronis"><use href="#sc-acronis"></use></svg></div><div><h4 data-i18n="sec.acronis.title">Acronis Cyber Protect</h4><p data-i18n="sec.acronis.body">Backup and protection against ransomware in one, for servers and computers. We set it up, watch over it and test that your files can be brought back.</p></div></div>
 </div>
 </div>
 </div>
@@ -2172,26 +2194,15 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="sh-actions"><a class="security-deep-link" data-i18n="strat.deep-dive" href="/strategy">
           Deep dive: IT Strategy services
 </a>
-<a class="btn btn-ghost" data-i18n="strat.cta" href="#contact">Book an intro call</a></div>
+<a class="btn btn-ghost" data-i18n="strat.cta" data-ask="IT Strategy &amp; Leadership" href="#contact">Book an intro call</a></div>
 </div>
 </div>
-<div class="service-items three stagger">
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-interim"></use></svg></div>
-<h3 class="service-item-title" data-i18n="strat.card1.title">Interim IT Director</h3>
-<p class="service-item-body" data-i18n="strat.card1.body1">When you are between two IT directors, or growing faster than your IT. Part-time or full-time, as part of your management team, until a permanent director takes over.</p>
+<div class="path3 stagger">
+<a class="p3" href="/strategy#assessment"><span class="p3-n" aria-hidden="true">1</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-assessment"></use></svg><h3 data-i18n="strat.card2.title">Independent IT Assessment</h3><p data-i18n="strat.card2.body">We go through systems, security, suppliers, processes and team. You get a clear picture of where you stand and what needs to be done first.</p><span class="p3-m" data-i18n="strat.more">Read more</span></a>
+<a class="p3" href="/strategy#strategy-roadmap"><span class="p3-n" aria-hidden="true">2</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-roadmap"></use></svg><h3 data-i18n="strat.card3.title">IT strategy and roadmap</h3><p data-i18n="strat.card3.body">Your business goals translated into an IT plan for the coming years, with costs, order and what you can stop doing. Ready for the board.</p><span class="p3-m" data-i18n="strat.more">Read more</span></a>
+<a class="p3" href="/strategy#interim"><span class="p3-n" aria-hidden="true">3</span><svg class="p3-i" aria-hidden="true" height="30" width="30"><use href="#sc-interim"></use></svg><h3 data-i18n="strat.card1.title">Interim IT Director</h3><p data-i18n="strat.card1.body1">When you are between two IT directors, or growing faster than your IT. Part-time or full-time, as part of your management team, until a permanent director takes over.</p><span class="p3-m" data-i18n="strat.more">Read more</span></a>
 </div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-assessment"></use></svg></div>
-<h3 class="service-item-title" data-i18n="strat.card2.title">Independent IT Assessment</h3>
-<p class="service-item-body" data-i18n="strat.card2.body">We go through systems, security, suppliers, processes and team. You get a clear picture of where you stand and what needs to be done first.</p>
-</div>
-<div class="service-item">
-<div class="service-item-icon"><svg height="26" width="26"><use href="#sc-roadmap"></use></svg></div>
-<h3 class="service-item-title" data-i18n="strat.card3.title">IT strategy and roadmap</h3>
-<p class="service-item-body" data-i18n="strat.card3.body">Your business goals translated into an IT plan for the coming years, with costs, order and what you can stop doing. Ready for the board.</p>
-</div>
-</div>
+<p class="p3-note" data-i18n="strat.note">You choose where to start, and you can take just one of them.</p>
 </div>
 </section>
 <div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
@@ -2683,6 +2694,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 })();
 </script>
 <script>
+document.querySelectorAll('a[data-ask]').forEach(function(a){ a.addEventListener('click', function(){ var t = document.getElementById('topic'); if (!t) return; t.value = a.getAttribute('data-ask'); t.dispatchEvent(new Event('change', { bubbles: true })); }); });
 (function(){try{var t=new URLSearchParams(location.search).get('topic');var m={ai:'AI Strategy & Implementation',sat:'Security Awareness Training',strategy:'IT Strategy & Leadership',gxp:'GxP Systems & Validation'};var s=document.querySelector('#contact select[name=interest]');if(s&&m[t])s.value=m[t];}catch(e){}})();
 </script>
 <script defer src="/events.js"></script>
