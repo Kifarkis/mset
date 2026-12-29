@@ -1496,6 +1496,17 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .service-header:has(.sh-actions) .section-lede{max-width:860px;text-wrap:pretty}
 .sh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .sh-actions .security-deep-link{margin:0}
+.hp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 1.8rem}
+.hp a{display:grid;gap:.5rem;align-content:start;padding:1.35rem 1.5rem 1.4rem;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.035);color:#fff;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.hp a:hover{border-color:#7EC389;background:rgba(126,195,137,.08);transform:translateY(-2px)}
+.hp a:focus-visible{outline:3px solid #9BD7A4;outline-offset:3px}
+.hp h3{margin:0;font:500 1.35rem/1.2 'Fraunces',Georgia,serif;color:#fff}
+.hp span{font-size:1rem;line-height:1.55;color:rgba(255,255,255,.76);text-wrap:pretty}
+.hp .hp-s{display:flex;align-items:center;gap:9px;padding-left:3px;margin-bottom:.35rem;font:600 .72rem/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#9BD7A4}
+.hp-s::before{content:'';width:8px;height:8px;border-radius:50%;background:#BEF5C8;box-shadow:0 0 0 3px rgba(126,195,137,.35),0 0 10px 2px rgba(155,215,164,.7)}
+.hp-foot{gap:14px 22px}.hp-foot p{margin:0;font-size:.95rem;color:rgba(255,255,255,.7)}
+@media (max-width:760px){.hp{grid-template-columns:1fr;gap:12px}}
+@media (prefers-reduced-motion:reduce){.hp a{transition:none}.hp a:hover{transform:none}}
 .fact-box.light{overflow:hidden;box-shadow:inset 0 4px 0 #7EC389,0 18px 40px -24px rgba(10,22,40,.28);padding:2rem 2.1rem 1.4rem}
 .fact-box.light .fact-head{margin:0 0 .6rem;padding-bottom:1.1rem;border-bottom:1px solid rgba(10,22,40,.14)}
 .fact-box.light .fact-head .n{display:block;font:500 1.75rem/1.15 'Fraunces',Georgia,serif;color:#0A1628;letter-spacing:-.015em}
@@ -2212,8 +2223,11 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div>
 <span class="eyebrow dark" data-i18n="prod.eyebrow">Produkter</span>
 <h2 class="section-title"><span data-i18n="prod.h1.1">Programvara byggd för</span> <em data-i18n="prod.h1.2">stränga krav.</em></h2>
-<p class="section-lede" data-i18n="home.prod.line">MSET Sign är i drift: elektroniska underskrifter, även kvalificerade, med e-legitimationer som BankID och MitID, och 21 CFR Part 11. MSET Transcribe är ny: mötestranskriptioner som stannar i ert eget Microsoft 365.</p>
-<div class="sh-actions"><a class="btn btn-ghost" data-i18n="home.prod.cta" href="/sv/products">Se våra produkter</a></div>
+<div class="hp">
+<a href="/sv/products#sign" data-goatcounter-click="home-sign" data-goatcounter-title="Home: MSET Sign"><span class="hp-s" data-i18n="prod.badge.live">Tillgänglig nu</span><h3>MSET Sign</h3><span data-i18n="home.prod.sign">Elektroniska underskrifter, från vanliga till kvalificerade, med e-legitimationer som BankID och MitID, och 21 CFR Part 11.</span></a>
+<a href="/sv/products#transcribe" data-goatcounter-click="home-transcribe" data-goatcounter-title="Home: MSET Transcribe"><span class="hp-s" data-i18n="prod.badge.live">Tillgänglig nu</span><h3>MSET Transcribe</h3><span data-i18n="home.prod.transcribe">Möten blir till transkriptioner, sammanfattningar och åtgärder, som stannar i ert eget Microsoft 365.</span></a>
+</div>
+<div class="sh-actions hp-foot"><a class="btn btn-primary" data-i18n="home.prod.cta" href="/sv/products">Se våra produkter</a> <p data-i18n="home.prod.soon">På väg: MSET Trust och MSET Appointments.</p></div>
 </div>
 </div>
 </div>
