@@ -626,30 +626,6 @@ section{padding:6rem 2rem;position:relative}
 .ff-action:hover{color:var(--emerald-bright);background:rgba(255,255,255,.04)}
 .ff-action svg{width:12px;height:12px}
 
-.privacy-notice{
-  position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:95;
-  max-width:480px;margin-left:auto;
-  background:#0A1628;color:rgba(255,255,255,.85);
-  border:1px solid rgba(255,255,255,.1);border-radius:12px;
-  padding:1rem 1.15rem;box-shadow:0 10px 40px rgba(0,0,0,.4);
-  font-size:.82rem;line-height:1.55;
-  opacity:0;transform:translateY(20px);pointer-events:none;
-  transition:opacity .35s ease, transform .35s ease;
-}
-.privacy-notice.visible{opacity:1;transform:translateY(0);pointer-events:auto}
-.privacy-notice p{margin:0 0 .75rem;color:rgba(255,255,255,.82)}
-.privacy-notice a{color:var(--emerald-bright);text-decoration:underline;text-underline-offset:2px}
-.privacy-notice-actions{display:flex;gap:.5rem;align-items:center;justify-content:flex-end}
-.privacy-notice-dismiss{
-  padding:.4rem .9rem;background:var(--emerald);color:var(--ink);
-  border-radius:999px;font-size:.78rem;font-weight:600;
-  cursor:pointer;transition:background .2s;border:none;
-}
-.privacy-notice-dismiss:hover{background:var(--emerald-bright)}
-@media (max-width:560px){
-  .privacy-notice{left:.75rem;right:.75rem;bottom:.75rem;padding:.85rem 1rem;font-size:.78rem}
-}
-
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s, transform .7s}
 .reveal.in{opacity:1;transform:translateY(0)}
 .stagger > *{opacity:0;transform:translateY(20px);transition:opacity .6s, transform .6s}
@@ -2138,7 +2114,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <span class="eyebrow" data-i18n="aip.hero.eyebrow">AI consulting</span>
 </div>
 <h1 class="display"><span data-i18n="aip.hero.h1.1">Your data.</span><br/><em data-i18n="aip.hero.h1.2">Your AI.</em></h1>
-<p class="hero-lede" data-i18n="aip.hero.lede">AI for companies in regulated life science. Your documents and figures stay where they are, your questions do not train anyone else's model, and your auditors can see what happened.</p>
+<p class="hero-lede" data-i18n="aip.hero.lede">AI for companies in regulated life science. Your documents stay with you, your questions do not train anyone else's model, and your auditors can see what happened.</p>
 <div class="field-note"><span class="field-note-label" data-i18n="fn.label">Field note</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.ai.hero">Many AI policies begin with "do not paste confidential data into ChatGPT". That is only half a policy. The other half says what people can use instead.</span></div>
 <div class="hero-ctas">
 <a class="btn-primary" data-i18n="aip.hero.cta1" href="#contact">Start with a review</a>
@@ -2148,8 +2124,8 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="hero-visual has-dashboard reveal">
 <div class="world" id="askWorld" data-film-loop="20" data-film-own role="group" aria-label="Animation: in an office of glass a person asks a question. Light goes to the rooms that know, the answer comes back with its sources, a person approves it, and nothing gets out through the walls." data-i18n-aria="aria.glass">
 <canvas id="worldScene" aria-hidden="true"></canvas>
-<div class="world-stops" aria-hidden="true"><span class="world-stop sign" data-stop="q"><span class="sg"><small><i>1</i><span data-i18n="stop.a1">Question</span></small><strong data-i18n="stop.a1t">A person asks a question in plain words.</strong><em data-i18n="aip.hero.dash.q">Why does September stand out?</em></span></span><span class="world-stop sign" data-stop="a"><span class="sg"><small><i>2</i><span data-i18n="stop.a2">Search</span></small><strong data-i18n="stop.a2t">The AI looks only where it is allowed to.</strong></span></span><span class="world-stop sign" data-stop="ok"><span class="sg"><small><i>3</i><span data-i18n="stop.a3">Answer</span></small><strong data-i18n="stop.a3t">The answer shows its sources, and a person approves it.</strong></span></span><span class="world-stop sign" data-stop="zero"><span class="sg"><small><i>4</i><span data-i18n="stop.a4">Security</span></small><strong data-i18n="stop.a4t">Nothing leaves the building.</strong></span></span></div>
-<ol class="world-say"><li data-say="q" data-i18n="stop.a1t">A person asks a question in plain words.</li><li data-say="a" data-i18n="stop.a2t">The AI looks only where it is allowed to.</li><li data-say="ok" data-i18n="stop.a3t">The answer shows its sources, and a person approves it.</li><li data-say="zero" data-i18n="stop.a4t">Nothing leaves the building.</li></ol>
+<div class="world-stops" aria-hidden="true"><span class="world-stop sign" data-stop="q"><span class="sg"><small><i>1</i><span data-i18n="stop.a1">Question</span></small><strong data-i18n="stop.a1t">A person asks a question in plain words.</strong><em data-i18n="aip.hero.dash.q">Why does September stand out?</em></span></span><span class="world-stop sign" data-stop="a"><span class="sg"><small><i>2</i><span data-i18n="stop.a2">Search</span></small><strong data-i18n="stop.a2t">The AI looks only where it is allowed to.</strong></span></span><span class="world-stop sign" data-stop="ok"><span class="sg"><small><i>3</i><span data-i18n="stop.a3">Answer</span></small><strong data-i18n="stop.a3t">The answer shows its sources, and a person approves it.</strong></span></span><span class="world-stop sign" data-stop="zero"><span class="sg"><small><i>4</i><span data-i18n="stop.a4">Security</span></small><strong data-i18n="stop.a4t">Your documents stay with you.</strong></span></span></div>
+<ol class="world-say"><li data-say="q" data-i18n="stop.a1t">A person asks a question in plain words.</li><li data-say="a" data-i18n="stop.a2t">The AI looks only where it is allowed to.</li><li data-say="ok" data-i18n="stop.a3t">The answer shows its sources, and a person approves it.</li><li data-say="zero" data-i18n="stop.a4t">Your documents stay with you.</li></ol>
 <button type="button" class="film-button" aria-label="Pause the animation" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
 </div>
 <div class="world-fallback">
@@ -2609,7 +2585,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="fs-contact-info">
 <p data-i18n="contact.eyebrow" class="fs-eyebrow">Get in touch</p>
 <h2 class="fs-title"><span data-i18n="contact.title.1">Let&#x27;s talk about your</span> <em data-i18n="contact.title.2">next project.</em></h2>
-<p data-i18n="contact.intro" class="fs-lede">Whether you&#x27;re planning a system validation, exploring AI possibilities, need an interim IT leader, or want an expert second opinion — we&#x27;d love to hear from you.</p>
+<p data-i18n="contact.intro" class="fs-lede">Tell us what you need: a system validation, help with AI, an interim IT director, a second opinion, or an answer about one of our products. Would you rather talk? Write your phone number and two times that suit you, and we will call.</p>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><path d="M10 2a6 6 0 0 0-6 6c0 5 6 10 6 10s6-5 6-10a6 6 0 0 0-6-6z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><circle cx="10" cy="8" fill="currentColor" r="2"/></svg></div><div><p data-i18n="contact.loc.label" class="fs-detail-label">Location</p><p class="fs-detail-value" data-i18n="contact.loc.value">Skåne, Sweden</p></div></div>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><rect height="12" rx="2" stroke="currentColor" stroke-width="1.5" width="16" x="2" y="4"/><path d="M2 6l8 5 8-5" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div><p data-i18n="contact.email.label" class="fs-detail-label">Email</p><p class="fs-detail-value"><a data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">info@mset.se</a></p></div></div>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16" stroke="currentColor" stroke-width="1.2"/></svg></div><div><p data-i18n="contact.web.label" class="fs-detail-label">Web</p><p class="fs-detail-value"><a href="https://mset.se/">www.mset.se</a></p></div></div>
@@ -2643,7 +2619,6 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="fs-foot-brand">
 <a aria-label="MSET — Kifarkis Nätsäkerhet" class="fs-brand" href="/"><svg aria-hidden="true" focusable="false" viewBox="0 0 72 62"><g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5"><line x1="34" x2="34" y1="2" y2="30"/><line x1="58" x2="34" y1="44" y2="30"/><line x1="10" x2="34" y1="44" y2="30"/></g><g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M34,2 L58,16 L34,30 L10,16 Z"/><path d="M34,30 L58,16 L58,44 L34,58 Z"/><path d="M34,30 L10,16 L10,44 L34,58 Z"/></g><path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"/><path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"/><path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"/><circle cx="40" cy="29" fill="#1B4A22" r="1.2"/><rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"/><path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"/><path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"/><path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"/><line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"/></svg><span class="fs-wm"><span class="fs-word">MSET<span class="fs-dot"></span></span></span></a>
 <p data-i18n="footer.brand.body">Life-science IT &amp; AI consulting. Independent, regulated-industry-native, based in Skåne.</p>
-<span data-i18n="footer.tag" class="fs-tag">Säkerhet som en tjänst</span>
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col1">Services</h2>
@@ -2674,12 +2649,6 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><line x1="19" x2="5" y1="12" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
 <span data-i18n="aria.back">Back to MSET</span>
 </a>
-</div>
-</div>
-<div aria-live="polite" class="privacy-notice" id="privacyNotice" role="status">
-<p><span data-i18n="privacy-notice.body">We store and handle your contact-form details only to reply to you. No tracking cookies, no analytics profiling.</span> <span data-i18n="privacy-notice.see">See our</span> <a data-i18n="privacy-notice.link" href="/privacy">privacy policy</a> <span data-i18n="privacy-notice.for-full">for the full picture.</span></p>
-<div class="privacy-notice-actions">
-<button class="privacy-notice-dismiss" data-i18n="privacy-notice.got-it" id="privacyNoticeDismiss" type="button">Got it</button>
 </div>
 </div>
 <script>
@@ -2771,18 +2740,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
   }, { threshold: 0.3 });
   bars.forEach(b => io.observe(b));
 })();
-(function(){
-  var el = document.getElementById('privacyNotice');
-  var btn = document.getElementById('privacyNoticeDismiss');
-  if(!el || !btn) return;
-  var KEY = 'mset_privacy_notice_dismissed';
-  try { if(!localStorage.getItem(KEY)) setTimeout(function(){ el.classList.add('visible'); }, 1500); }
-  catch(e){ setTimeout(function(){ el.classList.add('visible'); }, 1500); }
-  btn.addEventListener('click', function(){
-    el.classList.remove('visible');
-    try { localStorage.setItem(KEY, '1'); } catch(e){}
-  });
-})();</script>
+</script>
 
 <script src="translations.js"></script>
 <script src="/motion.js"></script>

@@ -627,30 +627,6 @@ section{padding:6rem 2rem;position:relative}
 .ff-action:hover{color:var(--emerald-bright);background:rgba(255,255,255,.04)}
 .ff-action svg{width:12px;height:12px}
 
-.privacy-notice{
-  position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:95;
-  max-width:480px;margin-left:auto;
-  background:#0A1628;color:rgba(255,255,255,.85);
-  border:1px solid rgba(255,255,255,.1);border-radius:12px;
-  padding:1rem 1.15rem;box-shadow:0 10px 40px rgba(0,0,0,.4);
-  font-size:.82rem;line-height:1.55;
-  opacity:0;transform:translateY(20px);pointer-events:none;
-  transition:opacity .35s ease, transform .35s ease;
-}
-.privacy-notice.visible{opacity:1;transform:translateY(0);pointer-events:auto}
-.privacy-notice p{margin:0 0 .75rem;color:rgba(255,255,255,.82)}
-.privacy-notice a{color:var(--emerald-bright);text-decoration:underline;text-underline-offset:2px}
-.privacy-notice-actions{display:flex;gap:.5rem;align-items:center;justify-content:flex-end}
-.privacy-notice-dismiss{
-  padding:.4rem .9rem;background:var(--emerald);color:var(--ink);
-  border-radius:999px;font-size:.78rem;font-weight:600;
-  cursor:pointer;transition:background .2s;border:none;
-}
-.privacy-notice-dismiss:hover{background:var(--emerald-bright)}
-@media (max-width:560px){
-  .privacy-notice{left:.75rem;right:.75rem;bottom:.75rem;padding:.85rem 1rem;font-size:.78rem}
-}
-
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s, transform .7s}
 .reveal.in{opacity:1;transform:translateY(0)}
 .stagger > *{opacity:0;transform:translateY(20px);transition:opacity .6s, transform .6s}
@@ -2498,8 +2474,8 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="hero-eyebrow">
 <span class="eyebrow" data-i18n="str.hero.eyebrow">IT-strategi &amp; ledarskap</span>
 </div>
-<h1 class="display"><span data-i18n="str.hero.h1.1">Från där du är,</span><br/><em data-i18n="str.hero.h1.2">till där du behöver vara.</em></h1>
-<p class="hero-lede" data-i18n="str.hero.lede">IT utvecklas organiskt — system läggs till, team växer, data ackumuleras, beslut skjuts upp. Efter några år har ingen den fulla bilden. Börja med en oberoende bedömning av din teknik, din data och ditt team. Planera vad som behöver förändras. Ta in seniort ledarskap som levererar det när du behöver det. Du väljer var du börjar.</p>
+<h1 class="display"><span data-i18n="str.hero.h1.1">Från där ni är</span><br/><em data-i18n="str.hero.h1.2">till där ni behöver vara.</em></h1>
+<p class="hero-lede" data-i18n="str.hero.lede">IT växer lite i taget. Ett system kommer till, teamet blir större, och svåra beslut skjuts upp. Efter några år har ingen hela bilden. Börja med en oberoende bedömning av er teknik, era data och ert team. Planera sedan det som behöver ändras, och ta in en erfaren IT-chef när ni behöver en. Ni väljer själva var ni börjar.</p>
 <div class="hero-ctas">
 <a class="btn-primary" data-i18n="str.hero.cta1" href="#contact">Börja med en bedömning<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
 </a>
@@ -2509,7 +2485,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="hero-visual">
 <div class="hero-map-wrap" id="journeyFilm" data-film-loop="42" data-film-own role="group" aria-label="Animation: ett team lämnar en stad i oordning, slår läger, planerar vägen från en ås, går över en flod på en ny bro och når hamnen. Landskapet får sin färg när de passerar." data-i18n-aria="aria.world">
 <canvas id="worldScene" aria-hidden="true"></canvas>
-<div class="world-stops" aria-hidden="true"><span class="world-stop sign" data-stop="base"><span class="sg"><small><i>1</i><span data-i18n="world.s1">Bedömning</span></small><strong data-i18n="world.d1">Vi tar reda på vad du har och var bristerna finns.</strong><em data-i18n="map.base">Nulägets basläger</em></span></span><span class="world-stop sign" data-stop="ridge"><span class="sg"><small><i>2</i><span data-i18n="world.s2">Strategi</span></small><strong data-i18n="world.d2">Du får en plan: vad som ska göras och i vilken ordning.</strong><em data-i18n="map.ridge">Roadmap-åsen</em></span></span><span class="world-stop sign" data-stop="swamp"><span class="sg"><small><i>3</i><span data-i18n="world.s3">Interim</span></small><strong data-i18n="world.d3">Vi kliver in som din IT-chef och ser till att det blir gjort.</strong><em data-i18n="map.swamp">Integrationsträsket</em></span></span><span class="world-stop sign" data-stop="sea"><span class="sg"><small><i>4</i><span data-i18n="world.s4">I ordning</span></small><strong data-i18n="world.d4">Din IT fungerar, och ditt eget team sköter den.</strong><em data-i18n="map.sea">Lättnadens hav</em></span></span></div>
+<div class="world-stops" aria-hidden="true"><span class="world-stop sign" data-stop="base"><span class="sg"><small><i>1</i><span data-i18n="world.s1">Bedömning</span></small><strong data-i18n="world.d1">Vi tar reda på vad ni har och var bristerna finns.</strong><em data-i18n="map.base">Nulägets basläger</em></span></span><span class="world-stop sign" data-stop="ridge"><span class="sg"><small><i>2</i><span data-i18n="world.s2">Strategi</span></small><strong data-i18n="world.d2">Ni får en plan: vad som ska göras och i vilken ordning.</strong><em data-i18n="map.ridge">Roadmap-åsen</em></span></span><span class="world-stop sign" data-stop="swamp"><span class="sg"><small><i>3</i><span data-i18n="world.s3">Interim</span></small><strong data-i18n="world.d3">Vi kliver in som er IT-chef och ser till att det blir gjort.</strong><em data-i18n="map.swamp">Integrationsträsket</em></span></span><span class="world-stop sign" data-stop="sea"><span class="sg"><small><i>4</i><span data-i18n="world.s4">I ordning</span></small><strong data-i18n="world.d4">Er IT fungerar, och ert eget team sköter den.</strong><em data-i18n="map.sea">Lättnadens hav</em></span></span></div>
 <svg class="hm-journey-map" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img"
        aria-label="Resekarta där MSET-diamanten färdas genom symboliska mål" data-i18n-aria="aria.journey-map">
 
@@ -2876,7 +2852,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
   </svg>
 <button type="button" class="film-button" aria-label="Pausa animationen" data-i18n-aria="aria.film-pause" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="fb-pause" d="M8 6v12M16 6v12"/><path class="fb-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
 <button type="button" class="map-button" data-map-button aria-pressed="false"><span class="to-map" data-i18n="world.map">Karta</span><span class="from-map" data-i18n="world.back">Tillbaka</span></button>
-<ol class="world-say"><li data-say="base" data-i18n="world.d1">Vi tar reda på vad du har och var bristerna finns.</li><li data-say="ridge" data-i18n="world.d2">Du får en plan: vad som ska göras och i vilken ordning.</li><li data-say="swamp" data-i18n="world.d3">Vi kliver in som din IT-chef och ser till att det blir gjort.</li><li data-say="sea" data-i18n="world.d4">Din IT fungerar, och ditt eget team sköter den.</li></ol>
+<ol class="world-say"><li data-say="base" data-i18n="world.d1">Vi tar reda på vad ni har och var bristerna finns.</li><li data-say="ridge" data-i18n="world.d2">Ni får en plan: vad som ska göras och i vilken ordning.</li><li data-say="swamp" data-i18n="world.d3">Vi kliver in som er IT-chef och ser till att det blir gjort.</li><li data-say="sea" data-i18n="world.d4">Er IT fungerar, och ert eget team sköter den.</li></ol>
 <div class="world-steps"><button type="button"><i>1</i><span data-i18n="world.s1">Bedömning</span></button><button type="button"><i>2</i><span data-i18n="world.s2">Strategi</span></button><button type="button"><i>3</i><span data-i18n="world.s3">Interim</span></button><button type="button"><i>4</i><span data-i18n="world.s4">I ordning</span></button></div>
 </div>
 </div>
@@ -2886,45 +2862,45 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 
 <section class="problem">
 <div class="section-inner">
-<span class="eyebrow" data-i18n="str.why.eyebrow">När samtalet börjar</span>
-<h2 class="display"><span data-i18n="str.why.h2.1">Anledningen är sällan en kris.</span> <em data-i18n="str.why.h2.2">Det är ackumulerad osäkerhet.</em></h2>
-<p class="section-lede" data-i18n="str.why.lede">De flesta företag som anlitar oss behöver inte brandsläckning. De har ett tystare problem: IT växte fram för att matcha verksamheten som den var, och ingen har tagit ett steg tillbaka för att kontrollera om den fortfarande passar dit verksamheten är på väg.</p>
+<span class="eyebrow" data-i18n="str.why.eyebrow">När man hör av sig</span>
+<h2 class="display"><span data-i18n="str.why.h2.1">Det är sällan en kris.</span> <em data-i18n="str.why.h2.2">Det är frågor som blivit liggande.</em></h2>
+<p class="section-lede" data-i18n="str.why.lede">De flesta som anlitar oss har ingen brand att släcka. Deras IT byggdes för hur företaget såg ut då, och ingen har haft tid att se efter om den passar dit företaget är på väg.</p>
 
 <div class="threat-grid" style="margin-top:3rem">
 
 <div class="threat-card">
 <div class="threat-head">
-<span class="threat-label" data-i18n="str.why.t1.label">Startpunkt 01 · Styrelsen frågar</span>
+<span class="threat-label" data-i18n="str.why.t1.label">Läge 01 · Styrelsen frågar</span>
 </div>
-<p class="threat-body" data-i18n="str.why.t1.body">Du får frågor som IT inte kan besvara fullt ut. "Är vi tillräckligt säkra?" "Vad är vår molnstrategi?" "Varför lägger vi X?" — utan en oberoende syn låter svaren defensiva.</p>
-</div>
-
-<div class="threat-card">
-<div class="threat-head">
-<span class="threat-label" data-i18n="str.why.t2.label">Startpunkt 02 · Organisk drift</span>
-</div>
-<p class="threat-body" data-i18n="str.why.t2.body">System har lagts till över åren, varje av goda skäl. Nu har ingen den fullständiga kartan. Integrationer är ojämna, ägarskapet är oklart och teamet drivs på institutionellt minne.</p>
+<p class="threat-body" data-i18n="str.why.t1.body">Ni får frågor som är svåra att svara på. ”Är vi tillräckligt säkra?” ”Vad är vår plan för molnet?” ”Varför kostar det så mycket?” Utan någon som har tittat utifrån låter svaren lätt som ursäkter.</p>
 </div>
 
 <div class="threat-card">
 <div class="threat-head">
-<span class="threat-label" data-i18n="str.why.t3.label">Startpunkt 03 · Succession eller glapp</span>
+<span class="threat-label" data-i18n="str.why.t2.label">Läge 02 · Det har vuxit av sig självt</span>
 </div>
-<p class="threat-body" data-i18n="str.why.t3.body">Er IT-chef slutar, går på tjänstledighet, byter roll eller så har ni varit utan en sådan. Sex månader utan seniort IT-ledarskap får snabba konsekvenser.</p>
-</div>
-
-<div class="threat-card">
-<div class="threat-head">
-<span class="threat-label" data-i18n="str.why.t4.label">Startpunkt 04 · Tillväxt som sprungit ifrån setupen</span>
-</div>
-<p class="threat-body" data-i18n="str.why.t4.body">Ni har växt ifrån den IT ni byggde för ett tidigare skede. Det som fungerade med 50 personer fungerar inte med 200. System, team och styrning behöver alla komma ikapp.</p>
+<p class="threat-body" data-i18n="str.why.t2.body">Systemen har kommit till under många år, alla av goda skäl. Nu har ingen hela kartan. Kopplingarna mellan dem är ojämna, det är oklart vem som ansvarar för vad, och mycket finns bara i huvudet på några få.</p>
 </div>
 
 <div class="threat-card">
 <div class="threat-head">
-<span class="threat-label" data-i18n="str.why.t5.label">Startpunkt 05 · Revision eller regelverkshändelse</span>
+<span class="threat-label" data-i18n="str.why.t3.label">Läge 03 · IT-chefen slutar</span>
 </div>
-<p class="threat-body" data-i18n="str.why.t5.body">Något har avslöjat luckor. Eller så är ni på väg in i en revision, certifiering eller investerargranskning och inser att huset inte riktigt är i ordning.</p>
+<p class="threat-body" data-i18n="str.why.t3.body">Er IT-chef slutar, tar tjänstledigt eller byter roll, eller så har ni varit utan ett tag. Redan efter ett halvår utan någon som leder IT märks det i hela företaget.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t4.label">Läge 04 · Ni har vuxit ur er IT</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t4.body">Det som fungerade för 50 personer fungerar inte för 200. System, team och beslutsvägar behöver komma i kapp.</p>
+</div>
+
+<div class="threat-card">
+<div class="threat-head">
+<span class="threat-label" data-i18n="str.why.t5.label">Läge 05 · En granskning väntar</span>
+</div>
+<p class="threat-body" data-i18n="str.why.t5.body">Någon har hittat brister. Eller så har ni en revision, en certifiering eller en investerare på väg in, och vet att allt inte är i ordning.</p>
 </div>
 
 </div>
@@ -2935,132 +2911,132 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <section class="uses" id="assessment">
 <div class="section-inner">
 <span class="eyebrow" data-i18n="str.a.eyebrow">Steg 01 · Oberoende IT-bedömning</span>
-<h2 class="display"><span data-i18n="str.a.h2.1">Den verkliga utgångspunkten.</span> <em data-i18n="str.a.h2.2">En tydlig bild av var ni står.</em></h2>
-<p class="section-lede" data-i18n="str.a.lede">De flesta IT-bedömningar stannar vid tekniken. Vår tittar på tre dimensioner samtidigt — systemen ni driver, hur er data och organisation är strukturerad, och om teamet ni har kan driva den framtid ni behöver. Utfallet är inget protokoll. Det är en karta från där ni är till där ni behöver vara, med gapet mellan dem tydligt uttalat.</p>
+<h2 class="display"><span data-i18n="str.a.h2.1">Här börjar det.</span> <em data-i18n="str.a.h2.2">En tydlig bild av var ni står.</em></h2>
+<p class="section-lede" data-i18n="str.a.lede">Många bedömningar stannar vid tekniken. Vi tittar på tre saker samtidigt: systemen ni har, hur era data och er organisation hänger ihop, och om teamet klarar det som väntar. Ni får inget betyg. Ni får en karta från där ni är till där ni behöver vara, och ser vad som saknas däremellan.</p>
 
-<h3 class="sub-section-head" data-i18n="str.a.dim.head">De tre dimensionerna</h3>
-<p class="sub-section-lede" data-i18n="str.a.dim.lede">Varje dimension får samma behandling: vi fastställer nuläget, definierar målbilden baserat på er affärstrajektoria, och identifierar sedan gapet och vad som krävs för att stänga det.</p>
+<h3 class="sub-section-head" data-i18n="str.a.dim.head">De tre delarna</h3>
+<p class="sub-section-lede" data-i18n="str.a.dim.lede">Vi gör likadant med alla tre: tar reda på hur det är i dag, bestämmer tillsammans med er hur det behöver bli, och ser vad som krävs för att komma dit.</p>
 
 <div class="uses-grid stagger" style="margin-top:2rem">
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.a.d1.num">01</div>
 <h3 class="use-title" data-i18n="str.a.d1.title">Teknik</h3>
-<p class="use-subtitle" data-i18n="str.a.d1.subtitle">Vad ni kör, och hur bra det funkar.</p>
-<p class="use-body" data-i18n="str.a.d1.body">Systemen, infrastrukturen och säkerhetsställningen som driver er verksamhet idag. Inklusive de delar ingen pratar om — utgående servrar, integrationer som hålls ihop av skript, leverantörsavtal som ingen har omförhandlat på tre år.</p>
+<p class="use-subtitle" data-i18n="str.a.d1.subtitle">Vad ni har, och hur bra det fungerar.</p>
+<p class="use-body" data-i18n="str.a.d1.body">Systemen, driften och säkerheten som företaget vilar på i dag. Även det som ingen gärna pratar om: servrar som inte längre får uppdateringar, kopplingar som hålls ihop av gamla skript och avtal som ingen har omförhandlat på tre år.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.a.d1.b1">Infrastruktur och molnställning — vad som körs var, och varför</li>
-<li data-i18n="str.a.d1.b2">Applikationslandskap och teknisk skuld</li>
-<li data-i18n="str.a.d1.b3">Integrationsarkitektur och dataflöden mellan system</li>
-<li data-i18n="str.a.d1.b4">Säkerhetsställning och kända sårbarheter</li>
-<li data-i18n="str.a.d1.b5">Leverantörsstack, avtal och förnyelseexponering</li>
-<li data-i18n="str.a.d1.b6">Utgående system och uppgraderingsvägar</li>
-<li data-i18n="str.a.d1.b7">Katastrofåterställning och beredskap för verksamhetskontinuitet</li>
+<li data-i18n="str.a.d1.b1">Servrar och moln: vad som finns var, och varför</li>
+<li data-i18n="str.a.d1.b2">Era program, och det som skulle ha bytts ut för länge sedan</li>
+<li data-i18n="str.a.d1.b3">Hur systemen är kopplade till varandra</li>
+<li data-i18n="str.a.d1.b4">Säkerheten och kända sårbarheter</li>
+<li data-i18n="str.a.d1.b5">Leverantörer, avtal och vad som snart ska förnyas</li>
+<li data-i18n="str.a.d1.b6">System som närmar sig slutet, och vad de kan ersättas med</li>
+<li data-i18n="str.a.d1.b7">Hur ni kommer i gång igen efter ett avbrott</li>
 </ul>
-<p class="use-typical" data-i18n="str.a.d1.typical">Typiska slutsatser: två till fyra system som ingen granskat på åratal, en leverantörsinlåsning man glömt bort, och en säkerhetslucka som stått på "det där borde vi fixa"-listan sedan någon slutade för tre år sedan.</p>
+<p class="use-typical" data-i18n="str.a.d1.typical">Det här hittar vi ofta: två till fyra system som ingen har granskat på åratal, en leverantör som är svårare att lämna än man trodde, och en säkerhetsbrist som har stått på listan sedan någon slutade för tre år sedan.</p>
 </details>
 </div>
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.a.d2.num">02</div>
-<h3 class="use-title" data-i18n="str.a.d2.title">Data &amp; organisation</h3>
-<p class="use-subtitle" data-i18n="str.a.d2.subtitle">Hur information rör sig, och var den bor.</p>
-<p class="use-body" data-i18n="str.a.d2.body">Var er information faktiskt bor, hur den rör sig mellan system, och om den strukturen fortfarande passar hur er verksamhet fungerar idag. Den svåraste dimensionen att se inifrån, eftersom de som står närmast den också byggde den.</p>
+<h3 class="use-title" data-i18n="str.a.d2.title">Data och organisation</h3>
+<p class="use-subtitle" data-i18n="str.a.d2.subtitle">Var informationen finns, och hur den rör sig.</p>
+<p class="use-body" data-i18n="str.a.d2.body">Var er information faktiskt finns, hur den går mellan systemen, och om det fortfarande passar hur ni arbetar. Det är den svåraste delen att se inifrån, eftersom de som känner den bäst också har byggt den.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.a.d2.b1">Systems of record — är det tydligt var den kanoniska datan finns?</li>
-<li data-i18n="str.a.d2.b2">Dataflöde och integrationsmönster mellan system</li>
-<li data-i18n="str.a.d2.b3">Duplikation, inkonsekvens och manuell avstämning</li>
-<li data-i18n="str.a.d2.b4">Master data-hantering och styrning</li>
-<li data-i18n="str.a.d2.b5">Process- och datasamstämmighet — matchar strukturen hur arbetet faktiskt utförs?</li>
-<li data-i18n="str.a.d2.b6">Rapporteringstillförlitlighet och tydlighet kring source-of-truth</li>
-<li data-i18n="str.a.d2.b7">Dataägarskap, åtkomst och regelefterlevnad</li>
+<li data-i18n="str.a.d2.b1">Vilket system som gäller när uppgifterna skiljer sig åt</li>
+<li data-i18n="str.a.d2.b2">Hur data går mellan systemen</li>
+<li data-i18n="str.a.d2.b3">Dubbletter, uppgifter som inte stämmer och listor som jämförs för hand</li>
+<li data-i18n="str.a.d2.b4">Vem som håller ordning på kunder, artiklar och andra grunddata</li>
+<li data-i18n="str.a.d2.b5">Om systemen passar hur arbetet faktiskt går till</li>
+<li data-i18n="str.a.d2.b6">Om det går att lita på rapporterna</li>
+<li data-i18n="str.a.d2.b7">Vem som äger data, vem som kommer åt dem och vilka regler som gäller</li>
 </ul>
-<p class="use-typical" data-i18n="str.a.d2.typical">Typiska slutsatser: tre kopior av kundlistan, två systems of record som konkurrerar om samma data, och en rapporteringspipeline som tyst går sönder när någon byter namn på ett fält. Datan är sällan fel. Den är bara inte organiserad för hur verksamheten fungerar nu.</p>
+<p class="use-typical" data-i18n="str.a.d2.typical">Det här hittar vi ofta: tre versioner av kundlistan, två system som båda gör anspråk på att ha rätt, och en rapport som slutar fungera i det tysta när någon byter namn på ett fält. Uppgifterna är sällan fel. De är bara inte ordnade för hur ni arbetar i dag.</p>
 </details>
 </div>
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.a.d3.num">03</div>
-<h3 class="use-title" data-i18n="str.a.d3.title">Team &amp; kompetens</h3>
-<p class="use-subtitle" data-i18n="str.a.d3.subtitle">Om teamet kan köra vidare med det ni har, och det ni kommer att behöva framöver.</p>
-<p class="use-body" data-i18n="str.a.d3.body">Roller och kompetenser — inte prestationsbedömningar. Kan teamet ni har driva nuvarande setup väl? Viktigare: kan det driva det ni är på väg mot? Luckor här tar vanligtvis längre tid att stänga än tekniska luckor, vilket är varför vi lyfter fram dem tidigt.</p>
+<h3 class="use-title" data-i18n="str.a.d3.title">Team och kompetens</h3>
+<p class="use-subtitle" data-i18n="str.a.d3.subtitle">Om teamet klarar det ni har, och det som kommer.</p>
+<p class="use-body" data-i18n="str.a.d3.body">Det handlar om roller och kunskap, inte om att betygsätta människor. Klarar teamet det ni har i dag? Och klarar det dit ni är på väg? Det tar oftast längre tid att hitta rätt kompetens än att byta teknik, och därför tar vi upp det tidigt.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.a.d3.b1">Nuvarande roller, ansvar och rapporteringsstruktur</li>
-<li data-i18n="str.a.d3.b2">Kompetenstäckning mot nulägets krav</li>
-<li data-i18n="str.a.d3.b3">Kompetenstäckning mot framtidens krav</li>
-<li data-i18n="str.a.d3.b4">Underkapacitet, övertilltro till enskilda individer och nyckelpersonsrisk</li>
-<li data-i18n="str.a.d3.b5">Outsourcingbalans — vad som är externt som borde vara internt, och tvärtom</li>
-<li data-i18n="str.a.d3.b6">Rekryteringsbehov och realistisk tillsättningstid</li>
-<li data-i18n="str.a.d3.b7">Utbildning, kompetensutveckling och möjligheter för ledarskapsutveckling</li>
+<li data-i18n="str.a.d3.b1">Roller och ansvar i dag</li>
+<li data-i18n="str.a.d3.b2">Vilken kompetens som finns, och vad som behövs i dag</li>
+<li data-i18n="str.a.d3.b3">Vilken kompetens som behövs framöver</li>
+<li data-i18n="str.a.d3.b4">Var det är för få händer, och var allt hänger på en person</li>
+<li data-i18n="str.a.d3.b5">Vad som köps utifrån men borde göras av er, och tvärtom</li>
+<li data-i18n="str.a.d3.b6">Vilka ni behöver anställa, och hur lång tid det brukar ta</li>
+<li data-i18n="str.a.d3.b7">Utbildning, och vilka som kan växa in i en ledande roll</li>
 </ul>
-<p class="use-note" data-i18n="str.a.d3.note">Vi talar om roller och kompetenser, aldrig om individuell prestation. Bedömningsrapporten pekar ut luckor i organisationsstrukturen, inte namn i teamet.</p>
-<p class="use-typical" data-i18n="str.a.d3.typical">Typiska slutsatser: två saknade roller som borde finnas, en roll som är för bred för en person, och en successionsrisk ingen har planerat för. Målbilden kräver vanligtvis en eller två seniora rekryteringar som företaget inte har budgeterat för än.</p>
+<p class="use-note" data-i18n="str.a.d3.note">Vi skriver om roller och kunskap, aldrig om hur någon enskild sköter sitt arbete. Rapporten visar vad som saknas i organisationen, och nämner inga namn.</p>
+<p class="use-typical" data-i18n="str.a.d3.typical">Det här hittar vi ofta: två roller som saknas, en roll som är för stor för en person, och någon som inte går att ersätta med kort varsel. För att nå målet behövs ofta en eller två erfarna anställningar som ännu inte finns i budgeten.</p>
 </details>
 </div>
 
 </div>
 
 <div class="folds">
-<details class="more sub"><summary data-i18n="str.a.target.head">Hur vi fastställer "där ni behöver vara"</summary>
-<p class="sub-section-lede" data-i18n="str.a.target.lede">"Där ni behöver vara" är ingen teoretisk mognadsmodell. Den härleds från tre specifika ingångar:</p>
+<details class="more sub"><summary data-i18n="str.a.target.head">Hur vi kommer fram till vart ni ska</summary>
+<p class="sub-section-lede" data-i18n="str.a.target.lede">Vi använder ingen färdig mall. Svaret kommer från tre håll:</p>
 
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
 <div class="target-num" data-i18n="str.a.t1.num">01</div>
-<h4 class="target-title" data-i18n="str.a.t1.title">Er affärstrajektoria</h4>
-<p class="target-body" data-i18n="str.a.t1.body">Tillväxtplaner, regulatoriska krav, M&amp;A-aktivitet, inträde på nya marknader. Vad verksamheten kommer att kräva av IT om 2–3 år.</p>
+<h4 class="target-title" data-i18n="str.a.t1.title">Vart företaget är på väg</h4>
+<p class="target-body" data-i18n="str.a.t1.body">Tillväxt, nya regler, förvärv och nya marknader. Vad företaget kommer att kräva av IT om två till tre år.</p>
 </div>
 <div class="target-card">
 <div class="target-num" data-i18n="str.a.t2.num">02</div>
-<h4 class="target-title" data-i18n="str.a.t2.title">Branschriktmärken, selektivt</h4>
-<p class="target-body" data-i18n="str.a.t2.body">Vad jämförbara företag i ert skede vanligtvis har funnit nödvändigt. Används där det är användbart, ignoreras där det inte är det.</p>
+<h4 class="target-title" data-i18n="str.a.t2.title">Hur andra har gjort</h4>
+<p class="target-body" data-i18n="str.a.t2.body">Vad liknande företag i samma läge har behövt. Vi använder det när det hjälper, och låter det vara när det inte gör det.</p>
 </div>
 <div class="target-card">
 <div class="target-num" data-i18n="str.a.t3.num">03</div>
-<h4 class="target-title" data-i18n="str.a.t3.title">Det bedömningen lyfter fram</h4>
-<p class="target-body" data-i18n="str.a.t3.body">Utmaningar och risker som bara blir synliga under själva uppdraget — de som ingen flaggade eftersom ingen tagit ett steg tillbaka för att se efter.</p>
+<h4 class="target-title" data-i18n="str.a.t3.title">Det vi hittar hos er</h4>
+<p class="target-body" data-i18n="str.a.t3.body">En del risker syns först när någon börjar titta. Ingen har sagt något, för ingen har haft tid att se efter.</p>
 </div>
 </div>
 </details>
-<details class="more sub"><summary data-i18n="str.a.shape.head">Uppdragets form</summary>
-<p class="sub-section-lede" data-i18n="str.a.shape.lede">Längden beror på komplexitet, inte på en fast mall. Vi scopar efter ett första samtal — nedan är typiska intervall:</p>
+<details class="more sub"><summary data-i18n="str.a.shape.head">Hur lång tid det tar</summary>
+<p class="sub-section-lede" data-i18n="str.a.shape.lede">Det beror på hur mycket som finns att gå igenom. Vi bestämmer omfattningen efter ett första samtal. Så här brukar det se ut:</p>
 
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
-<div class="target-label" data-i18n="str.a.s1.label">Fokuserad</div>
+<div class="target-label" data-i18n="str.a.s1.label">Liten</div>
 <p class="target-duration" data-i18n="str.a.s1.duration">3–5 dagar</p>
-<p class="target-body" data-i18n="str.a.s1.body">Företag ~20–50 personer, en enhet, enkelt IT-landskap. Leverans: komprimerad slutrapport, prioriterad lucklista, sammanfattning för ledning.</p>
+<p class="target-body" data-i18n="str.a.s1.body">Företag med cirka 20–50 personer på en ort och en enkel IT-miljö. Ni får en kort rapport, en lista över vad som bör göras först och en sammanfattning för ledningen.</p>
 </div>
 <div class="target-card">
-<div class="target-label" data-i18n="str.a.s2.label">Standard</div>
+<div class="target-label" data-i18n="str.a.s2.label">Vanlig</div>
 <p class="target-duration" data-i18n="str.a.s2.duration">1–2 veckor</p>
-<p class="target-body" data-i18n="str.a.s2.body">Företag ~50–200 personer, måttlig komplexitet, vissa reglerade processer. Leverans: full tredimensionsrapport, målbildsprofil, prioriterad Roadmap, presentation redo för styrelsen.</p>
+<p class="target-body" data-i18n="str.a.s2.body">Företag med cirka 50–200 personer och några reglerade processer. Ni får en rapport om alla tre delarna, en beskrivning av målet, en plan i rätt ordning och en presentation för styrelsen.</p>
 </div>
 <div class="target-card">
-<div class="target-label" data-i18n="str.a.s3.label">Komplex</div>
+<div class="target-label" data-i18n="str.a.s3.label">Stor</div>
 <p class="target-duration" data-i18n="str.a.s3.duration">3–4 veckor</p>
-<p class="target-body" data-i18n="str.a.s3.body">Företag 200+, flera enheter, reglerade eller flerbolagsmiljöer. Leverans: full tredimensionsrapport, detaljerad gapanalys, investeringsram, ledningsmässiga och operativa leveranser.</p>
+<p class="target-body" data-i18n="str.a.s3.body">Företag med fler än 200 personer, flera orter eller flera bolag. Ni får en rapport om alla tre delarna, en detaljerad genomgång av vad som saknas, en första bild av kostnaden och material för både ledningen och dem som ska göra jobbet.</p>
 </div>
 </div>
 </details>
-<details class="more sub"><summary data-i18n="str.a.deliv.head">Vad ni får med er</summary>
+<details class="more sub"><summary data-i18n="str.a.deliv.head">Det här får ni</summary>
 <ul class="use-list" style="max-width:680px;margin-top:1rem">
-<li data-i18n="str.a.deliv.b1">Nulägesbild över alla tre dimensioner</li>
-<li data-i18n="str.a.deliv.b2">Målbildsdefinition baserad på er affärstrajektoria</li>
-<li data-i18n="str.a.deliv.b3">Gapanalys, prioriterad efter genomslag och genomförbarhet</li>
-<li data-i18n="str.a.deliv.b4">Riskregister — vad som är mest exponerat, vad som behöver uppmärksamhet först</li>
-<li data-i18n="str.a.deliv.b5">Slutrapport för ledning — skriven för en styrelse</li>
-<li data-i18n="str.a.deliv.b6">Valfritt: styrelsepresentation levererad av oss, om det är användbart</li>
+<li data-i18n="str.a.deliv.b1">En bild av läget i dag, i alla tre delarna</li>
+<li data-i18n="str.a.deliv.b2">En beskrivning av vart ni behöver komma</li>
+<li data-i18n="str.a.deliv.b3">Vad som saknas, ordnat efter nytta och hur lätt det är att göra</li>
+<li data-i18n="str.a.deliv.b4">En lista över riskerna, med de mest brådskande först</li>
+<li data-i18n="str.a.deliv.b5">En rapport som styrelsen kan läsa</li>
+<li data-i18n="str.a.deliv.b6">Om ni vill: vi presenterar den för styrelsen</li>
 </ul>
 </details>
-<details class="more sub"><summary data-i18n="str.a.next.head">Vad som händer sen</summary>
-<p class="section-lede" data-i18n="str.a.next.body">Ungefär hälften av våra bedömningskunder tar slutsatserna och genomför internt. Ungefär en tredjedel går vidare till ett Strategi &amp; Roadmap-uppdrag för att planera förändringarna på djupet. En mindre grupp tar in oss direkt som Interim IT-chef för att leverera. Det finns ingen merförsäljning inbyggd i processen.</p>
+<details class="more sub"><summary data-i18n="str.a.next.head">Vad som händer sedan</summary>
+<p class="section-lede" data-i18n="str.a.next.body">Ungefär hälften tar rapporten och gör resten själva. Ungefär en tredjedel fortsätter med en strategi, för att planera ändringarna i detalj. Några tar in oss direkt som interim IT-chef. Ni bestämmer, och vi trycker inte på.</p>
 </details>
 </div>
-<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.assess">Det svåraste samtalet i en bedömning handlar nästan alltid om teamet, inte tekniken. System kan bytas ut; organisationsstrukturer kan inte, åtminstone inte snabbt. Vi lyfter fram kompetensluckor tidigt i uppdraget — inte vid slutrapporteringen — så att ledningen har tid att tänka innan rapporten landar.</span></div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.assess">Det svåraste samtalet handlar nästan alltid om teamet och inte om tekniken. Ett system går att byta. En organisation tar längre tid. Därför berättar vi tidigt om något saknas, så att ledningen hinner tänka innan rapporten kommer.</span></div>
 
 </div>
 </section>
@@ -3068,90 +3044,90 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 
 <section class="uses" id="strategy-roadmap">
 <div class="section-inner">
-<span class="eyebrow" data-i18n="str.s.eyebrow">Steg 02 · IT-strategi &amp; Roadmap</span>
-<h2 class="display"><span data-i18n="str.s.h2.1">Planen som överlever</span> <em data-i18n="str.s.h2.2">kontakt med verkligheten.</em></h2>
-<p class="section-lede" data-i18n="str.s.lede">De flesta IT-strategidokument är presentationer som nickas åt en gång och ställs undan. En användbar strategi är annorlunda: specifik om vad som ändras och när, tydlig med vad det kostar och vem som gör det, och strukturerad så att en ny CFO eller IT-chef kan plocka upp den efter två år och fortfarande genomföra den. Byggd för att överleva den som beställde den.</p>
+<span class="eyebrow" data-i18n="str.s.eyebrow">Steg 02 · IT-strategi och roadmap</span>
+<h2 class="display"><span data-i18n="str.s.h2.1">En plan som håller</span> <em data-i18n="str.s.h2.2">även i verkligheten.</em></h2>
+<p class="section-lede" data-i18n="str.s.lede">Många IT-strategier är presentationer som alla nickar åt en gång och sedan glömmer. En användbar strategi säger vad som ska ändras och när, vad det kostar och vem som gör det. Den ska vara så tydlig att en ny ekonomichef eller IT-chef kan ta över den om två år och fortsätta.</p>
 
-<h3 class="sub-section-head" data-i18n="str.s.blocks.head">Vad strategin täcker</h3>
-<p class="sub-section-lede" data-i18n="str.s.blocks.lede">Samma disciplin som Bedömningen: tre likvärdiga dimensioner. Själva planen. Personerna som ska leverera den. Investeringsunderlaget som gör den genomförbar.</p>
+<h3 class="sub-section-head" data-i18n="str.s.blocks.head">Vad strategin innehåller</h3>
+<p class="sub-section-lede" data-i18n="str.s.blocks.lede">Tre delar som väger lika tungt, precis som i bedömningen: planen, människorna som ska genomföra den, och pengarna som gör den möjlig.</p>
 
 <div class="uses-grid stagger" style="margin-top:2rem">
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.s.b1.num">01</div>
 <h3 class="use-title" data-i18n="str.s.b1.title">Planen</h3>
-<p class="use-subtitle" data-i18n="str.s.b1.subtitle">Vad som ändras, i vilken ordning, och varför.</p>
-<p class="use-body" data-i18n="str.s.b1.body">Konkret teknisk och arkitektonisk riktning. Inte "vi borde modernisera vår infrastruktur" — specifikt vilka system som ändras, vilka som stannar, vad som ersätter vad, och i vilken ordning.</p>
+<p class="use-subtitle" data-i18n="str.s.b1.subtitle">Vad som ändras, i vilken ordning och varför.</p>
+<p class="use-body" data-i18n="str.s.b1.body">Vi blir konkreta. Inte ”vi borde modernisera vår IT”, utan vilka system som byts, vilka som får vara kvar, vad som ersätter vad och i vilken ordning.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.s.b1.l1">Target operating model för IT — hur funktionen bör vara strukturerad om 2–3 år</li>
-<li data-i18n="str.s.b1.l2">System- och applikationsstrategi — vad som stannar, vad som ändras, vad som ersätts, och när</li>
-<li data-i18n="str.s.b1.l3">Datastrategi — informationsarkitektur, master data, integrationsmönster</li>
-<li data-i18n="str.s.b1.l4">Infrastruktur och molnställning — datalagringsplats, katastrofåterställning, nätverkstrategi</li>
-<li data-i18n="str.s.b1.l5">Säkerhets- och regelefterlevnadsbana — var läget behöver vara, när, mot vilket ramverk</li>
-<li data-i18n="str.s.b1.l6">Sekvensering och beroenden — vilka förändringar som låser upp andra, vilka som inte kan ske förrän något annat är klart</li>
+<li data-i18n="str.s.b1.l1">Hur IT bör vara organiserat om två till tre år</li>
+<li data-i18n="str.s.b1.l2">System och program: vad som är kvar, vad som ändras, vad som byts ut och när</li>
+<li data-i18n="str.s.b1.l3">Data: var informationen ska finnas och hur den går mellan systemen</li>
+<li data-i18n="str.s.b1.l4">Servrar, moln och nätverk: var data lagras, och hur ni kommer i gång igen efter ett avbrott</li>
+<li data-i18n="str.s.b1.l5">Säkerhet och regler: vad ni behöver uppfylla, och till när</li>
+<li data-i18n="str.s.b1.l6">Ordningen: vad som måste vara klart innan något annat kan börja</li>
 </ul>
-<p class="use-typical" data-i18n="str.s.b1.typical">En riktig Roadmap säger vad du ska göra i Q1, Q2, Q3, och varför. En användbar säger också vad du ska sluta göra — projekten och avtalen som var försvarbara för fem år sedan men inte längre är det.</p>
+<p class="use-typical" data-i18n="str.s.b1.typical">En bra roadmap säger vad ni ska göra under första, andra och tredje kvartalet, och varför. Den säger också vad ni kan sluta med: projekt och avtal som var rimliga för fem år sedan men inte är det längre.</p>
 </details>
 </div>
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.s.b2.num">02</div>
-<h3 class="use-title" data-i18n="str.s.b2.title">Personerna</h3>
-<p class="use-subtitle" data-i18n="str.s.b2.subtitle">Vem som levererar, och hur de formas för att göra det.</p>
-<p class="use-body" data-i18n="str.s.b2.body">Varje strategi behöver människor som genomför den. De flesta strategidokument viftar bara bort detta. Vår är uttalad: vilka kompetenser ni behöver, när, om de ska rekryteras, utbildas eller outsourcas, och hur organisationsstrukturen ser ut vid varje steg i planen.</p>
+<h3 class="use-title" data-i18n="str.s.b2.title">Människorna</h3>
+<p class="use-subtitle" data-i18n="str.s.b2.subtitle">Vilka som gör jobbet, och vad de behöver.</p>
+<p class="use-body" data-i18n="str.s.b2.body">Någon ska genomföra planen, och det hoppar många strategier över. Vår säger vilken kompetens ni behöver och när, om ni ska anställa, utbilda eller köpa in den, och hur organisationen ser ut i varje steg.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.s.b2.l1">Kompetens-Roadmap — vilka färdigheter och roller som behövs, och när</li>
-<li data-i18n="str.s.b2.l2">Rekryteringsordning — vilka roller som ska tillsättas först, vilken senioritet, realistisk tillsättningstid</li>
-<li data-i18n="str.s.b2.l3">Utbildning och kompetensutveckling — där intern utveckling stänger luckor snabbare än rekrytering</li>
-<li data-i18n="str.s.b2.l4">Outsourcingstrategi — vad som förblir externt, vad som tas in internt, och varför</li>
-<li data-i18n="str.s.b2.l5">Organisationsutveckling — hur IT-funktionen omformas över den fleråriga planen</li>
-<li data-i18n="str.s.b2.l6">Ledarskapssuccession — kontinuitetsplanering för kritiska roller</li>
+<li data-i18n="str.s.b2.l1">Vilka kunskaper och roller som behövs, och när</li>
+<li data-i18n="str.s.b2.l2">Vilka ni ska anställa först, hur erfarna de bör vara och hur lång tid det tar</li>
+<li data-i18n="str.s.b2.l3">Utbildning, där det går fortare än att anställa</li>
+<li data-i18n="str.s.b2.l4">Vad ni köper utifrån och vad ni gör själva, och varför</li>
+<li data-i18n="str.s.b2.l5">Hur IT-avdelningen förändras år för år</li>
+<li data-i18n="str.s.b2.l6">Vem som tar över om en viktig person slutar</li>
 </ul>
-<p class="use-typical" data-i18n="str.s.b2.typical">En strategi som kräver fem seniora rekryteringar år ett är antingen fel eller underfinansierad. Vi modellerar en realistisk rekryteringstakt och justerar planens sekvensering därefter.</p>
+<p class="use-typical" data-i18n="str.s.b2.typical">En strategi som kräver fem erfarna anställningar första året är antingen fel eller saknar pengar. Vi räknar på hur fort det faktiskt går att anställa, och lägger planen efter det.</p>
 </details>
 </div>
 
 <div class="use-card">
 <div class="use-num" data-i18n="str.s.b3.num">03</div>
-<h3 class="use-title" data-i18n="str.s.b3.title">Investeringen</h3>
-<p class="use-subtitle" data-i18n="str.s.b3.subtitle">Vad det kostar, över vilken tidslinje, och hur det försvaras.</p>
-<p class="use-body" data-i18n="str.s.b3.body">Strategi utan en trovärdig budget är ambition. Vi bygger fleråriga investeringsplaner som översätter Roadmappen till årlig utgift, uppdelad i kategorier som en CFO faktiskt kan arbeta med — och paketerad i ett business case som en styrelse kan godkänna.</p>
+<h3 class="use-title" data-i18n="str.s.b3.title">Pengarna</h3>
+<p class="use-subtitle" data-i18n="str.s.b3.subtitle">Vad det kostar, när, och hur ni motiverar det.</p>
+<p class="use-body" data-i18n="str.s.b3.body">En strategi utan budget är en önskelista. Vi gör om planen till kostnader år för år, uppdelade så att en ekonomichef kan arbeta med dem, och skriver ett underlag som styrelsen kan fatta beslut på.</p>
 <details class="more"><summary data-i18n="more.open">Visa vad som ingår</summary>
 <ul class="use-list">
-<li data-i18n="str.s.b3.l1">Flerårig investeringsplan — CapEx- och OpEx-modellering år för år</li>
-<li data-i18n="str.s.b3.l2">Kategoriserad utgift — infrastruktur, licenser, personal, tjänster, projekt</li>
-<li data-i18n="str.s.b3.l3">Prioriteringsramverk — vad som finansieras först om budgeten skärs ned med 20 %</li>
-<li data-i18n="str.s.b3.l4">Riskregister — genomförandrisker och åtgärdsstrategi</li>
-<li data-i18n="str.s.b3.l5">Business case-artefakter — material för styrelse- och ledningsgodkännande</li>
-<li data-i18n="str.s.b3.l6">Styrningsmodell — hur beslut fattas medan planen genomförs</li>
+<li data-i18n="str.s.b3.l1">Investeringar och löpande kostnader, år för år</li>
+<li data-i18n="str.s.b3.l2">Kostnaderna uppdelade: drift, licenser, personal, tjänster och projekt</li>
+<li data-i18n="str.s.b3.l3">Vad som går först om budgeten skärs ner med 20 procent</li>
+<li data-i18n="str.s.b3.l4">Riskerna i genomförandet, och vad ni kan göra åt dem</li>
+<li data-i18n="str.s.b3.l5">Underlag för beslut i styrelse och ledning</li>
+<li data-i18n="str.s.b3.l6">Vem som bestämmer vad medan planen genomförs</li>
 </ul>
-<p class="use-typical" data-i18n="str.s.b3.typical">Investeringsunderlaget måste fungera på två nivåer: det totala fleråriga åtagandet, och varje enskild årsskiva för sig. Båda ska kunna försvaras i ett styrelserum utan resten av presentationen.</p>
+<p class="use-typical" data-i18n="str.s.b3.typical">Kalkylen måste hålla på två sätt: som helhet över alla år, och för varje år för sig. Båda ska gå att förklara för styrelsen utan resten av presentationen.</p>
 </details>
 </div>
 
 </div>
 
 <div class="folds">
-<details class="more sub"><summary data-i18n="str.s.seq.head">Fristående eller i sekvens</summary>
-<p class="section-lede" data-i18n="str.s.seq.body">Om ni har gjort vår Bedömning går Strategi &amp; Roadmap snabbare — vanligtvis 1–2 veckor — eftersom nulägesbilden redan är byggd och överenskommen. Om ni kommer in direkt, eller om ert nuläge redan är väl förstått internt, kan vi börja direkt med strategiarbetet i ett 2–4-veckorsuppdrag. Båda vägarna ger samma slutleveranser.</p>
+<details class="more sub"><summary data-i18n="str.s.seq.head">Med eller utan bedömning först</summary>
+<p class="section-lede" data-i18n="str.s.seq.body">Har ni redan gjort bedömningen med oss går strategin fortare, oftast på 1–2 veckor, eftersom vi är överens om läget. Känner ni redan ert läge väl kan vi börja direkt med strategin, och då tar det 2–4 veckor. Ni får samma sak i båda fallen.</p>
 </details>
-<details class="more sub"><summary data-i18n="str.s.deliv.head">Vad ni får med er</summary>
+<details class="more sub"><summary data-i18n="str.s.deliv.head">Det här får ni</summary>
 <ul class="use-list" style="max-width:680px;margin-top:1rem">
-<li data-i18n="str.s.deliv.b1">Flerårig IT-Roadmap, sekvenserad och beroendekartlagd</li>
-<li data-i18n="str.s.deliv.b2">Target operating model och organisationsutvecklingsplan</li>
-<li data-i18n="str.s.deliv.b3">Data- och systemarkitektur — nuläge och målbild</li>
-<li data-i18n="str.s.deliv.b4">Flerårig investeringsplan med CapEx/OpEx-uppdelning</li>
-<li data-i18n="str.s.deliv.b5">Prioriterat riskregister med åtgärdsstrategi</li>
-<li data-i18n="str.s.deliv.b6">Business case och presentationsmaterial redo för styrelsen</li>
+<li data-i18n="str.s.deliv.b1">En roadmap för IT över flera år, i rätt ordning</li>
+<li data-i18n="str.s.deliv.b2">En plan för hur IT ska vara organiserat, och hur ni kommer dit</li>
+<li data-i18n="str.s.deliv.b3">En bild av system och data, i dag och när ni är framme</li>
+<li data-i18n="str.s.deliv.b4">En budget över flera år, med investeringar och löpande kostnader</li>
+<li data-i18n="str.s.deliv.b5">En lista över riskerna, i rätt ordning, och vad ni kan göra åt dem</li>
+<li data-i18n="str.s.deliv.b6">Beslutsunderlag och presentation för styrelsen</li>
 </ul>
 </details>
-<details class="more sub"><summary data-i18n="str.s.next.head">Vad som händer sen</summary>
-<p class="section-lede" data-i18n="str.s.next.body">De flesta kunder genomför Roadmappen internt — det är avsikten. Vissa ber oss stanna som Interim IT-chef för att leverera de första faserna, särskilt när planen är beroende av seniort ledarskap som företaget ännu inte har. Båda vägarna fungerar. Strategin är er oavsett.</p>
+<details class="more sub"><summary data-i18n="str.s.next.head">Vad som händer sedan</summary>
+<p class="section-lede" data-i18n="str.s.next.body">De flesta genomför planen själva, och det är meningen. Några ber oss stanna som interim IT-chef under den första tiden, särskilt när företaget ännu inte har någon som kan leda arbetet. Strategin är er i båda fallen.</p>
 </details>
 </div>
-<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.strategy">En Roadmap som säger till om saker ni bör sluta göra är värd mer än en som bara lägger till. Varje IT-strategi ärver fem år gamla projekt som överlevt för att ingen ville ha argumentationen. Vi inkluderar slopa-listan uttryckligen. Vissa kunder säger att det är den mest användbara sidan i dokumentet.</span></div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.strategy">En plan som säger vad ni kan sluta med är värd mer än en som bara lägger till. I varje företag finns projekt som lever vidare för att ingen har velat ta diskussionen. Vi skriver upp dem på en egen lista. Några kunder säger att det är den bästa sidan i hela dokumentet.</span></div>
 
 </div>
 </section>
@@ -3160,79 +3136,79 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <section class="rollout" id="interim">
 <div class="section-inner">
 <span class="eyebrow" data-i18n="str.i.eyebrow">Steg 03 · Interim IT-chef</span>
-<h2 class="display"><span data-i18n="str.i.h2.1">När planen behöver</span> <em data-i18n="str.i.h2.2">någon som kör den.</em></h2>
-<p class="section-lede" data-i18n="str.i.lede">Vissa uppdrag slutar inte vid strategidokumentet. Ibland är planen beroende av seniort IT-ledarskap som företaget inte har just nu — under en övergång, en tillväxtfas eller en period mellan permanenta anställningar. När så är fallet stannar vi som Interim IT-chef: integrerade i ledningsgruppen, ansvariga för resultaten och med en tydlig överlämningsväg till den som tar över permanent.</p>
+<h2 class="display"><span data-i18n="str.i.h2.1">När planen behöver</span> <em data-i18n="str.i.h2.2">någon som leder den.</em></h2>
+<p class="section-lede" data-i18n="str.i.lede">Ibland räcker det inte med ett dokument. Planen behöver en erfaren IT-chef som företaget inte har just nu: under en omställning, när ni växer eller medan ni rekryterar. Då stannar vi som interim IT-chef. Vi sitter med i ledningen, ansvarar för resultatet och lämnar över på ett ordnat sätt till den som tar över.</p>
 
-<h3 class="sub-section-head" data-i18n="str.i.sit.head">Typiska situationer</h3>
-<p class="sub-section-lede" data-i18n="str.i.sit.lede">Interimsuppdrag är inte teoretiska. Nedan är de fyra situationer som driver de flesta — oftast i kombination, sällan isolerade.</p>
+<h3 class="sub-section-head" data-i18n="str.i.sit.head">Vanliga situationer</h3>
+<p class="sub-section-lede" data-i18n="str.i.sit.lede">De här fyra ligger bakom de flesta uppdragen, ofta flera på en gång.</p>
 
 <div class="uses-grid stagger" style="margin-top:2rem;grid-template-columns:repeat(2,1fr)">
 <div class="use-card">
 <div class="use-num" data-i18n="str.i.s1.num">01</div>
-<h3 class="use-title" data-i18n="str.i.s1.title">Successionsglapp</h3>
-<p class="use-body" data-i18n="str.i.s1.body">Er IT-chef har slutat, är på väg att sluta, eller har bytt roll. Ni behöver seniort stöd medan ni rekryterar en permanent ersättare — eller medan ni avgör om rollen ska behålla samma form.</p>
+<h3 class="use-title" data-i18n="str.i.s1.title">IT-chefen har slutat</h3>
+<p class="use-body" data-i18n="str.i.s1.body">Er IT-chef har slutat, är på väg att sluta eller har bytt roll. Ni behöver någon erfaren medan ni rekryterar, eller medan ni funderar på om rollen ska se likadan ut.</p>
 </div>
 <div class="use-card">
 <div class="use-num" data-i18n="str.i.s2.num">02</div>
-<h3 class="use-title" data-i18n="str.i.s2.title">Övergång eller omstrukturering</h3>
-<p class="use-body" data-i18n="str.i.s2.body">Ett förvärv, en omorganisation eller en systemmigrering pågår. Det nuvarande teamet behöver ledningsmässigt stöd under övergången, även om den långsiktiga strukturen redan är tydlig.</p>
+<h3 class="use-title" data-i18n="str.i.s2.title">En stor förändring</h3>
+<p class="use-body" data-i18n="str.i.s2.body">Ett förvärv, en omorganisation eller ett systembyte pågår. Teamet behöver stöd från någon i ledningen under tiden, även om ni redan vet hur det ska se ut efteråt.</p>
 </div>
 <div class="use-card">
 <div class="use-num" data-i18n="str.i.s3.num">03</div>
-<h3 class="use-title" data-i18n="str.i.s3.title">Tillväxtfas</h3>
-<p class="use-body" data-i18n="str.i.s3.body">Företaget har växt ifrån det IT-ledarskap det hade. Ni behöver någon som arbetar på chefsnivå nu, medan ni räknar ut hur en permanent rekrytering ska se ut — ofta en annan roll än den som fanns tidigare.</p>
+<h3 class="use-title" data-i18n="str.i.s3.title">Ni växer</h3>
+<p class="use-body" data-i18n="str.i.s3.body">Företaget har vuxit ur det sätt som IT leddes på. Ni behöver någon på chefsnivå nu, medan ni tar reda på vem ni ska anställa. Det blir ofta en annan roll än den ni hade.</p>
 </div>
 <div class="use-card">
 <div class="use-num" data-i18n="str.i.s4.num">04</div>
-<h3 class="use-title" data-i18n="str.i.s4.title">Roadmap-genomförande</h3>
-<p class="use-body" data-i18n="str.i.s4.body">Ni har byggt en strategi (med oss eller internt) och de tidiga faserna kräver seniort oversight som nuvarande team inte kan ge. Interimsuppdraget sträcker sig över de första 6–12 månaderna av genomförandet.</p>
+<h3 class="use-title" data-i18n="str.i.s4.title">Planen ska genomföras</h3>
+<p class="use-body" data-i18n="str.i.s4.body">Ni har en strategi, från oss eller er egen, och den första tiden kräver mer erfarenhet än teamet har. Uppdraget täcker de första 6–12 månaderna.</p>
 </div>
 </div>
 
 <div class="folds">
-<details class="more sub"><summary data-i18n="str.i.shape.head">Hur uppdraget körs</summary>
+<details class="more sub"><summary data-i18n="str.i.shape.head">Hur uppdraget kan se ut</summary>
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
 <div class="target-label" data-i18n="str.i.sh1.label">Deltid</div>
-<p class="target-duration" data-i18n="str.i.sh1.duration">2–3 dagar per vecka, löpande</p>
-<p class="target-body" data-i18n="str.i.sh1.body">För företag som behöver chefsnivå-närvaro utan ett heltidsåtagande.</p>
+<p class="target-duration" data-i18n="str.i.sh1.duration">2–3 dagar i veckan, löpande</p>
+<p class="target-body" data-i18n="str.i.sh1.body">För företag som behöver en IT-chef på plats, men inte på heltid.</p>
 </div>
 <div class="target-card">
 <div class="target-label" data-i18n="str.i.sh2.label">Heltid</div>
-<p class="target-duration" data-i18n="str.i.sh2.duration">6–18 månader, med överlämning</p>
-<p class="target-body" data-i18n="str.i.sh2.body">För successionsglapp, aktiva övergångar eller Roadmap-genomförandefaser.</p>
+<p class="target-duration" data-i18n="str.i.sh2.duration">6–18 månader, sedan överlämning</p>
+<p class="target-body" data-i18n="str.i.sh2.body">När chefen har slutat, under en stor förändring eller när en plan ska genomföras.</p>
 </div>
 <div class="target-card">
-<div class="target-label" data-i18n="str.i.sh3.label">Rådgivande</div>
-<p class="target-duration" data-i18n="str.i.sh3.duration">1–2 dagar per månad</p>
-<p class="target-body" data-i18n="str.i.sh3.body">För företag med stark daglig IT-ledning men som behöver seniort oberoende oversight.</p>
+<div class="target-label" data-i18n="str.i.sh3.label">Rådgivning</div>
+<p class="target-duration" data-i18n="str.i.sh3.duration">1–2 dagar i månaden</p>
+<p class="target-body" data-i18n="str.i.sh3.body">För företag där IT sköts bra till vardags, men där någon erfaren behöver titta på det utifrån.</p>
 </div>
 </div>
 </details>
-<details class="more sub"><summary data-i18n="str.i.arc.head">Uppdragets förlopp</summary>
+<details class="more sub"><summary data-i18n="str.i.arc.head">Så går det till</summary>
 <div class="target-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem">
 <div class="target-card">
-<div class="target-label" data-i18n="str.i.a1.label">Vecka 1–2 · Upptäckt &amp; bedömning</div>
-<p class="target-body" data-i18n="str.i.a1.body">Integrera med teamet. Förstå nuläget, aktiva frågor, intressentdynamik. Identifiera de första tre sakerna som är värda att åtgärda.</p>
+<div class="target-label" data-i18n="str.i.a1.label">Vecka 1–2 · Lära känna er</div>
+<p class="target-body" data-i18n="str.i.a1.body">Vi arbetar tillsammans med teamet, tar reda på hur det ser ut och vad som skaver, och väljer de tre första sakerna att rätta till.</p>
 </div>
 <div class="target-card">
-<div class="target-label" data-i18n="str.i.a2.label">Månad 1 · Quick wins &amp; stabilisering</div>
-<p class="target-body" data-i18n="str.i.a2.body">Röj undan de mest synliga driftsfrågorna. Etablera takt med ledning och styrning. Bygg förtroende med teamet innan större förändringar efterfrågas.</p>
+<div class="target-label" data-i18n="str.i.a2.label">Månad 1 · Lugn och ordning</div>
+<p class="target-body" data-i18n="str.i.a2.body">Vi löser de problem som märks mest och får i gång regelbundna möten med ledningen. Teamet ska kunna lita på oss innan vi ber om större förändringar.</p>
 </div>
 <div class="target-card">
-<div class="target-label" data-i18n="str.i.a3.label">Löpande · Strategisk leverans</div>
-<p class="target-body" data-i18n="str.i.a3.body">Genomför enligt Roadmappen, justera efter vad verkligheten kräver. Förbered organisationen — och själva rollen — för en permanent rekrytering när tiden är rätt.</p>
+<div class="target-label" data-i18n="str.i.a3.label">Löpande · Planen genomförs</div>
+<p class="target-body" data-i18n="str.i.a3.body">Vi följer planen och ändrar den när verkligheten kräver det. Under tiden förbereder vi företaget, och själva rollen, för den som ska anställas.</p>
 </div>
 </div>
 </details>
-<details class="more sub"><summary data-i18n="str.i.not.head">Vad detta inte är</summary>
-<p class="section-lede" data-i18n="str.i.not.body">Vi är inte ett bemanningsföretag. Vi placerar inte IT-konsulter. Ett Interim IT-chef-uppdrag är en senior konsultrelation med integrerad närvaro — inte personaluthyrning in i er organisationsstruktur. Det innebär längre scopingsamtal i förväg, genuina passningskontroller åt båda håll, och en riktig överlämningsplan. Det innebär också att vi inte tar varje uppdrag som erbjuds.</p>
+<details class="more sub"><summary data-i18n="str.i.not.head">Vad det inte är</summary>
+<p class="section-lede" data-i18n="str.i.not.body">Vi är inget bemanningsföretag och hyr inte ut IT-konsulter. En interim IT-chef är en erfaren rådgivare som arbetar som en del av er ledning. Därför pratar vi ordentligt med varandra innan vi börjar, ser efter om vi passar ihop och har en plan för överlämningen. Det betyder också att vi ibland tackar nej.</p>
 </details>
-<details class="more sub"><summary data-i18n="str.i.end.head">Uppdragets slut</summary>
-<p class="section-lede" data-i18n="str.i.end.body">Interimsuppdrag slutar på ett av tre sätt: den permanenta anställningen kommer på plats och vi lämnar över; omfattningen smalnar till rådgivning när det nya teamet stabiliseras; eller så utvecklas den ursprungliga planen och vi scopar en ny uppdragsform tillsammans. Avsikten från dag ett är en ren överlämning — inte en öppen förlängning.</p>
+<details class="more sub"><summary data-i18n="str.i.end.head">Hur det slutar</summary>
+<p class="section-lede" data-i18n="str.i.end.body">På ett av tre sätt: den nya IT-chefen kommer och vi lämnar över, uppdraget krymper till rådgivning när det nya teamet står stadigt, eller så ändras planen och vi kommer överens om ett nytt upplägg. Målet är från första dagen att lämna över, inte att bli kvar.</p>
 </details>
 </div>
-<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.interim">"Permanenta" IT-chefsrekryteringar tar 6–9 månader i snitt på den nordiska marknaden just nu, ibland längre. Det är det glapp som interimsuppdrag finns för att täcka — inte en månad, inte två. Om ni planerar succession, börja interimssamtalet innan nuvarande chef säger upp sig, inte efter.</span></div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.interim">Att rekrytera en IT-chef tar 6–9 månader i snitt i Norden just nu, ibland längre. Det är den tiden en interimschef är till för. Hör av er innan den nuvarande chefen säger upp sig, inte efteråt.</span></div>
 
 </div>
 </section>
@@ -3240,35 +3216,35 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 
 <section class="uses" id="how-used">
 <div class="section-inner">
-<span class="eyebrow" data-i18n="str.u.eyebrow">Hur kunder faktiskt använder detta</span>
-<h2 class="display"><span data-i18n="str.u.h2.1">Tre steg.</span> <em data-i18n="str.u.h2.2">Välj var du börjar.</em></h2>
-<p class="section-lede" data-i18n="str.u.lede">De tre stegen är designade att sekvenseras — Bedömning lyfter fram vad som behöver förändras, Strategi planerar förändringarna, Interim levererar dem. I praktiken gör de flesta kunder inte alla tre. Strukturen finns för att ge dig en tydlig ingång utan att binda dig till en väg du inte har valt ännu.</p>
+<span class="eyebrow" data-i18n="str.u.eyebrow">Så gör våra kunder</span>
+<h2 class="display"><span data-i18n="str.u.h2.1">Tre steg.</span> <em data-i18n="str.u.h2.2">Välj var ni börjar.</em></h2>
+<p class="section-lede" data-i18n="str.u.lede">Stegen hänger ihop: bedömningen visar vad som behöver ändras, strategin planerar det och interimschefen genomför det. De flesta gör inte alla tre. Ni kan börja med ett steg utan att binda er till nästa.</p>
 
 <div class="uses-grid stagger" style="margin-top:2rem">
 <div class="use-card">
 <div class="use-num" data-i18n="str.u.p1.num">Väg 01</div>
-<h3 class="use-title" data-i18n="str.u.p1.title">Endast Bedömning</h3>
+<h3 class="use-title" data-i18n="str.u.p1.title">Bara bedömningen</h3>
 <p class="use-subtitle" data-i18n="str.u.p1.subtitle">Ungefär hälften av kunderna.</p>
-<p class="use-body" data-i18n="str.u.p1.body">En tydlig, oberoende bild av var IT-funktionen står, var den behöver vara, och vad som krävs för att stänga gapet. Vissa kunder tar slutsatserna och genomför internt med sitt befintliga team. Vissa delar rapporten med sin styrelse och återkommer efter sex månader. Vissa lägger den medvetet åt sidan eftersom bedömningen lyft fram större frågor först.</p>
+<p class="use-body" data-i18n="str.u.p1.body">En tydlig bild av hur er IT ser ut, hur den behöver se ut och vad som krävs för att komma dit. Några kunder gör resten själva. Några visar rapporten för styrelsen och hör av sig efter ett halvår. Några lägger den åt sidan, eftersom den väckte större frågor som måste besvaras först.</p>
 </div>
 <div class="use-card">
 <div class="use-num" data-i18n="str.u.p2.num">Väg 02</div>
 <h3 class="use-title" data-i18n="str.u.p2.title">Bedömning → Strategi</h3>
 <p class="use-subtitle" data-i18n="str.u.p2.subtitle">Ungefär en tredjedel.</p>
-<p class="use-body" data-i18n="str.u.p2.body">Bedömningen lyfter fram problemets form; strategiuppdraget gör det till en plan med sekvensering, investering och kompetens-Roadmap. Genomförandet stannar internt. Vi har ibland granskat genomförandet vid 6-månaders intervall; det är valfritt och separat.</p>
+<p class="use-body" data-i18n="str.u.p2.body">Bedömningen visar problemet, och strategin gör det till en plan med ordning, budget och kompetens. Kunden genomför den själv. Ibland har vi kommit tillbaka varje halvår för att se hur det går, men det är frivilligt.</p>
 </div>
 <div class="use-card">
 <div class="use-num" data-i18n="str.u.p3.num">Väg 03</div>
-<h3 class="use-title" data-i18n="str.u.p3.title">Full sekvens, eller direkt till Interim</h3>
-<p class="use-subtitle" data-i18n="str.u.p3.subtitle">Resterande kunder.</p>
-<p class="use-body" data-i18n="str.u.p3.body">Antingen hela resan — bedömning, strategi, interimsleverans — eller ett direkt uppdrag eftersom företaget redan vet vad det behöver. Dessa är längre relationer, vanligtvis 12+ månader totalt över stegen.</p>
+<h3 class="use-title" data-i18n="str.u.p3.title">Alla tre, eller direkt till interim</h3>
+<p class="use-subtitle" data-i18n="str.u.p3.subtitle">Resten av kunderna.</p>
+<p class="use-body" data-i18n="str.u.p3.body">Antingen hela vägen, med bedömning, strategi och interim, eller interim direkt när företaget redan vet vad det behöver. Det är längre samarbeten, oftast mer än ett år sammanlagt.</p>
 </div>
 </div>
 
-<h3 class="sub-section-head" data-i18n="str.u.diff.head">Hur detta skiljer sig</h3>
-<p class="section-lede" data-i18n="str.u.diff.body">De flesta konsultfirmors uppdragsmodeller är merförsäljningsstegar. Vår är inte det — vi får mer intäkt per kund när de anlitar oss över flera steg, men vi får bättre uppdrag när kunder bara gör de steg de faktiskt behöver. Ibland är det bästa utfallet av en Bedömning en tydlig rapport, ett styrelsesamtal, och inget mer. Det är ett framgångsrikt uppdrag.</p>
+<h3 class="sub-section-head" data-i18n="str.u.diff.head">Vad som skiljer oss från andra</h3>
+<p class="section-lede" data-i18n="str.u.diff.body">Hos många konsultfirmor är varje uppdrag ett sätt att sälja nästa. Visst tjänar vi mer när en kund går alla tre stegen, men det blir bättre när ni bara gör det ni behöver. Ibland är det bästa resultatet en tydlig rapport, ett samtal i styrelsen och inget mer. Det är också ett lyckat uppdrag.</p>
 
-<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.usage">Konsultbranschens favorittrick är att få slutet på ett uppdrag att kännas som början på ett samtal om nästa. Vi försöker göra motsatsen: slutet på ett uppdrag ska kännas som en överlämning, inte ett handslag. Kunder som kommer tillbaka ett år senare kommer tillbaka för att något nytt dykt upp, inte för att vi planterat fröet.</span></div>
+<div class="field-note"><span class="field-note-label" data-i18n="fn.label">Från fältet</span><span class="field-note-dash">—</span><span class="field-note-body" data-i18n="fn.str.usage">Konsulter är bra på att få slutet av ett uppdrag att låta som början på nästa. Vi försöker göra tvärtom: när vi är klara lämnar vi över och går. De som kommer tillbaka efter ett år gör det för att något nytt har hänt, inte för att vi har sått ett frö.</span></div>
 
 </div>
 </section>
@@ -3276,11 +3252,11 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 
 <section class="final-cta">
 <div class="final-cta-inner">
-<span class="eyebrow" data-i18n="str.cta.eyebrow">Redo när du är</span>
-<h2 class="display"><span data-i18n="str.cta.h2.1">Börja där du är.</span> <em data-i18n="str.cta.h2.2">Vi möter dig där.</em></h2>
-<p data-i18n="str.cta.lede">De flesta uppdrag börjar med ett 30-minuters introduktionssamtal — ingen förbindelse, inget säljmaterial. Du berättar vad som ligger bakom samtalet, vi berättar vilket steg som är rimligt och hur ett realistiskt uppdrag skulle se ut. Ibland är svaret "ni behöver oss inte än". Det är också ett användbart utfall.</p>
+<span class="eyebrow" data-i18n="str.cta.eyebrow">När ni är redo</span>
+<h2 class="display"><span data-i18n="str.cta.h2.1">Börja där ni är.</span> <em data-i18n="str.cta.h2.2">Vi möter er där.</em></h2>
+<p data-i18n="str.cta.lede">De flesta uppdrag börjar med ett samtal på 30 minuter. Det kostar inget, och vi har ingen säljpresentation med oss. Ni berättar vad som har fått er att höra av er, och vi säger vilket steg som passar och hur det skulle kunna se ut. Ibland är svaret ”ni behöver oss inte än”. Det är också bra att veta.</p>
 <div class="hero-ctas" style="justify-content:center">
-<a class="btn-primary" data-i18n="str.cta.cta1" href="#contact">Boka ett introduktionssamtal<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+<a class="btn-primary" data-i18n="str.cta.cta1" href="#contact">Boka ett introsamtal<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
 </a>
 <a class="btn-secondary" data-i18n="str.cta.cta2" data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">Mejla info@mset.se</a>
 </div>
@@ -3289,49 +3265,49 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="section-mark-wrap"><div class="section-mark"><div class="mark"></div></div></div>
 <section class="faq" id="faq">
 <div class="section-inner">
-<span class="eyebrow" data-i18n="str.f.eyebrow">Sånt du vill veta</span>
-<h2 class="display"><span data-i18n="str.f.h2.1">Frågor kunder ställer</span> <em data-i18n="str.f.h2.2">innan de bestämmer sig.</em></h2>
+<span class="eyebrow" data-i18n="str.f.eyebrow">Bra att veta</span>
+<h2 class="display"><span data-i18n="str.f.h2.1">Vanliga frågor</span> <em data-i18n="str.f.h2.2">innan man bestämmer sig.</em></h2>
 
 <div class="faq-list" style="margin-top:2.5rem">
 
 <details class="faq-item">
-<summary data-i18n="str.f.q1.q">Hur skiljer sig er bedömning från en granskning hos en traditionell konsultbyrå?</summary>
-<div class="faq-body"><p data-i18n="str.f.q1.a">Omfattning och oberoende. Vi bedömer teknik, data och team som tre likvärdiga dimensioner — de flesta bedömningar från större byråer stannar vid tekniken eller kör teamfrågan som ett separat och dyrt arbetsspår. Vi är också oberoende i den specifika meningen att vi inte säljer vidare mjukvara, implementerar leverantörsprodukter eller tar emot förmedlingsarvoden. Slutsatserna är opartiska eftersom den kommersiella strukturen gör dem opartiska.</p></div>
+<summary data-i18n="str.f.q1.q">Hur skiljer sig er bedömning från andra konsulters?</summary>
+<div class="faq-body"><p data-i18n="str.f.q1.a">Vi bedömer teknik, data och team som tre lika viktiga delar. Många stannar vid tekniken, eller gör teamet till ett eget och dyrt uppdrag. Vi säger också öppet till när något vi rekommenderar är något vi själva säljer, till exempel våra egna produkter eller säkerhetskopiering från Acronis. Ni är alltid fria att välja något annat eller köpa det någon annanstans.</p></div>
 </details>
 
 <details class="faq-item">
 <summary data-i18n="str.f.q2.q">Arbetar ni utanför life science?</summary>
-<div class="faq-body"><p data-i18n="str.f.q2.a">Ja. IT-strategiarbetet är branschoberoende — tillväxtföretag, reglerade branscher, konsultverksamhet. Vår djupa expertis ligger inom life science och reglerade sektorer, och den erfarenheten översätts väl till företag med komplex regelefterlevnad, datakänslighet eller koncernstrukturer. Men bedömnings- och strategiramverken gäller för alla företag som växer förbi sin nuvarande IT-setup.</p></div>
+<div class="faq-body"><p data-i18n="str.f.q2.a">Ja. Det här arbetet passar i alla branscher. Vi kan life science och reglerade företag bäst, och har nytta av det hos andra som har många regler, känsliga data eller flera bolag. Men en bedömning och en strategi hjälper alla företag som har vuxit ur sin IT.</p></div>
 </details>
 
 <details class="faq-item">
-<summary data-i18n="str.f.q3.q">Hur konfidentiella är era uppdrag?</summary>
-<div class="faq-body"><p data-i18n="str.f.q3.a">Mycket. Teamdimensionen i en bedömning är genuint känslig — slutsatserna pekar ut förmågeluckor i en organisationsstruktur, inte enskilda personer, men senior ledning behöver ändå hantera dem varsamt. Vi arbetar under signerade sekretessavtal som standard, och våra leveranser är strukturerade så att den råa team-förmågeanalysen kan delas på VD- eller styrelsenivå utan att cirkulera inom IT-funktionen. De flesta kunder håller den fullständiga rapporten i en liten krets.</p></div>
+<summary data-i18n="str.f.q3.q">Hur hanterar ni sekretess?</summary>
+<div class="faq-body"><p data-i18n="str.f.q3.a">Med stor försiktighet. Delen om teamet är känslig: rapporten visar vilken kompetens som saknas, inte vem det gäller, men den ska ändå hanteras varsamt. Vi arbetar alltid med ett påskrivet sekretessavtal. Rapporten är upplagd så att den delen kan stanna hos vd och styrelse. De flesta kunder låter bara några få läsa hela rapporten.</p></div>
 </details>
 
 <details class="faq-item">
-<summary data-i18n="str.f.q4.q">Kan vi kombinera eller fasa tjänsterna annorlunda?</summary>
-<div class="faq-body"><p data-i18n="str.f.q4.a">Ja. Stegen beskrivs sekventiellt men uppdragen är oberoende. Ni kan göra ett fristående strategiuppdrag utan en bedömning, ett interimsuppdrag utan någondera, eller en bedömning följd av en sex månaders paus innan strategiarbetet. Vi scopar varje uppdrag individuellt — inga retainers, inga fasta paket.</p></div>
+<summary data-i18n="str.f.q4.q">Kan vi kombinera stegen på vårt eget sätt?</summary>
+<div class="faq-body"><p data-i18n="str.f.q4.a">Ja. Stegen hänger ihop men går att köpa var för sig. Ni kan göra en strategi utan bedömning, ta in en interimschef utan någondera, eller göra en bedömning och vänta ett halvår med resten. Vi bestämmer omfattningen för varje uppdrag och har inga färdiga paket som ni måste ta.</p></div>
 </details>
 
 <details class="faq-item">
 <summary data-i18n="str.f.q5.q">Hur snabbt kan ni börja?</summary>
-<div class="faq-body"><p data-i18n="str.f.q5.a">För Bedömning: vanligtvis inom 2–3 veckor från signerad scoping, ibland snabbare för fokuserade uppdrag. För Strategi: 2–4 veckors ledtid. För Interim IT-chef: längre — interimsuppdrag kräver ordentliga passningssamtal från bägge håll, så räkna med 4–6 veckor från första samtalet till inbäddad start. Om ni behöver interimsstöd snabbare än så är vi kanske inte rätt val.</p></div>
+<div class="faq-body"><p data-i18n="str.f.q5.a">En bedömning kan oftast börja inom 2–3 veckor från att vi är överens, ibland tidigare om den är liten. En strategi börjar efter 2–4 veckor. En interim IT-chef tar längre tid, eftersom båda sidor behöver känna att det passar: räkna med 4–6 veckor från första samtalet. Behöver ni någon snabbare än så är vi kanske inte rätt val.</p></div>
 </details>
 
 <details class="faq-item">
-<summary data-i18n="str.f.q6.q">Hur ser prissättningen ut?</summary>
-<div class="faq-body"><p data-i18n="str.f.q6.a">Bedömning och Strategi &amp; Roadmap är fastpris, vanligtvis femsiffrigt till sexsiffrigt beroende på omfattning. Interim IT-chef går på månatlig retainer baserad på uppdragets form — deltid, heltid eller rådgivande. Vi lämnar specifik offert efter ett introduktionssamtal, inte innan.</p></div>
+<summary data-i18n="str.f.q6.q">Vad kostar det?</summary>
+<div class="faq-body"><p data-i18n="str.f.q6.a">Bedömningen och strategin har fast pris, oftast ett fem- till sexsiffrigt belopp i svenska kronor beroende på omfattning. En interim IT-chef kostar ett fast belopp per månad som beror på upplägget: deltid, heltid eller rådgivning. Ni får en offert efter det första samtalet.</p></div>
 </details>
 
 <details class="faq-item">
-<summary data-i18n="str.f.q7.q">Finns det en intressekonflikt om ni både gör bedömningen och strategin?</summary>
-<div class="faq-body"><p data-i18n="str.f.q7.a">Vi redogör för detta tydligt i varje uppdrag. En konsultfirma som tjänar på att "hitta problem" har ett incitament att hitta dem. Vårt strukturella svar: bedömningens slutsatser prissätts oberoende, och vi är lika nöjda om en kund inte fortsätter — ungefär hälften gör det inte. Om det inte är tillräckligt betryggande delar vissa kunder upp det: en annan byrå gör bedömningen, vi gör strategin. Det stöder vi uttryckligen.</p></div>
+<summary data-i18n="str.f.q7.q">Är det inte en intressekonflikt att göra både bedömningen och strategin?</summary>
+<div class="faq-body"><p data-i18n="str.f.q7.a">Frågan är rätt, och vi tar upp den i varje uppdrag. Den som tjänar på att hitta problem har skäl att hitta dem. Därför prissätter vi bedömningen för sig, och vi är lika nöjda om ni stannar där. Ungefär hälften gör det. Vill ni vara helt säkra kan ett annat företag göra bedömningen och vi strategin. Det har vi inget emot.</p></div>
 </details>
 
 <details class="faq-item">
-<summary data-i18n="str.f.q8.q">Tänk om vi inte gillar det bedömningen kommer fram till?</summary>
-<div class="faq-body"><p data-i18n="str.f.q8.a">Kunder tycker ibland att bilden vi lämnar tillbaka är svårare att se på än väntat — vanligtvis på teamdimensionen. Det är själva poängen. Vi levererar slutsatser i ett format som stöder ett riktigt samtal med styrelsen och med IT-funktionen själv, inte som ett burdust dokument som landar och skapar problem. Om slutsatser är genuint omtvistade omarbetar vi analysen med kundens input innan rapporten färdigställs. Målet är riktighet, inte konfrontation.</p></div>
+<summary data-i18n="str.f.q8.q">Tänk om vi inte tycker om det ni kommer fram till?</summary>
+<div class="faq-body"><p data-i18n="str.f.q8.a">Det händer att bilden är jobbigare att se än väntat, oftast när det gäller teamet. Men det är därför ni frågar. Vi skriver rapporten så att den går att prata om, både i styrelsen och med IT. Om ni tycker att något är fel går vi igenom det tillsammans innan rapporten är klar. Den ska stämma, inte skapa bråk.</p></div>
 </details>
 
 </div>
@@ -3344,7 +3320,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="fs-contact-info">
 <p data-i18n="contact.eyebrow" class="fs-eyebrow">Ta kontakt</p>
 <h2 class="fs-title"><span data-i18n="contact.title.1">Låt oss prata om ert</span> <em data-i18n="contact.title.2">nästa projekt.</em></h2>
-<p data-i18n="contact.intro" class="fs-lede">Oavsett om ni planerar en systemvalidering, utforskar AI-möjligheter, behöver en interim IT-ledare eller vill ha en expertens andra åsikt — vi hör gärna från er.</p>
+<p data-i18n="contact.intro" class="fs-lede">Berätta vad ni behöver: en validering, hjälp med AI, en interim IT-chef, en andra åsikt eller svar om någon av våra produkter. Vill ni hellre prata? Skriv ert telefonnummer och två tider som passar, så ringer vi.</p>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><path d="M10 2a6 6 0 0 0-6 6c0 5 6 10 6 10s6-5 6-10a6 6 0 0 0-6-6z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><circle cx="10" cy="8" fill="currentColor" r="2"/></svg></div><div><p data-i18n="contact.loc.label" class="fs-detail-label">Plats</p><p class="fs-detail-value" data-i18n="contact.loc.value">Skåne, Sverige</p></div></div>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><rect height="12" rx="2" stroke="currentColor" stroke-width="1.5" width="16" x="2" y="4"/><path d="M2 6l8 5 8-5" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div><p data-i18n="contact.email.label" class="fs-detail-label">E-post</p><p class="fs-detail-value"><a data-goatcounter-click="mail-info" data-goatcounter-title="Email info@mset.se" href="mailto:info@mset.se">info@mset.se</a></p></div></div>
 <div class="fs-detail"><div class="fs-detail-icon"><svg aria-hidden="true" fill="none" height="20" width="20"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16" stroke="currentColor" stroke-width="1.2"/></svg></div><div><p data-i18n="contact.web.label" class="fs-detail-label">Webb</p><p class="fs-detail-value"><a href="https://mset.se/">www.mset.se</a></p></div></div>
@@ -3378,7 +3354,6 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <div class="fs-foot-brand">
 <a aria-label="MSET — Kifarkis Nätsäkerhet" class="fs-brand" href="/sv/"><svg aria-hidden="true" focusable="false" viewBox="0 0 72 62"><g fill="none" opacity=".25" stroke="#F5F3ED" stroke-dasharray="1.2 1.4" stroke-width=".5"><line x1="34" x2="34" y1="2" y2="30"/><line x1="58" x2="34" y1="44" y2="30"/><line x1="10" x2="34" y1="44" y2="30"/></g><g fill="none" stroke="#F5F3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M34,2 L58,16 L34,30 L10,16 Z"/><path d="M34,30 L58,16 L58,44 L34,58 Z"/><path d="M34,30 L10,16 L10,44 L34,58 Z"/></g><path d="M34,16 L46,23 L34,30 L22,23 Z" fill="#F5F3ED"/><path d="M34,30 L22,23 L22,37 L34,44 Z" fill="#C9C3B1"/><path d="M34,30 L46,23 L46,37 L34,44 Z" fill="#A8A290"/><circle cx="40" cy="29" fill="#1B4A22" r="1.2"/><rect fill="#1B4A22" height="2.5" rx=".3" width="1" x="39.5" y="29.5"/><path d="M63,6 L67.3,8.5 L63,11 L58.7,8.5 Z" fill="#9BD7A4"/><path d="M63,11 L58.7,8.5 L58.7,13.5 L63,16 Z" fill="#7EC389"/><path d="M63,11 L67.3,8.5 L67.3,13.5 L63,16 Z" fill="#3B7D44"/><line opacity=".7" stroke="#9BD7A4" stroke-dasharray=".8 .8" stroke-width=".6" x1="58.7" x2="58" y1="12" y2="16"/></svg><span class="fs-wm"><span class="fs-word">MSET<span class="fs-dot"></span></span></span></a>
 <p data-i18n="footer.brand.body">Life science-IT och AI-konsulting. Oberoende, hemmastadda i reglerad industri, baserade i Skåne.</p>
-<span data-i18n="footer.tag" class="fs-tag">Säkerhet som en tjänst</span>
 </div>
 <div class="fs-foot-col">
 <h2 data-i18n="footer.col1">Tjänster</h2>
@@ -3409,12 +3384,6 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><line x1="19" x2="5" y1="12" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
 <span data-i18n="aria.back">Tillbaka till MSET</span>
 </a>
-</div>
-</div>
-<div aria-live="polite" class="privacy-notice" id="privacyNotice" role="status">
-<p><span data-i18n="privacy-notice.body">Vi lagrar och hanterar era kontaktformulärdetaljer endast för att svara er. Inga spårningscookies, ingen analysprofilering.</span> <span data-i18n="privacy-notice.see">Se vår</span> <a data-i18n="privacy-notice.link" href="/privacy">integritetspolicy</a> <span data-i18n="privacy-notice.for-full">för hela bilden.</span></p>
-<div class="privacy-notice-actions">
-<button class="privacy-notice-dismiss" data-i18n="privacy-notice.got-it" id="privacyNoticeDismiss" type="button">Förstått</button>
 </div>
 </div>
 <script>
@@ -3506,18 +3475,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
   }, { threshold: 0.3 });
   bars.forEach(b => io.observe(b));
 })();
-(function(){
-  var el = document.getElementById('privacyNotice');
-  var btn = document.getElementById('privacyNoticeDismiss');
-  if(!el || !btn) return;
-  var KEY = 'mset_privacy_notice_dismissed';
-  try { if(!localStorage.getItem(KEY)) setTimeout(function(){ el.classList.add('visible'); }, 1500); }
-  catch(e){ setTimeout(function(){ el.classList.add('visible'); }, 1500); }
-  btn.addEventListener('click', function(){
-    el.classList.remove('visible');
-    try { localStorage.setItem(KEY, '1'); } catch(e){}
-  });
-})();</script>
+</script>
 
 <script src="/translations.js"></script>
 <script src="/motion.js"></script>
