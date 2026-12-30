@@ -926,43 +926,6 @@ nav.site-nav.scrolled{background:#0A1628}
 
 
 
-.floating-footer{
-  position:fixed;bottom:0;left:0;right:0;z-index:90;
-  background:#0A1628;
-  border-top:1px solid rgba(255,255,255,.08);
-  transform:translateY(100%);
-  transition:transform .35s var(--ease),visibility 0s linear .35s;
-  pointer-events:none;visibility:hidden;
-}
-.floating-footer.visible{transform:translateY(0);pointer-events:auto;visibility:visible;transition:transform .35s var(--ease)}
-.floating-footer.hidden{transform:translateY(100%);pointer-events:none}
-.ff-inner{
-  max-width:1280px;margin:0 auto;padding:.55rem 2rem;
-  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
-}
-.ff-brand{
-  display:inline-flex;align-items:center;gap:.5rem;
-  color:rgba(255,255,255,.85);transition:color .2s;
-}
-.ff-brand:hover{color:var(--emerald-bright)}
-.ff-brand svg{width:26px;height:22px}
-.ff-brand .wordmark{
-  font-family:var(--f-display);font-style:italic;font-weight:500;
-  font-size:1.05rem;line-height:1;letter-spacing:-.005em;color:inherit;
-}
-.ff-brand .wordmark .dot{
-  display:inline-block;width:.22em;height:.22em;
-  background:var(--emerald-bright);border-radius:50%;
-  vertical-align:.14em;margin-left:.08em;
-}
-.ff-action{
-  display:inline-flex;align-items:center;gap:.4rem;
-  color:rgba(255,255,255,.7);font-size:.78rem;font-weight:500;
-  padding:.4rem .8rem;border-radius:var(--r-full);
-  transition:color .2s, background .2s;
-}
-.ff-action:hover{color:var(--emerald-bright);background:rgba(255,255,255,.04)}
-.ff-action svg{width:12px;height:12px}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
 .reveal.visible{opacity:1;transform:translateY(0)}
@@ -1566,6 +1529,24 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 body{min-height:100vh;display:flex;flex-direction:column}
 body>#products{flex:1 0 auto}
 
+
+.fv-big{position:absolute;top:12px;right:12px;z-index:2}
+.fv-b{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 13px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(10,22,40,.9);color:#fff;font:600 .92rem/1.2 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer}
+.fv-b svg{width:18px;height:18px;flex:none;fill:none;stroke:#9BD7A4;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fv-b:hover{border-color:#9BD7A4;background:#16304A}
+.fv-b:focus-visible{outline:3px solid #9BD7A4;outline-offset:2px}
+.fv-view{width:min(94vw,1680px,calc((100vh - 116px)*1.4612));width:min(94vw,1680px,calc((100dvh - 116px)*1.4612));max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;color:#fff;overflow:visible;font:500 1rem/1.4 'Plus Jakarta Sans',system-ui,sans-serif}
+.fv-view::backdrop{background:rgba(5,12,23,.93)}
+.fv-top{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.fv-top h2{margin:0 auto 0 0;font:500 clamp(1.15rem,2.2vw,1.6rem)/1.2 Fraunces,Georgia,serif;color:#fff;letter-spacing:0}
+.fv-view video{display:block;width:100%;height:auto;aspect-ratio:1280/876;border-radius:14px;background:#0A1628}
+.fv-view video:focus-visible{outline:3px solid #9BD7A4;outline-offset:3px}
+html.fv-open{overflow:hidden}
+.fv-big{transition:opacity .25s ease}
+@media (hover:hover){.fv-run .fv-big{opacity:0}.fv-run:hover .fv-big,.fv-run .fv-big:focus-visible{opacity:1}}
+.fv-big[hidden]{display:none}
+@media (max-width:760px){.fv-big{display:none}}
+@media (prefers-reduced-motion:reduce){.fv-big{transition:none}}
 </style>
 <style id="products-2026-12">
 .tk{width:26px;height:26px;flex:none;fill:none;stroke-linecap:round;stroke-linejoin:round}.tk circle{fill:#7EC389}.tk path{stroke:#0A1628;stroke-width:2.3}
@@ -2142,7 +2123,7 @@ body>#products{flex:1 0 auto}
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-offrecord" data-src="https://transcribe.mset.app/media/transcribe-offrecord-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-offrecord.jpg" data-page="https://transcribe.mset.app/films/off-the-record" data-goatcounter-click="film-tr-offrecord" data-goatcounter-title="Film: Off the record"><span data-i18n="prod.film.tr.offrecord">Off the record</span> <span class="t">0:39</span></button>
 <button type="button" class="prod-film-tab" aria-pressed="false" data-film="tr-verify" data-src="https://transcribe.mset.app/media/transcribe-verify-2.mp4" data-poster="https://transcribe.mset.app/media/transcribe-verify.jpg" data-page="https://transcribe.mset.app/films/check-an-ai-written-file" data-goatcounter-click="film-tr-verify" data-goatcounter-title="Film: Check an AI-written file"><span data-i18n="prod.film.tr.verify">Check an AI-written file</span> <span class="t">0:25</span></button>
 </div>
-<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="A short film of the product" data-i18n-aria="aria.sign-film"></video><button type="button" class="prod-film-play" data-goatcounter-click="play-send" data-goatcounter-title="Film played" hidden><span class="pf-c"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14l11.500-7z"/></svg></span><span class="pf-l"><b></b> <span><span data-i18n="prod.film.play">Play</span> · <span class="pf-t"></span></span></span></button></div>
+<div class="prod-film-frame"><video class="prod-film-video" id="signFilm" controls playsinline preload="none" width="1280" height="876" poster="/media/sign-send.jpg" src="https://sign.mset.app/static/media/sign-send.mp4" aria-label="A short film of the product" data-i18n-aria="aria.sign-film"></video><button type="button" class="prod-film-play" data-goatcounter-click="play-send" data-goatcounter-title="Film played" hidden><span class="pf-c"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14l11.500-7z"/></svg></span><span class="pf-l"><b></b> <span><span data-i18n="prod.film.play">Play</span> · <span class="pf-t"></span></span></span></button><button type="button" class="fv-b fv-big" data-goatcounter-click="film-larger" data-goatcounter-title="Film: larger view" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span data-i18n="prod.film.larger">Larger view</span></button></div>
 <p class="prod-film-note"><span class="prod-film-about" data-film="send" data-i18n="prod.film.about.send">Sending a document, 43 seconds.</span><span class="prod-film-about" data-film="sign" data-i18n="prod.film.about.sign" hidden>What the signer sees, 38 seconds.</span><span class="prod-film-about" data-film="template" data-i18n="prod.film.about.template" hidden>Making a template, 52 seconds.</span><span class="prod-film-about" data-film="follow" data-i18n="prod.film.about.follow" hidden>Following a document to completion, 57 seconds.</span><span class="prod-film-about" data-film="check" data-i18n="prod.film.about.check" hidden>Checking a signed document yourself, 36 seconds.</span><span class="prod-film-about" data-film="order" data-i18n="prod.film.about.order" hidden>Signing order, reminders and a deadline, 51 seconds.</span><span class="prod-film-about" data-film="team" data-i18n="prod.film.about.team" hidden>Setting up your team, 33 seconds.</span><span class="prod-film-about" data-film="part11" data-i18n="prod.film.about.part11" hidden>A 21 CFR Part 11 signature, 56 seconds.</span><span class="prod-film-about" data-film="tr-minutes" data-i18n="prod.film.about.tr.minutes" hidden>From a recording to finished minutes, 41 seconds.</span><span class="prod-film-about" data-film="tr-followup" data-i18n="prod.film.about.tr.followup" hidden>What you do after the meeting, 31 seconds.</span><span class="prod-film-about" data-film="tr-share" data-i18n="prod.film.about.tr.share" hidden>Sharing a meeting and having it reviewed, 51 seconds.</span><span class="prod-film-about" data-film="tr-sign" data-i18n="prod.film.about.tr.sign" hidden>Having the final minutes signed, 25 seconds.</span><span class="prod-film-about" data-film="tr-prep" data-i18n="prod.film.about.tr.prep" hidden>Getting ready for the next meeting, 30 seconds.</span><span class="prod-film-about" data-film="tr-ask" data-i18n="prod.film.about.tr.ask" hidden>Asking a question across your meetings, 21 seconds.</span><span class="prod-film-about" data-film="tr-offrecord" data-i18n="prod.film.about.tr.offrecord" hidden>Taking something out of the minutes, 39 seconds.</span><span class="prod-film-about" data-film="tr-verify" data-i18n="prod.film.about.tr.verify" hidden>Checking a file written by AI, 25 seconds.</span> <span class="prod-film-of" data-product="sign" data-i18n="prod.film.note">Recorded in MSET Sign with demonstration data. Narration and captions in English.</span><span class="prod-film-of" data-product="transcribe" data-i18n="prod.film.note.tr" hidden>Recorded in MSET Transcribe with demonstration data. Narration and captions in English.</span> <a id="signFilmPage" href="https://sign.mset.app/films/send-a-document" target="_blank" rel="noopener" data-i18n="prod.film.read">Read what this film says</a></p>
 </div>
 <div class="p-all">
@@ -2216,18 +2197,7 @@ body>#products{flex:1 0 auto}
 </div>
 </div>
 </footer>
-<div aria-hidden="true" inert class="floating-footer" id="floatingFooter">
-<div class="ff-inner">
-<a aria-label="MSET, back to top" data-i18n-aria="aria.brand-top" class="ff-brand" href="#">
-<svg aria-hidden="true"><use href="#logo-vault-dark"></use></svg>
-<span class="wordmark">MSET<span class="dot"></span></span>
-</a>
-<a aria-label="Back to top" data-i18n-aria="aria.back-top" class="ff-action" data-i18n="floating.cta" href="#">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><line x1="12" x2="12" y1="19" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
-      Back to top
-    </a>
-</div>
-</div>
+<dialog class="fv-view" id="filmView" aria-labelledby="fvTitle"><div class="fv-top"><h2 id="fvTitle"></h2><button type="button" class="fv-b" id="fvNext"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l8 7-8 7M18 5v14"/></svg><span data-i18n="prod.film.next">Next film</span></button><button type="button" class="fv-b" id="fvShut"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-i18n="prod.film.close">Close</span></button></div><video controls playsinline preload="metadata" width="1280" height="876" tabindex="0"></video></dialog>
 <script>
 (function(){
   var nav = document.getElementById('siteNav');
@@ -2315,33 +2285,6 @@ body>#products{flex:1 0 auto}
     interimObs.observe(interim);
   }
 
-  var floatingFooter = document.getElementById('floatingFooter');
-  var realFooter = document.querySelector('footer');
-  if(floatingFooter){
-    var footerInView = false;
-    if(realFooter && 'IntersectionObserver' in window){
-      var ffIo = new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ footerInView = e.isIntersecting; updateFloatingFooter(); });
-      }, { rootMargin: '0px 0px 0px 0px', threshold: 0 });
-      ffIo.observe(realFooter);
-    }
-    function updateFloatingFooter(){
-      var scrolledEnough = window.scrollY > 300;
-      if(scrolledEnough && !footerInView){
-        floatingFooter.classList.add('visible');
-        floatingFooter.classList.remove('hidden');
-        floatingFooter.setAttribute('aria-hidden','false');
-        floatingFooter.removeAttribute('inert');
-      } else {
-        floatingFooter.classList.remove('visible');
-        floatingFooter.classList.add('hidden');
-        floatingFooter.setAttribute('aria-hidden','true');
-        floatingFooter.setAttribute('inert','');
-      }
-    }
-    window.addEventListener('scroll', updateFloatingFooter, { passive:true });
-    updateFloatingFooter();
-  }
 
 })();
 </script>
@@ -2377,13 +2320,36 @@ body>#products{flex:1 0 auto}
   function first(product){ return last[product] || box.querySelector('.prod-film-tabs[data-product="' + product + '"] .prod-film-tab'); }
   buttons.forEach(function(b){ b.addEventListener('click', function(){ show(b); }); });
   picks.forEach(function(p){ p.addEventListener('click', function(){ if (p.getAttribute('data-product') !== now) show(first(p.getAttribute('data-product'))); }); });
-  function wait(){ film.controls = false; big.hidden = false; }
-  function run(){ film.controls = true; big.hidden = true; }
+  function wait(){ film.controls = false; big.hidden = false; film.parentNode.classList.remove('fv-run'); }
+  function run(){ film.controls = true; big.hidden = true; film.parentNode.classList.add('fv-run'); }
   big.addEventListener('click', function(){ run(); var p = film.play(); if (p && p.catch) p.catch(function(){}); film.focus({ preventScroll: true }); });
   film.addEventListener('play', run);
   film.addEventListener('ended', wait);
   box.querySelector('.prod-film-pick').hidden = false;
   all('a[data-film-of]').forEach(function(a){ a.addEventListener('click', function(){ if (a.getAttribute('data-film-of') !== now) show(first(a.getAttribute('data-film-of'))); }); });
+  var view = document.getElementById('filmView'), larger = box.querySelector('.fv-big'), wide = view.querySelector('video'), root = document.documentElement;
+  function start(v){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+  function put(at){
+    document.getElementById('fvTitle').textContent = last[now].querySelector('[data-i18n]').textContent;
+    wide.setAttribute('poster', film.getAttribute('poster')); wide.setAttribute('src', film.getAttribute('src'));
+    wide.volume = film.volume; wide.muted = film.muted;
+    if (at) wide.addEventListener('loadedmetadata', function(){ wide.currentTime = at; }, { once: true });
+    start(wide); wide.focus({ preventScroll: true });
+  }
+  if (typeof view.showModal === 'function') larger.hidden = false;
+  larger.addEventListener('click', function(){ var at = film.ended ? 0 : film.currentTime; film.pause(); view.showModal(); root.classList.add('fv-open'); put(at); });
+  document.getElementById('fvNext').addEventListener('click', function(){ var g = buttons.filter(function(b){ return b.parentNode === last[now].parentNode; }); show(g[(g.indexOf(last[now]) + 1) % g.length]); put(0); });
+  document.getElementById('fvShut').addEventListener('click', function(){ view.close(); });
+  view.addEventListener('click', function(e){ if (e.target === view) view.close(); });
+  view.addEventListener('close', function(){
+    var at = wide.currentTime, was = !wide.paused && !wide.ended, done = wide.ended || !at;
+    film.volume = wide.volume; film.muted = wide.muted;
+    wide.pause(); wide.removeAttribute('src'); wide.load(); root.classList.remove('fv-open');
+    larger.focus({ preventScroll: true });
+    if (done){ wait(); return; }
+    if (film.readyState) film.currentTime = at; else { film.addEventListener('loadedmetadata', function(){ film.currentTime = at; }, { once: true }); if (!was) film.load(); }
+    run(); if (was) start(film);
+  });
   show(buttons[0]);
   window.addEventListener('load', function(){ big.querySelector('b').textContent = last[now].querySelector('[data-i18n]').textContent; });
 })();

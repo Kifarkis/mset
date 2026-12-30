@@ -97,3 +97,50 @@ render(); optgroups();
     });
   }
 })();
+
+(function(){
+  var foot = document.querySelector('footer.fs-foot'), brand = foot && foot.querySelector('.fs-brand');
+  if (!brand || !('IntersectionObserver' in window) || document.querySelector('.floating-footer,.fs-top')) return;
+  var T = { en:'Back to top', sv:'Till toppen', da:'Til toppen' };
+  var bar = document.createElement('div'), row = document.createElement('div'), logo = document.createElement('a'), up = document.createElement('a');
+  var name = brand.textContent.replace(/\s+/g, ' ').trim(), atFoot = false, shown = null;
+  bar.className = 'fs-top'; bar.setAttribute('role', 'region'); row.className = 'fs-top-row';
+  logo.className = 'fs-top-brand'; logo.innerHTML = brand.innerHTML;
+  up.className = 'fs-top-up';
+  up.innerHTML = '<svg aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span></span>';
+  logo.href = up.href = '#';
+  row.appendChild(logo); row.appendChild(up); bar.appendChild(row);
+  function words(){
+    var t = T[document.body.getAttribute('data-lang') || document.documentElement.lang] || T.en;
+    up.lastChild.textContent = t;
+    bar.setAttribute('aria-label', t);
+    logo.setAttribute('aria-label', name + ', ' + t.charAt(0).toLowerCase() + t.slice(1));
+  }
+  function typing(){
+    var a = document.activeElement;
+    return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.type !== 'range';
+  }
+  function set(){
+    var on = window.scrollY > 300 && !atFoot && !typing();
+    if (on === shown) return;
+    shown = on;
+    bar.classList.toggle('fs-on', on);
+    bar.inert = !on;
+    bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+  }
+  bar.addEventListener('click', function(e){
+    if (!e.target.closest('a')) return;
+    e.preventDefault();
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var first = document.querySelector('header a[href],header button');
+    window.scrollTo({ top:0, behavior: still ? 'auto' : 'smooth' });
+    if (first) first.focus({ preventScroll:true });
+  });
+  words(); set();
+  document.body.insertBefore(bar, foot);
+  new IntersectionObserver(function(es){ atFoot = es[es.length - 1].isIntersecting; set(); }).observe(foot);
+  new MutationObserver(words).observe(document.body, { attributes:true, attributeFilter:['data-lang'] });
+  window.addEventListener('scroll', set, { passive:true });
+  document.addEventListener('focusin', set);
+  document.addEventListener('focusout', function(){ setTimeout(set, 0); });
+})();

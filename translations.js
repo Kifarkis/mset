@@ -713,8 +713,6 @@ window.MSET_TRANSLATIONS = {
   "footer.copyright":    { sv: "© 2026 Design & Animation i Vellinge AB · Kifarkis Nätsäkerhet MSET · Vellinge, Sverige.", da: "© 2026 Design & Animation i Vellinge AB · Kifarkis Nätsäkerhet MSET · Vellinge, Sverige." },
 
 
-  "floating.cta":        { sv: "Till toppen",             da: "Til toppen" },
-
 
   "sat.eyebrow":         { sv: "Security Awareness Training",
                            da: "Security Awareness Training" },
@@ -1150,12 +1148,8 @@ window.MSET_TRANSLATIONS = {
   "aria.sec-more": { sv: "Säkerhet — visa mer", da: "Sikkerhed — vis mere" },
   "aria.str-more": { sv: "Strategi — visa mer", da: "Strategi — vis mere" },
   "aria.menu": { sv: "Meny", da: "Menu" },
-  "aria.back-top": { sv: "Till toppen", da: "Til toppen" },
-  "aria.brand-top": { sv: "MSET, till toppen", da: "MSET, til toppen" },
   "aria.language": { sv: "Språk", da: "Sprog" },
   "aria.logo-top": { sv: "MSET — Kifarkis Nätsäkerhet, till toppen", da: "MSET — Kifarkis Nätsäkerhet, til toppen" },
-  "aria.back-home": { sv: "Tillbaka till MSET:s startsida", da: "Tilbage til MSET's forside" },
-  "aria.back": { sv: "Tillbaka till MSET", da: "Tilbage til MSET" },
   "aria.main-site": { sv: "MSET — tillbaka till huvudsidan", da: "MSET — tilbage til hovedsiden" },
   "aria.journey-map": { sv: "Resekarta där MSET-diamanten färdas genom symboliska mål", da: "Rejsekort, hvor MSET-diamanten rejser gennem symbolske destinationer" },
   "err404.eyebrow": { sv: "Fel 404", da: "Fejl 404" },
@@ -1533,6 +1527,9 @@ window.MSET_TRANSLATIONS = {
   "prod.appt.l2": { sv: "Ta en bokningsavgift eller hela priset", da: "Tag et bookinggebyr eller hele prisen" },
   "prod.appt.l3": { sv: "Era egna regler för avbokning och återbetalning", da: "Jeres egne regler for afbud og tilbagebetaling" },
   "prod.film.sub": { sv: "16 korta filmer, alla under en minut. Berättarröst på engelska.", da: "16 korte film, alle under et minut. Fortællerstemme på engelsk." },
+  "prod.film.larger": { sv: "Större bild", da: "Større billede" },
+  "prod.film.next": { sv: "Nästa film", da: "Næste film" },
+  "prod.film.close": { sv: "Stäng", da: "Luk" },
   "prod.film.play": { sv: "Spela upp", da: "Afspil" },
   "form.opt.appointments": { sv: "MSET Appointments – bokningar och betalningar", da: "MSET Appointments – bookinger og betalinger" },
   "prod.legal": { sv: "Ett personuppgiftsbiträdesavtal gäller för alla produkter.", da: "Én databehandleraftale gælder for alle produkter." },
