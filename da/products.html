@@ -1544,7 +1544,7 @@ body>#products{flex:1 0 auto}
 html.fv-open{overflow:hidden}
 .fv-big{transition:opacity .25s ease}
 @media (hover:hover){.fv-run .fv-big{opacity:0}.fv-run:hover .fv-big,.fv-run .fv-big:focus-visible{opacity:1}}
-.fv-big[hidden]{display:none}
+.fv-b[hidden],.fv-big[hidden]{display:none}
 @media (max-width:760px){.fv-big{display:none}}
 @media (prefers-reduced-motion:reduce){.fv-big{transition:none}}
 </style>
@@ -2341,7 +2341,7 @@ html.fv-open{overflow:hidden}
   document.getElementById('fvNext').addEventListener('click', function(){ var g = buttons.filter(function(b){ return b.parentNode === last[now].parentNode; }); show(g[(g.indexOf(last[now]) + 1) % g.length]); put(0); });
   document.getElementById('fvShut').addEventListener('click', function(){ view.close(); });
   view.addEventListener('click', function(e){ if (e.target === view) view.close(); });
-  view.addEventListener('close', function(){
+  view.addEventListener('close', function(){ if (view.open) return;
     var at = wide.currentTime, was = !wide.paused && !wide.ended, done = wide.ended || !at;
     film.volume = wide.volume; film.muted = wide.muted;
     wide.pause(); wide.removeAttribute('src'); wide.load(); root.classList.remove('fv-open');
