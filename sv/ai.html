@@ -1788,6 +1788,10 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 @media (min-width:981px) and (max-width:1179px){nav.site-nav .nav-inner{gap:12px}nav.site-nav .nav-links{gap:17px}nav.site-nav .nav-actions{gap:9px}nav.site-nav .nav-links a,nav.site-nav .nav-actions a.nav-cta{font-size:.88rem}}
 .deep-card.deep-wide{width:380px}
 .soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
+.hero-inner,.section-inner{max-width:1240px}
+section,.hero,.final-cta{padding-inline:2rem}
+@media (max-width:560px){section,.hero,.final-cta{padding-inline:1.25rem}}
+body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-width:1304px}
 </style>
 <link href="/shell.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add("world-wait")</script>
@@ -1842,7 +1846,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .h-flow{list-style:none;margin:0;padding:0;counter-reset:f;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .h-flow li{counter-increment:f;position:relative;padding-top:50px;font-weight:600;font-size:.95rem;line-height:1.35;color:#fff}.h-flow li::before{content:counter(f);position:absolute;top:0;left:0;z-index:1;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#7EC389;color:#0A1628;font:600 1.05rem/1 'Fraunces',Georgia,serif}
 .h-flow li+li::after{content:'';position:absolute;top:17px;right:calc(100% + 6px);left:calc(-100% + 34px);height:2px;background:#5BA364}
-.h-arch{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.h-arch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .h-ar{display:flex;flex-direction:column;padding:1.7rem;border-radius:20px;background:#fff;border:1px solid rgba(10,22,40,.12)}.h-ar.rec{border:2px solid #2E6E38;box-shadow:0 24px 48px -32px rgba(10,22,40,.6)}
 .h-ak{display:flex;align-items:center;justify-content:space-between;margin:0;min-height:28px;font:600 .8rem/1.3 'JetBrains Mono',ui-monospace,monospace;color:#1B4A22}.h-ak b{padding:.35rem .75rem;border-radius:999px;background:#1B4A22;color:#fff;font:600 .82rem/1.2 'Plus Jakarta Sans',system-ui,sans-serif}
 .h-ar h3{margin:.5rem 0 1.1rem;font:500 1.55rem/1.25 'Fraunces',Georgia,serif;color:#0A1628}
@@ -1885,6 +1889,7 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .h-docs li:not(.you){display:grid;grid-template-columns:38px 1fr;gap:0 .9rem;padding:1.1rem}.h-docs .no{grid-row:span 2}.h-docs .tg{margin:0}.h-docs h3{margin:.1rem 0 .4rem}.h-docs li:not(.you) p{grid-column:1/-1;margin-top:.3rem}
 .h-r{padding:1.2rem 1.1rem}.h-r h3{margin:.6rem 0 .35rem}.h-path .phase{padding:2.1rem 1.2rem 1.2rem}.h-dg{padding:.8rem}}
 @media (max-width:900px){.h-three,.h-arch{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1180px){.h-arch{grid-template-columns:minmax(0,1fr)}.h-arch .h-dg{min-height:0}}
 @media (max-width:380px){.h-mt3 li{font-size:.86rem;gap:.5rem}.m u{width:19px}.tl{min-width:0;padding-inline:.2rem}.tl b{font-size:.78rem;overflow-wrap:anywhere;hyphens:auto}.h-dg{padding:.5rem}.zn{padding-inline:.5rem}.h-ch3>*,.h-cmp dt,.h-cmp dd{padding-inline:.8rem}.h-ch3>*,.h-cmp dd{min-width:0}.h-cmp dd span{min-width:0;overflow-wrap:anywhere}.h-ak b{font-size:.76rem}}
 </style>
 </head>
