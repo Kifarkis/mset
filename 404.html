@@ -670,7 +670,7 @@ body>main{flex:1 0 auto;width:100%}
 
 .soon{display:inline-block;margin-left:6px;font:600 9.5px/1.7 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:#E3EEE4;color:#1B4A22;border-radius:999px;padding:0 8px;vertical-align:1px}
 
-.lost{max-width:1280px;margin:0 auto;padding:6.2rem 2rem 4.5rem}
+.lost{max-width:1304px;margin:0 auto;padding:6.2rem 2rem 4.5rem}
 .lost-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.5rem 3rem;align-items:center}
 .lost h1{font-family:var(--font-display);font-weight:500;font-size:clamp(2.3rem,4.4vw,3.5rem);line-height:1.06;letter-spacing:-.025em;margin:0 0 1.1rem;text-wrap:balance}
 .lost h1 em{display:block;font-style:italic;color:var(--forest)}
@@ -701,6 +701,12 @@ body>main{flex:1 0 auto;width:100%}
 @media (max-width:600px){.lost{padding:5.6rem 1.25rem 3.5rem}.lost-places{grid-template-columns:1fr;gap:.7rem}.lost-go a{flex:1 1 100%;justify-content:center}.lost h2{margin-top:2rem}}
 @media (prefers-reduced-motion:reduce){.lost *{transition:none!important}}
 body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-width:1304px}
+.lost{padding-top:calc(58px + clamp(40px,7.2svh,72px))}.lost-top>div:first-child{align-self:start}
+.lost .eyebrow{display:flex;width:fit-content;align-items:center;gap:8px;margin:0 0 18px;padding:7px 15px;border-radius:999px;border:1px solid rgba(46,110,56,.34);background:rgba(46,110,56,.06);font:400 .71rem/1.65 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#2E6E38}
+.lost .eyebrow::before{content:'';flex:none;width:6px;height:6px;border:0;border-radius:50%;background:currentColor;box-shadow:none;transform:none}
+.lost h1{font-size:clamp(2.25rem,3.6vw,3.25rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lost .lede{font-size:1.125rem;line-height:1.65}
+@media (min-width:561px){.lost{padding-inline:2rem}}@media (max-width:600px){.lost{padding-top:94px}.lost h1{font-size:2rem}}
 </style>
 <script>document.documentElement.classList.add("world-wait")</script>
 <link href="/motion.css" rel="stylesheet"/>
@@ -1170,9 +1176,9 @@ body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-wi
     ['/gxp','gxp','gxp gmp gamp gamp5 csv csa validation validering part11 annex11 compliance'],
     ['/ai','ai','ai artificial copilot claude rag'],
     ['/sat','sat','sat awareness securityawareness phishing training utbildning sakerhetsutbildning'],
-    ['/#security','security','security sakerhet sikkerhed cybersecurity itsecurity itsakerhet itsikkerhed'],
+    ['/#security','security','security sakerhet sikkerhed cybersecurity itsecurity itsakerhet itsikkerhed backup fjarrbackup sakerhetskopiering acronis'],
     ['/strategy','strategy','strategy strategi cio roadmap'],
-    ['/products#sign','sign','sign signing signature signatur esign underskrift'],
+    ['/products#sign','sign','sign signing signature signatur esign underskrift cosign electronicsw electronicsignature electronicsignatures'],
     ['/products#transcribe','transcribe','transcribe transcription transkribering minutes protokoll'],
     ['/products#trust','trust','trust trustcenter nda'],
     ['/products#appointments','appointments','appointments appointment booking bokning'],
@@ -1180,7 +1186,7 @@ body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-wi
     ['/privacy','privacy','privacy privacypolicy integritet integritetspolicy gdpr cookies privatliv'],
     ['/dpa','dpa','dpa pub personuppgiftsbitradesavtal databehandleraftale'],
     ['/accessibility','a11y','accessibility tillganglighet tilgaengelighed'],
-    ['/#contact','contact','contact contacts kontakt kontakta'],
+    ['/#contact','contact','contact contacts kontakt kontakta support helpdesk'],
     ['/#about','about','about aboutus om omoss omos']
   ];
   function far(a, b){ var p = [], i, j, q, d; for (j = 0; j <= b.length; j++) p[j] = j; for (i = 1; i <= a.length; i++){ q = p[0]; p[0] = i; for (j = 1; j <= b.length; j++){ d = p[j]; p[j] = Math.min(p[j] + 1, p[j-1] + 1, q + (a[i-1] === b[j-1] ? 0 : 1)); q = d; } } return p[b.length]; }

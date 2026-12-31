@@ -226,8 +226,7 @@
 .hero-visual:has(> .world),.hero-visual.has-dashboard:has(> .world){max-width:none;width:100%;aspect-ratio:auto;height:auto;overflow:visible}
 .world-off ~ .world-fallback{max-width:520px;margin-left:auto}
 .mail-scene-holder{position:relative}
-@media (min-width:1100px){.hero:has(#worldScene){padding-top:5.6rem!important;padding-bottom:4rem!important}.hero-inner:has(#worldScene):not(:has(.hero-grid)),.hero-grid:has(#worldScene){grid-template-columns:.84fr 1.16fr!important;gap:0!important}.hero-inner:has(#worldScene) h1{font-size:clamp(2.5rem,3.55vw,4.3rem)}.hero-visual:has(> .world-on),.home-world{margin-right:-2rem}}
-@media (min-width:1100px){.hero-inner:has(#worldScene):not(:has(.hero-grid)) h1{font-size:clamp(2.5rem,3.55vw,3.25rem)!important}}
+@media (min-width:1100px){.hero:has(#worldScene){padding-bottom:2.6rem!important}.hero-inner:has(#worldScene):not(:has(.hero-grid)),.hero-grid:has(#worldScene){grid-template-columns:.84fr 1.16fr!important;gap:0!important}.hero-visual:has(> .world-on),.home-world{margin-right:-2rem}}
 .home-world #worldScene{--wh:clamp(470px,calc(100svh - 190px),780px)}
 .home-world .film-button{background:rgba(10,22,40,.6);border-color:rgba(255,255,255,.28);color:#F5F3ED}
 .lab-card{position:absolute;left:50%;bottom:0;width:min(400px,calc(100% - 7rem));transform:translateX(-50%);padding:.75rem 1rem .7rem;border-radius:14px;background:rgba(10,22,40,.95);border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px rgba(0,0,0,.35)}

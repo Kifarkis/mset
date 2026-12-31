@@ -1637,6 +1637,12 @@ nav.site-nav .nav-links > li > a,nav.site-nav .nav-actions a.nav-cta{white-space
 .hero-inner,.pillars-inner,.service-inner,.security-inner,.about-inner{max-width:1304px;padding-inline:2rem}
 @media (max-width:560px){.hero-inner,.pillars-inner,.service-inner,.security-inner,.about-inner{padding-inline:1.25rem}}
 body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-width:1304px}
+.hero{padding-top:calc(58px + clamp(40px,7.2svh,72px))}.hero-grid>div:first-child{align-self:start}
+.hero .hero-eyebrow{display:flex;width:fit-content;align-items:center;gap:8px;margin:0 0 18px;padding:7px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font:400 .71rem/1.65 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--emerald-bright)}
+.hero .hero-eyebrow::before{content:'';flex:none;width:6px;height:6px;border:0;border-radius:50%;background:currentColor;box-shadow:none;transform:none}
+.hero h1{font-size:clamp(2.25rem,3.6vw,3.25rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance;max-width:none}
+.hero .hero-promise{margin-bottom:14px}.hero .hero-lede{font-size:1.125rem;max-width:34rem;color:rgba(255,255,255,.72)}
+@media (max-width:600px){.hero{padding-top:94px}.hero h1{font-size:2rem}}
 </style>
 <link href="/shell.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add("world-wait")</script>

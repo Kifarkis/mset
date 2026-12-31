@@ -1170,6 +1170,13 @@ body .fs-contact,body .fs-foot{--fs-width:1304px}body .fs-top .fs-top-row{max-wi
 @media (max-width:380px){.e-l i{display:none}.e-l li{grid-template-columns:1fr auto}.e-c i{font-size:.66rem}.e-c b{font-size:.74rem}}
 .e-c{grid-template-columns:repeat(3,1fr) 1.25fr}
 @media (max-width:640px){.e-c{gap:9px}}
+.hero{padding-top:calc(58px + clamp(40px,7.2svh,72px))}.hero-inner>div:first-child{align-self:start}
+.hero .hero-eyebrow{display:flex;width:fit-content;align-items:center;gap:8px;margin:0 0 18px;padding:7px 15px;border-radius:999px;border:1px solid rgba(46,110,56,.34);background:rgba(46,110,56,.06);font:400 .71rem/1.65 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#2E6E38}
+.hero .hero-eyebrow::before{content:'';flex:none;width:6px;height:6px;border:0;border-radius:50%;background:currentColor;box-shadow:none;transform:none}
+.hero .hero-eyebrow .eyebrow{all:unset}.hero .hero-eyebrow .eyebrow::before{content:none}
+.hero h1.display{font-size:clamp(2.25rem,3.6vw,3.25rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.hero .hero-lede{font-size:1.125rem;line-height:1.65}
+@media (max-width:600px){.hero{padding-top:94px}.hero h1.display{font-size:2rem}}
 </style>
 </head>
 <body data-lang="en">
